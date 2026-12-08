@@ -1,8 +1,8 @@
 {
-  "totalPageViews": 76,
+  "totalPageViews": 79,
   "totalApiHits": 48,
   "pageCounts": {
-    "/": 25,
+    "/": 26,
     "/about/general-information": 1,
     "/admin/login": 15,
     "/admin": 10,
@@ -13,10 +13,10 @@
     "/hi": 2,
     "/research/e-waste-rohs": 2,
     "/tenders/junior-research-fellow-jrf-for-quantum-dot-solar-cell-project-pending-ap-8175": 1,
-    "/contact": 2,
+    "/contact": 3,
     "/expression-of-interest": 1,
     "/archive/jobs": 2,
-    "/gallery": 3,
+    "/gallery": 4,
     "/products": 1,
     "/services/rohs": 1
   },
@@ -32,5 +32,5 @@
     "/api/gallery": 6,
     "/api/chat": 4
   },
-  "lastUpdated": "2026-12-08T04:49:32.682Z"
+  "lastUpdated": "2026-12-08T05:19:39.181Z"
 }
