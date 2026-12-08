@@ -1,0 +1,142 @@
+[
+  {
+    "id": "proj-001",
+    "slug": "coe-ewaste-circular-economy-hyderabad",
+    "refNo": "MeitY/CoE-EWaste/2023-27",
+    "title": {
+      "en": "Centre of Excellence (CoE) on E-Waste Management & Precious Metal Recovery",
+      "hi": "ई-अपशिष्ट प्रबंधन एवं बहुमूल्य धातु पुनर्प्राप्ति पर उत्कृष्टता केंद्र (CoE)"
+    },
+    "summary": {
+      "en": "Setting up environmentally sound indigenous technologies for extraction of precious metals, Li-ion battery recycling, and toxic materials abatement from e-waste.",
+      "hi": "ई-कचरे से बहुमूल्य धातुओं के निष्कर्षण, लिथियम-आयन बैटरी पुनर्चक्रण और विषाक्त पदार्थों के निवारण हेतु स्वदेशी तकनीकों की स्थापना।"
+    },
+    "centre": "Hyderabad",
+    "sponsor": "Ministry of Electronics & IT (MeitY)",
+    "status": "ongoing",
+    "workflowStatus": "published",
+    "publishedOn": "2024-04-01",
+    "duration": "2023 – 2027",
+    "pi": "Dr. S. Rajesh Kumar",
+    "files": [
+      {
+        "name": "CoE_EWaste_Technical_Dossier.pdf",
+        "url": "https://cmet.gov.in/index.php/node/3649",
+        "sizeKb": 1280,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "proj-002",
+    "slug": "ltcc-5g-radar-packaging-modules",
+    "refNo": "DRDO-MeitY/LTCC/2024-02",
+    "title": {
+      "en": "Indigenous LTCC Multilayer Substrates & RF Modules for Strategic Radar & 5G Systems",
+      "hi": "रणनीतिक रडार एवं 5G प्रणालियों हेतु स्वदेशी एलटीसीसी मल्टीलेयर सबस्ट्रेट और आरएफ मॉड्यूल"
+    },
+    "summary": {
+      "en": "Development of zero-shrinkage Low Temperature Co-fired Ceramic tapes and integrated 3D electronic packages for defence and telecom applications.",
+      "hi": "रक्षा और दूरसंचार अनुप्रयोगों के लिए जीरो-श्रिंकेज एलटीसीसी टेप और एकीकृत 3D इलेक्ट्रॉनिक पैकेजों का विकास।"
+    },
+    "centre": "Pune",
+    "sponsor": "MeitY / DRDO",
+    "status": "ongoing",
+    "workflowStatus": "published",
+    "publishedOn": "2024-07-15",
+    "duration": "2024 – 2027",
+    "pi": "Dr. S. B. Rane",
+    "files": []
+  },
+  {
+    "id": "proj-003",
+    "slug": "graphene-aerogel-supercapacitors-thrissur",
+    "refNo": "DST-SERB/TCR/2024-08",
+    "title": {
+      "en": "Pilot-Scale Carbon Aerogel & Graphene Supercapacitors for Hybrid Electric Mobility",
+      "hi": "हाइब्रिड इलेक्ट्रिक मोबिलिटी हेतु पायलट-स्केल कार्बन एरोजेल और ग्राफीन सुपरकैपेसिटर"
+    },
+    "summary": {
+      "en": "Development of high-surface-area carbon aerogel electrodes and high-energy density supercapacitor cells at C-MET Thrissur.",
+      "hi": "सी-मेट त्रिशूर में उच्च-ऊर्जा घनत्व वाले सुपरकैपेसिटर सेल और कार्बन एरोजेल इलेक्ट्रोड का विकास।"
+    },
+    "centre": "Thrissur",
+    "sponsor": "DST / MeitY",
+    "status": "ongoing",
+    "workflowStatus": "published",
+    "publishedOn": "2024-09-10",
+    "duration": "2024 – 2026",
+    "pi": "Dr. Y. Purushotham",
+    "files": []
+  },
+  {
+    "id": "proj-004",
+    "slug": "nabl-rohs-compliance-testing-infrastructure",
+    "refNo": "MeitY/RoHS-NABL/2021",
+    "title": {
+      "en": "Establishment of NABL Accredited RoHS Testing Facility as per IEC 62321 Standards",
+      "hi": "IEC 62321 मानकों के अनुसार एनएबीएल मान्यता प्राप्त आरओएचएस परीक्षण सुविधा की स्थापना"
+    },
+    "summary": {
+      "en": "Completed establishment of accredited testing infrastructure for Lead, Cadmium, Mercury, Hexavalent Chromium, PBB, PBDE and Phthalates in electronic products.",
+      "hi": "इलेक्ट्रॉनिक उत्पादों में सीसा, कैडमियम, पारा, हेक्सावलेंट क्रोमियम, पीबीबी, पीबीडीई और थैलेट्स के परीक्षण हेतु मान्यता प्राप्त बुनियादी ढांचे की पूर्ण स्थापना।"
+    },
+    "centre": "Hyderabad",
+    "sponsor": "MeitY, Government of India",
+    "status": "completed",
+    "workflowStatus": "published",
+    "publishedOn": "2023-03-31",
+    "duration": "2019 – 2023",
+    "pi": "Dr. R. Ratheesh",
+    "files": [
+      {
+        "name": "NABL_RoHS_Completion_Summary.pdf",
+        "url": "https://cmet.gov.in/index.php/rohs-services",
+        "sizeKb": 740,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "proj-005",
+    "slug": "ultra-high-purity-tellurium-gallium-6n",
+    "refNo": "DAE-MeitY/UHP/2022",
+    "title": {
+      "en": "Ultra-High Purity (6N–7N) Tellurium, Cadmium, and Gallium Refining for Compound Semiconductors",
+      "hi": "कंपाउंड सेमीकंडक्टर्स हेतु अल्ट्रा-हाई शुद्धता (6N–7N) टेल्यूरियम, कैडमियम और गैलियम शोधन"
+    },
+    "summary": {
+      "en": "Zone-refining and vacuum distillation technologies for strategic semiconductor precursor metals transferred for strategic national applications.",
+      "hi": "रणनीतिक राष्ट्रीय अनुप्रयोगों के लिए ज़ोन-रिफाइनिंग और वैक्यूम डिस्टिलेशन आधारित सेमीकंडक्टर धातु शोधन तकनीक का सफलतापूर्वक विकास।"
+    },
+    "centre": "Hyderabad",
+    "sponsor": "MeitY / Strategic Sector",
+    "status": "completed",
+    "workflowStatus": "published",
+    "publishedOn": "2023-11-20",
+    "duration": "2020 – 2023",
+    "pi": "Dr. Raghu C. Reddy",
+    "files": []
+  },
+  {
+    "id": "proj-006",
+    "slug": "piezo-mems-acoustic-sensors-completed",
+    "refNo": "MeitY/MEMS/2023-14",
+    "title": {
+      "en": "Lead-Free Piezoelectric Ceramic Actuators and Toxic Gas Micro-Sensors",
+      "hi": "लेड-मुक्त पीजोइलेक्ट्रिक सिरेमिक एक्चुएटर एवं विषैली गैस माइक्रो-सेंसर"
+    },
+    "summary": {
+      "en": "Successfully demonstrated thick-film piezoelectric transducers and chemiresistive gas sensor arrays for industrial safety monitoring.",
+      "hi": "औद्योगिक सुरक्षा निगरानी के लिए थिक-फिल्म पीजोइलेक्ट्रिक ट्रांसड्यूसर और गैस सेंसर ऐरे का सफल प्रदर्शन।"
+    },
+    "centre": "Pune",
+    "sponsor": "MeitY",
+    "status": "completed",
+    "workflowStatus": "published",
+    "publishedOn": "2024-02-15",
+    "duration": "2021 – 2024",
+    "pi": "Dr. M. V. Kulkarni",
+    "files": []
+  }
+]

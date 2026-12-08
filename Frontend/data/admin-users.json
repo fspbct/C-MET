@@ -1,0 +1,61 @@
+[
+  {
+    "id": "usr-admin",
+    "username": "admin",
+    "name": "Dr. A. Kulkarni (Admin)",
+    "role": "admin",
+    "centre": "Pune HQ",
+    "designation": "Scientist D / Content Author",
+    "salt": "cmet-demo-salt-2026",
+    "passwordHash": "1056f8c411a20418a79c6f396280752ff9695691697d7b58c74c9e9b74d912d7",
+    "active": true
+  },
+  {
+    "id": "usr-reviewer",
+    "username": "reviewer",
+    "name": "Dr. S. B. Rane (Reviewer)",
+    "role": "reviewer",
+    "centre": "Pune HQ",
+    "designation": "Scientist F / Reviewer & Approver",
+    "salt": "cmet-demo-salt-2026",
+    "passwordHash": "1056f8c411a20418a79c6f396280752ff9695691697d7b58c74c9e9b74d912d7",
+    "active": true
+  },
+  {
+    "id": "usr-superadmin",
+    "username": "superadmin",
+    "name": "Web Information Manager (Super Admin)",
+    "role": "super_admin",
+    "centre": "Pune HQ",
+    "designation": "Super Administrator & Publisher",
+    "salt": "cmet-demo-salt-2026",
+    "passwordHash": "1056f8c411a20418a79c6f396280752ff9695691697d7b58c74c9e9b74d912d7",
+    "active": true
+  },
+  {
+    "id": "usr-1796381632746",
+    "username": "shashikant",
+    "name": "shashikant",
+    "email": "shashikantd@gmail.com",
+    "role": "admin",
+    "centre": "Pune HQ",
+    "designation": "Project Engineer",
+    "salt": "cdfa21d40f3ee0d5",
+    "passwordHash": "5f2a5ba91e9a560fe17da5304a8c7af2681cbca01fe47a08a4252d7e7ddb511f",
+    "active": true,
+    "createdAt": "2026-12-04T10:53:52.746Z"
+  },
+  {
+    "id": "usr-1796643185306",
+    "username": "dhamame",
+    "name": "shashikant",
+    "email": "shashikantd@cdac.in",
+    "role": "admin",
+    "centre": "Pune HQ",
+    "designation": "PE",
+    "salt": "0d320503bf304510",
+    "passwordHash": "d39c9b4ce8050f10816ae386cc28515ed312b0127e9531c32c93b148a9aea90e",
+    "active": true,
+    "createdAt": "2026-12-07T11:33:05.306Z"
+  }
+]

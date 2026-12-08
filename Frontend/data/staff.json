@@ -1,0 +1,730 @@
+{
+  "title": "Manpower",
+  "subtitle": "Scientific, Technical, and Administrative Personnel across C-MET",
+  "centres": [
+    {
+      "id": "headquarters",
+      "name": "Head Quarter",
+      "groups": [
+        {
+          "groupName": "Scientific & Technical Staff",
+          "count": 2,
+          "members": [
+            {
+              "empId": "2066",
+              "name": "Dr. R. RATHEESH",
+              "designation": "Director General",
+              "profileUrl": "/index.php/dr-r-ratheesh",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/dg.jpg?itok=zOTpqB4E"
+            },
+            {
+              "empId": "1183",
+              "name": "Dr.S.B.RANE",
+              "designation": "Program Coordinator (Additional Charge), Scientist F",
+              "profileUrl": "/index.php/drsbrane",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.%20Rane.jpg?itok=3hAzvB6w"
+            }
+          ]
+        },
+        {
+          "groupName": "Administrative & Support Staff",
+          "count": 4,
+          "members": [
+            {
+              "empId": "",
+              "name": "Mr. A. Rahman",
+              "designation": "Registrar",
+              "profileUrl": "/index.php/node/4031",
+              "photoUrl": null
+            },
+            {
+              "empId": "1394",
+              "name": "Mr. PRITAM SAHA",
+              "designation": "Sr. Finance Officer",
+              "profileUrl": "/index.php/mr-pritam-saha",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Shri.-Pritam-Saha.jpg?itok=0VbQ7PXA"
+            },
+            {
+              "empId": "1168",
+              "name": "Mrs.A.C.BELHE",
+              "designation": "OA-II",
+              "profileUrl": "/index.php/mrsacbelhe",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Smt.%20A.%20C.%20Belhe.jpg?itok=C-oP73ec"
+            },
+            {
+              "empId": "1117",
+              "name": "Mrs.A.P.PADALIKAR",
+              "designation": "OA-II",
+              "profileUrl": "/index.php/mrsappadalikar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Smt.%20A.%20P.%20Padalikar.jpg?itok=e5xhZGN5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pune",
+      "name": "Pune Laboratory",
+      "groups": [
+        {
+          "groupName": "Scientific & Technical Staff",
+          "count": 22,
+          "members": [
+            {
+              "empId": "1201",
+              "name": "Dr.M.V.KULKARNI",
+              "designation": "Centre Head Pune, Scientist F",
+              "profileUrl": "/index.php/drmvkulkarni",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.%20M.%20V.%20Kulkarni.jpg?itok=khE4buzz"
+            },
+            {
+              "empId": "1183",
+              "name": "Dr.S.B.RANE",
+              "designation": "Program Coordinator (Additional Charge), Scientist F",
+              "profileUrl": "/index.php/drsbrane",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.%20Rane.jpg?itok=3hAzvB6w"
+            },
+            {
+              "empId": "1182",
+              "name": "Dr.Mrs.V.B.RAUT",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/drmrsvbraut",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/varsha%20raut_0.jpg?itok=CwKCppzp"
+            },
+            {
+              "empId": "1193",
+              "name": "Dr.Mrs.SHANY JOSEPH",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/drmrsshany-joseph",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/shany%20joseph.jpg?itok=-JC5wl1n"
+            },
+            {
+              "empId": "1190",
+              "name": "Dr.P.V.ADHYAPAK",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/drpvadhyapak",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/p.v.adhyapak.jpg?itok=NvriaCKk"
+            },
+            {
+              "empId": "1108",
+              "name": "Mr.R.MARIMUTHU",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/mrrmarimuthu",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Shri%20R.%20Marimuthu.jpg?itok=ZjKaqfx8"
+            },
+            {
+              "empId": "3188",
+              "name": "Dr. RAMACHNDRA S. KALUBARME",
+              "designation": "Incharge Admin, Scientist D",
+              "profileUrl": "/index.php/dr-ramachndra-s-kalubarme",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/ramachandra-c-web.jpg?itok=xD7n5Lp9"
+            },
+            {
+              "empId": "1336",
+              "name": "Dr.R.R.HAWALDAR",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/drrrhawaldar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/hawaldar.png?itok=PbDlD0S1"
+            },
+            {
+              "empId": "1508",
+              "name": "Dr NAGESHWAR D KHUPSE",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-nageshwar-d-khupse",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr%20Nageshwar%20D%20Khupse-PHOTO.jpg?itok=9mr99M1E"
+            },
+            {
+              "empId": "1277",
+              "name": "Dr.S.S.ARBUJ",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/drssarbuj",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Sudhir%20Arbuj%20photo%202.JPG?itok=DpGTuzvd"
+            },
+            {
+              "empId": "1291",
+              "name": "Dr.M.D.SHINDE",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/drmdshinde",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/manish1.jpg?itok=viKV8T0M"
+            },
+            {
+              "empId": "1330",
+              "name": "Dr.R.P.PANMAND",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/drrppanmand",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/panmand_0.png?itok=i6rJcgnS"
+            },
+            {
+              "empId": "1290",
+              "name": "Dr.G.G.UMARJI",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/drggumarji",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Govind.JPG?itok=nTUn0XMS"
+            },
+            {
+              "empId": "1469",
+              "name": "Dr. R.V. KASHID",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/node/3452",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/RVK%20%281%29.jpeg?itok=QF_Jj8HG"
+            },
+            {
+              "empId": "1170",
+              "name": "Dr.Smt.V.D.GIRAMKAR",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrsvdgiramkar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/v.d.giramkar.jpg?itok=o6GPgBIw"
+            },
+            {
+              "empId": "1186",
+              "name": "Dr.J.D.AMBEKAR",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrjdambekar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/ambekar.jpg?itok=InyF7p4Z"
+            },
+            {
+              "empId": "1185",
+              "name": "Dr. (Mrs.) S. R. Damkale",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrssrdamkale",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/S.%20R.%20Damkale.jpg?itok=SLbBC4bY"
+            },
+            {
+              "empId": "1144",
+              "name": "Mr.B.S.JADHAV",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrbsjadhav",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/b.s.jadhav.jpg?itok=Hr5jcN8i"
+            },
+            {
+              "empId": "1205",
+              "name": "Dr. .S.D. NAIK",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/mrssdnaik",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Smt.%20S.%20D.%20Naik.jpg?itok=R9KIQaAO"
+            },
+            {
+              "empId": "1331",
+              "name": "Ms.S.A.MAHAPURE",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/mssamahapure-0",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Sonali-A-Mahapure--ST-III.png?itok=rkRkNOm4"
+            },
+            {
+              "empId": "1341",
+              "name": "Mr.JANARDHAN RAO G.",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/mrjanardhan-rao-g",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/janardhan.png?itok=-rbqgd4S"
+            },
+            {
+              "empId": "1471",
+              "name": "Ms. R.S. BALLAL",
+              "designation": "ST - III",
+              "profileUrl": "/index.php/node/3453",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/reshma.jpg?itok=SbK634ar"
+            }
+          ]
+        },
+        {
+          "groupName": "Administrative & Support Staff",
+          "count": 4,
+          "members": [
+            {
+              "empId": "1143",
+              "name": "Mr.R.M.DAMKALE",
+              "designation": "OA-III",
+              "profileUrl": "/index.php/mrrmdamkale",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/R.M.Damkale_0.png?itok=oOznGOY2"
+            },
+            {
+              "empId": "1209",
+              "name": "Mr.S.M.PARSANKAR",
+              "designation": "OA-III",
+              "profileUrl": "/index.php/mrsmparsankar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Sandeep%20M.%20Parsankar%20%28SA-I%29%20.jpg?itok=kQPt22tP"
+            },
+            {
+              "empId": "1345",
+              "name": "Mr.V.R.KONDHALKAR",
+              "designation": "Office Clerk",
+              "profileUrl": "/index.php/mrvrkondhalkar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/V.R.Kondhalkar.png?itok=hF3bCruF"
+            },
+            {
+              "empId": "1346",
+              "name": "Mr.R.S.BAGAD",
+              "designation": "Office Clerk",
+              "profileUrl": "/index.php/mrrsbagad",
+              "photoUrl": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad Laboratory",
+      "groups": [
+        {
+          "groupName": "Scientific & Technical Staff",
+          "count": 20,
+          "members": [
+            {
+              "empId": "2054",
+              "name": "Dr.S. RAJESH KUMAR",
+              "designation": "Centre Head Hyderabad, Scientist F",
+              "profileUrl": "/index.php/drs-rajesh-kumar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/rajesh-pp-1.jpg?itok=7TN-p127"
+            },
+            {
+              "empId": "2053",
+              "name": "Dr.RAGHU C REDDY",
+              "designation": "Scientist F",
+              "profileUrl": "/index.php/drraghu-c-reddy",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/rcreddy.jpg?itok=4tji1EwY"
+            },
+            {
+              "empId": "2049",
+              "name": "Dr.Y. PURUSHOTHAM",
+              "designation": "Scientist F",
+              "profileUrl": "/index.php/node/3991",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/DrYP-pp.jpg?itok=6nbev4WK"
+            },
+            {
+              "empId": "2050",
+              "name": "Dr.U. RAMBABU",
+              "designation": "Scientist F",
+              "profileUrl": "/index.php/dru-rambabu",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/u%20rambabu.jpg?itok=MBIeCJ0G"
+            },
+            {
+              "empId": "2059",
+              "name": "Dr. SANDEEP MAHAJAN",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/dr-sandeep-mahajan",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/MAHAJAN.jpg?itok=p4H9DIar"
+            },
+            {
+              "empId": "2069",
+              "name": "Dr. AJAY KAUSHAL (Working in C-MET, Hyderabad)",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/dr-ajay-kaushal-working-c-met-hyderabad",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/ajay.jpg?itok=KyfPz_S_"
+            },
+            {
+              "empId": "2067",
+              "name": "Dr. AKSHDEEP SHARMA",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-akshdeep-sharma",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr%20A%20D%20Sharma.jpg?itok=i7x94O2V"
+            },
+            {
+              "empId": "2043",
+              "name": "Mrs.K.BHARATHI",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/mrskbharathi",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/bharathi.jpg?itok=K1Hg13t9"
+            },
+            {
+              "empId": "2071",
+              "name": "Dr. NARENDAR NASANI",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/dr-narendar-nasani-temporarily-working-hyderabad-lab",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.-Narendar-Nasani.jpg?itok=J5o9T-ji"
+            },
+            {
+              "empId": "2058",
+              "name": "Dr. M.V. ROKADE",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/dr-mv-rokade",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/manikrao_1.png?itok=t8zMRIKh"
+            },
+            {
+              "empId": "2034",
+              "name": "Mr.CH. SUDHEER",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrch-sudheer",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/sudheer.jpg?itok=rqKk7vnH"
+            },
+            {
+              "empId": "2040",
+              "name": "Mr. M. RAMANAJI",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mr-m-ramanaji",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/mramanaji.jpg?itok=TGDKH3ED"
+            },
+            {
+              "empId": "2015",
+              "name": "Mr.K. BALARAJU",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrk-balaraju",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/k%20balaraju.jpg?itok=fa980YSL"
+            },
+            {
+              "empId": "2060",
+              "name": "Mr.BHUKYA MAHENDER",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/mrbhukya-mahender",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/mahender.png?itok=KKAAewde"
+            },
+            {
+              "empId": "2072",
+              "name": "SRIMAN NARAYANA TADKA",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/sriman-narayana-tadka",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/tadka.png?itok=nwvFc15J"
+            },
+            {
+              "empId": "2063",
+              "name": "Mr. P.P. SRINIVASA KUMAR",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/mr-pp-srinivasa-kumar",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/pp-srinu.jpg?itok=BknbMH_H"
+            },
+            {
+              "empId": "2064",
+              "name": "Mr. C. KISHORE",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/mr-c-kishore",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/kishore.png?itok=3U5WIBEv"
+            },
+            {
+              "empId": "2065",
+              "name": "Mr. MOWLALI SHAIK",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/mr-mowlali-shaik",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/MOWLALI1.jpg?itok=VFMIvtg7"
+            },
+            {
+              "empId": "2019",
+              "name": "Mr. ANGAD CHOUDARY",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/mr-angad-choudary",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/angad.png?itok=sSJjJZA4"
+            },
+            {
+              "empId": "2062",
+              "name": "Dr. RAMASWAMY KADARI",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/dr-ramaswamy-kadari",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/ramaswamy.png?itok=niu7Z_n-"
+            }
+          ]
+        },
+        {
+          "groupName": "Administrative & Support Staff",
+          "count": 10,
+          "members": [
+            {
+              "empId": "2074",
+              "name": "Ch Raghuveer",
+              "designation": "Administrative Officer",
+              "profileUrl": "/index.php/node/4036",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Ch%20Raghuveer.jpg?itok=eLwvHk2I"
+            },
+            {
+              "empId": "2039",
+              "name": "Mr.V. NAGESWARA RAO",
+              "designation": "Finance Officer",
+              "profileUrl": "/index.php/mrv-nageswara-rao",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/vn%20rao.jpg?itok=8kPIlYmo"
+            },
+            {
+              "empId": "2021",
+              "name": "Mrs.A. KAUSALYA",
+              "designation": "OA-II",
+              "profileUrl": "/index.php/mrsa-kausalya",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/kausalya.jpg?itok=TxfxEvjZ"
+            },
+            {
+              "empId": "2070",
+              "name": "Mr. T. AVINASH",
+              "designation": "OA-II",
+              "profileUrl": "/index.php/mr-t-avinash",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/avinash.jpg?itok=tUtoz_qx"
+            },
+            {
+              "empId": "2025",
+              "name": "Mr.ALUVALA SAHADEV",
+              "designation": "OA-III",
+              "profileUrl": "/index.php/mraluvala-sahadev",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/a%20sahadev.jpg?itok=vy-tHHyr"
+            },
+            {
+              "empId": "2052",
+              "name": "Mr.K. V. S. KRISHNA PRASAD",
+              "designation": "OA-III",
+              "profileUrl": "/index.php/mrk-v-s-krishna-prasad",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/krishna%20prasad.jpg?itok=nCSsrpv1"
+            },
+            {
+              "empId": "2061",
+              "name": "Mr. ASHWANI KUMAR TIWARI",
+              "designation": "Office Clerk",
+              "profileUrl": "/index.php/mr-ashwani-kumar-tiwari",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/tiwari.jpeg?itok=q7KBxfGY"
+            },
+            {
+              "empId": "2023",
+              "name": "Mr.LAKSHMAN",
+              "designation": "SM - I",
+              "profileUrl": "/index.php/mrlakshman",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/laxman.jpg?itok=WZk8R9j5"
+            },
+            {
+              "empId": "2013",
+              "name": "Mrs.K. PADMA",
+              "designation": "SM - I",
+              "profileUrl": "/index.php/mrsk-padma",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/padma.jpg?itok=DVkWI7p5"
+            },
+            {
+              "empId": "2073",
+              "name": "Mr. V. RAJINIKANTH",
+              "designation": "MTA",
+              "profileUrl": "/index.php/node/4052",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/rajinikanth.jpg?itok=3feg8MM8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thrissur",
+      "name": "Thrissur Laboratory",
+      "groups": [
+        {
+          "groupName": "Scientific & Technical Staff",
+          "count": 23,
+          "members": [
+            {
+              "empId": "2049",
+              "name": "Dr.Y. PURUSHOTHAM",
+              "designation": "Centre Head Thrissur, Scientist F",
+              "profileUrl": "/index.php/dry-purushotham",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/yp.jpg?itok=xGdzkWC3"
+            },
+            {
+              "empId": "3148",
+              "name": "Dr. S SANKARA NARAYANAN POTTY",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/dr-s-sankara-narayanan-potty",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/s%20n%20potty.png?itok=wm0ynKZr"
+            },
+            {
+              "empId": "3185",
+              "name": "Dr.A SEEMA",
+              "designation": "Scientitst E",
+              "profileUrl": "/index.php/dra-seema",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/seema_0.png?itok=pfl1JSB0"
+            },
+            {
+              "empId": "3175",
+              "name": "Dr. STANLY JACOB K",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-stanly-jacob-k",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/stanly.png?itok=_zefZhoZ"
+            },
+            {
+              "empId": "3176",
+              "name": "Dr. RADHIKA T",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-radhika-t",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Radhika.png?itok=E4by9BPU"
+            },
+            {
+              "empId": "1396",
+              "name": "Dr. A. ARUL KASHMIR",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-arul-kashmir",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.-A.-Arul-Kashmir.jpg?itok=Baj6pL0y"
+            },
+            {
+              "empId": "3186",
+              "name": "Dr. KARTHIK T",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/dr-karthik-t",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr%20Karthik%20-%20Sci%20C.jpg?itok=5B88kuQo"
+            },
+            {
+              "empId": "3195",
+              "name": "Dr. DIGAMBAR Y. NADARGI",
+              "designation": "Scientist D",
+              "profileUrl": "/index.php/node/3576",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Dr.%20Digambar.jpg?itok=8g_agBUD"
+            },
+            {
+              "empId": "3172",
+              "name": "M N MURALIDHARAN",
+              "designation": "Scientist C",
+              "profileUrl": "/index.php/m-n-muralidharan",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Muralidharan.png?itok=-0K2n5-S"
+            },
+            {
+              "empId": "3183",
+              "name": "ABHISEK CHOUDHARY",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/abhisek-choudhary",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Abhisek.jpg?itok=jS_cZ6k8"
+            },
+            {
+              "empId": "3193",
+              "name": "Dr. RAPAKA  S CHANDRA BOSE",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/node/3443",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/EMP%20ID_3193_Rapaka%20Bose.jpg?itok=W-YbwU6v"
+            },
+            {
+              "empId": "3165",
+              "name": "RANI PANICKER N",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/rani-panicker-n",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/rani.png?itok=81O5K2Xo"
+            },
+            {
+              "empId": "3196",
+              "name": "Dr. BHAGYASHRI BHANGARE KISAN",
+              "designation": "Scientist B",
+              "profileUrl": "/index.php/node/3577",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/BKB_Photo.jpg?itok=ITW5kgfH"
+            },
+            {
+              "empId": "3162",
+              "name": "VASANTHAKUMARI K G",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/vasanthakumari-k-g",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/vasanthakumari.png?itok=T3JxSr-I"
+            },
+            {
+              "empId": "3122",
+              "name": "E K SUNNY",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/e-k-sunny",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Sunny%20E%20K_0.png?itok=rUmMT8Fj"
+            },
+            {
+              "empId": "3121",
+              "name": "PRIYADARSINI V",
+              "designation": "ST - VI",
+              "profileUrl": "/index.php/priyadarsini-v",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/priya_0.png?itok=db_nlrz1"
+            },
+            {
+              "empId": "3130",
+              "name": "K SIVANANDAN",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/k-sivanandan",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/sivanandan.png?itok=DPEqLtJH"
+            },
+            {
+              "empId": "3146",
+              "name": "I PACKIASELVAM",
+              "designation": "ST - V",
+              "profileUrl": "/index.php/i-packiaselvam",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/selvam.png?itok=XGfbAs-n"
+            },
+            {
+              "empId": "3184",
+              "name": "Mr.R. SRIDHARKRISHNA",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/mrr-sridharkrishna",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/sridhar.png?itok=1a4v2f2Z"
+            },
+            {
+              "empId": "3194",
+              "name": "PRAVIN SADASHIV KADHANE",
+              "designation": "Scientific Assistant - IV",
+              "profileUrl": "/index.php/node/3444",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/EMP%20ID_3194_Pravin%20Kadhane.jpg?itok=p0JywalS"
+            },
+            {
+              "empId": "3179",
+              "name": "N S ARUN",
+              "designation": "ST - IV",
+              "profileUrl": "/index.php/n-s-arun",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/arun.png?itok=17HSw6sM"
+            },
+            {
+              "empId": "3173",
+              "name": "S SUSANTH",
+              "designation": "ST - III",
+              "profileUrl": "/index.php/s-susanth",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/susanth.png?itok=MdPxOYin"
+            },
+            {
+              "empId": "3192",
+              "name": "MUHAMMED SHAFI S",
+              "designation": "Scientific Assistant - III",
+              "profileUrl": "/index.php/node/3445",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/EMP%20ID_3192_Muhammed%20Shafi%20S.jpg?itok=iwD-ZCp7"
+            }
+          ]
+        },
+        {
+          "groupName": "Administrative & Support Staff",
+          "count": 8,
+          "members": [
+            {
+              "empId": "3169",
+              "name": "ANILKUMAR T K",
+              "designation": "Administrative Officer",
+              "profileUrl": "/index.php/anilkumar-t-k",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/Anilkumar.png?itok=3g6d4Wsv"
+            },
+            {
+              "empId": "3138",
+              "name": "T PARAMASIVAN",
+              "designation": "SA-VI",
+              "profileUrl": "/index.php/t-paramasivan",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/paramasivam.png?itok=g_-GQ6cP"
+            },
+            {
+              "empId": "3164",
+              "name": "K N INDIRA",
+              "designation": "SSA - V",
+              "profileUrl": "/index.php/k-n-indira",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/indira.png?itok=g4mzjTVc"
+            },
+            {
+              "empId": "3163",
+              "name": "S R DEEPIKA",
+              "designation": "SSA - V",
+              "profileUrl": "/index.php/s-r-deepika",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/deepika_0.png?itok=6_mGfFo7"
+            },
+            {
+              "empId": "3189",
+              "name": "KARTHIK KRISHNA PRASAD",
+              "designation": "Office Clerk SA - III",
+              "profileUrl": "/index.php/node/3446",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/EMP%20ID_3189_karthik%20Prasad.jpg?itok=Wi4qoYoH"
+            },
+            {
+              "empId": "3117",
+              "name": "M B KRISHNADAS",
+              "designation": "SA - II",
+              "profileUrl": "/index.php/m-b-krishnadas",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/krishnadas.png?itok=iLJIb_ue"
+            },
+            {
+              "empId": "3174",
+              "name": "M P BINDUMOL",
+              "designation": "SA-IV",
+              "profileUrl": "/index.php/m-p-bindumol",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/bindumol.png?itok=SGTpJui2"
+            },
+            {
+              "empId": "3137",
+              "name": "V M SIVARAMAN",
+              "designation": "SA - II",
+              "profileUrl": "/index.php/v-m-sivaraman",
+              "photoUrl": "https://cmet.gov.in/sites/default/files/styles/thumbnail/public/emp-photos/sivaraman.png?itok=mj1a_nN2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lastUpdated": "2024-03-25"
+}

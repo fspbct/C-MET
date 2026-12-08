@@ -1,0 +1,26 @@
+# Dependencies
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+
+# Netlify
+**/.netlify/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+**/dist/
+**/build/
+
+# Testing
+**/coverage/
+**/playwright-report/
+**/test-results/
+
+# OS files
+.DS_Store

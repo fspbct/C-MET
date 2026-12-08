@@ -1,0 +1,57 @@
+[
+  {
+    "id": "notice-001",
+    "title": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System",
+    "category": "Tender",
+    "publishDate": "2026-10-15",
+    "expiryDate": "2026-12-01",
+    "linkUrl": "/tenders#PN-ADM-TEN-002-2026",
+    "isNew": true,
+    "isUrgent": true,
+    "centre": "Pune"
+  },
+  {
+    "id": "notice-002",
+    "title": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC)",
+    "category": "Job",
+    "publishDate": "2026-10-10",
+    "expiryDate": "2026-11-30",
+    "linkUrl": "/jobs/selected",
+    "isNew": true,
+    "isUrgent": false,
+    "centre": "HQ"
+  },
+  {
+    "id": "notice-003",
+    "title": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR)",
+    "category": "Job",
+    "publishDate": "2026-10-08",
+    "expiryDate": "2026-11-30",
+    "linkUrl": "/jobs/selected",
+    "isNew": true,
+    "isUrgent": false,
+    "centre": "HQ"
+  },
+  {
+    "id": "notice-004",
+    "title": "CORRIGENDUM 1: Extension of last date of bid submission for Procurement of Laue Diffractometer",
+    "category": "Corrigendum",
+    "publishDate": "2026-10-05",
+    "expiryDate": "2026-11-15",
+    "linkUrl": "/tenders",
+    "isNew": false,
+    "isUrgent": true,
+    "centre": "Thrissur"
+  },
+  {
+    "id": "notice-005",
+    "title": "Walk-in Interviews for Project Associate positions under International Collaborative Research",
+    "category": "Job",
+    "publishDate": "2026-10-01",
+    "expiryDate": "2026-11-20",
+    "linkUrl": "/jobs",
+    "isNew": false,
+    "isUrgent": false,
+    "centre": "Hyderabad"
+  }
+]

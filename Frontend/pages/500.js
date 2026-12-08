@@ -1,0 +1,80 @@
+import React from 'react';
+import NextLink from 'next/link';
+import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
+import { useTranslation } from 'next-i18next';
+import Container from '@mui/material/Container';
+import Typography from '@mui/material/Typography';
+import Button from '@mui/material/Button';
+import Paper from '@mui/material/Paper';
+import HomeIcon from '@mui/icons-material/Home';
+import AppLayout from '@/components/layout/AppLayout';
+import Seo from '@/components/common/Seo';
+
+export default function Custom500() {
+  const { t } = useTranslation('common');
+
+  return (
+    <AppLayout>
+      <Seo title="500 - Server Error" description="An unexpected error occurred on the server." />
+      <Container maxWidth="md" sx={{ py: 8 }}>
+        <Paper
+          elevation={0}
+          sx={{
+            p: { xs: 4, md: 6 },
+            textAlign: 'center',
+            border: 1,
+            borderColor: 'divider',
+            borderRadius: 2,
+          }}
+        >
+          <Typography
+            variant="h1"
+            component="div"
+            sx={{
+              fontSize: { xs: '4rem', md: '6rem' },
+              fontWeight: 800,
+              color: 'error.main',
+              lineHeight: 1,
+              mb: 2,
+            }}
+          >
+            500
+          </Typography>
+
+          <Typography variant="h4" component="h1" gutterBottom sx={{ fontWeight: 700 }}>
+            Server Error / सर्वर त्रुटि
+          </Typography>
+
+          <Typography
+            variant="body1"
+            color="text.secondary"
+            sx={{ maxWidth: 500, mx: 'auto', mb: 4 }}
+          >
+            An unexpected error occurred on the server. Please try refreshing or return to the
+            homepage.
+          </Typography>
+
+          <NextLink href="/" passHref legacyBehavior>
+            <Button
+              variant="contained"
+              color="primary"
+              size="large"
+              startIcon={<HomeIcon />}
+              sx={{ fontWeight: 600 }}
+            >
+              {t('nav.home')}
+            </Button>
+          </NextLink>
+        </Paper>
+      </Container>
+    </AppLayout>
+  );
+}
+
+export async function getStaticProps({ locale }) {
+  return {
+    props: {
+      ...(await serverSideTranslations(locale || 'en', ['common'])),
+    },
+  };
+}

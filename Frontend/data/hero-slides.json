@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Micro-Electro-Mechanical Systems (MEMS) Cleanroom",
+    "caption": "State-of-the-art cleanroom facility for sensor fabrication, thin film deposition, and lithography",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj",
+    "href": "/research"
+  },
+  {
+    "id": 2,
+    "title": "Requests for Proposal (RFP) & Expression of Interest",
+    "caption": "Inviting industry and academic partners for technology transfer and collaborative R&D",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/RFPs-1.jpg?itok=U2X5aBqU",
+    "href": "/tenders"
+  },
+  {
+    "id": 3,
+    "title": "Har Ghar Tiranga National Campaign",
+    "caption": "Celebrating 75+ years of Indian Independence and fostering nation building through science",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/HGT%20Website%20Banner1.jpg?itok=xjij4kY7",
+    "href": "https://harghartiranga.com/"
+  },
+  {
+    "id": 4,
+    "title": "Swachhata Pakhwada 2026",
+    "caption": "Fostering environmental responsibility and green laboratory practices across all campuses",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/swachhataFeb-2026.jpg?itok=D_omas-8",
+    "href": "/about"
+  },
+  {
+    "id": 5,
+    "title": "Swachhata Hi Seva Initiative",
+    "caption": "Institutional dedication towards sustainable campuses and resource circularity",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/swachhataHiSeva-2025-1.jpg?itok=2eJnqGSe",
+    "href": "/about"
+  },
+  {
+    "id": 6,
+    "title": "C-MET Tricolour Celebration",
+    "caption": "Unified spirit of scientific excellence at Pune Headquarters, Hyderabad and Thrissur",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/cmettirangha.jpg?itok=TS1_5FqC",
+    "href": "/about"
+  },
+  {
+    "id": 7,
+    "title": "Tec-Verse Technology Conclave",
+    "caption": "Promoting indigenous electronic materials and industry-readiness in national electronics",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/tec-verse.jpg?itok=Jf9YW5sq",
+    "href": "/research"
+  },
+  {
+    "id": 8,
+    "title": "National Flag Observance Campaign",
+    "caption": "Azadi Ka Amrit Mahotsav initiatives at C-MET campuses nationwide",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/harghartiranga-web.jpg?itok=wNBoKSYB",
+    "href": "https://harghartiranga.com/"
+  },
+  {
+    "id": 9,
+    "title": "Student Internships & Dissertations",
+    "caption": "Empowering youth in advanced material science, sensors, and electronic packaging",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/INTERNSHIP.jpg?itok=UjC32fdE",
+    "href": "/careers/internships"
+  },
+  {
+    "id": 10,
+    "title": "Inductively Coupled Plasma Mass Spectrometry (ICP-MS)",
+    "caption": "Ultra-trace elemental characterization supporting national semiconductor and RoHS requirements",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ICP-MS.jpg?itok=SP2ufhy9",
+    "href": "/services/saif"
+  },
+  {
+    "id": 11,
+    "title": "Oxygen, Nitrogen & Hydrogen (ONH) Analyzer",
+    "caption": "High precision inert gas determinator for strategic ultra-high purity refractory metals",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ONH.jpg?itok=x7cV2XXR",
+    "href": "/services/saif"
+  },
+  {
+    "id": 12,
+    "title": "Advanced Electronic Materials R&D",
+    "caption": "Innovating supercapacitors, quantum dots, solar cells, and transparent conducting oxides",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/slide2_0.jpg?itok=dx5H_fPH",
+    "href": "/research"
+  },
+  {
+    "id": 13,
+    "title": "MEMS Sensor Development Laboratory",
+    "caption": "Piezoelectric resonators, toxic gas sensors, and high-temperature actuators",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/MEMS.jpg?itok=66tvwQpb",
+    "href": "/research"
+  },
+  {
+    "id": 14,
+    "title": "Tri-City Laboratory Network",
+    "caption": "Integrated capabilities spanning Pune HQ, Hyderabad pure metals, and Thrissur ceramics",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/LABS.jpg?itok=1hie0WwN",
+    "href": "/centres"
+  }
+]
+

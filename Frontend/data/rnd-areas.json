@@ -1,0 +1,92 @@
+[
+  {
+    "id": "electronic-packaging",
+    "title": "Integrated Electronics Packaging",
+    "shortTitle": "Packaging & LTCC",
+    "summary": "Low Temperature Co-Fired Ceramic (LTCC) technology for high-density, hermetic multilayer circuit boards with embedded passives.",
+    "detailedDescription": "C-MET has been pioneering Low Temperature Co-Fired Ceramic (LTCC) technology since 2006. LTCC combines multilayer ceramic tape casting, precision micro-via punching, screen-printing of thick film pastes, and co-firing at sub-900°C temperatures to deliver compact modules for radar, wireless communication, and aerospace.",
+    "associatedCentres": ["pune"],
+    "keyCapabilities": [
+      "Tape casting of ceramic green tapes",
+      "Via punching (down to 100 μm diameter)",
+      "High-precision screen printing of conductive, resistive, and dielectric pastes",
+      "Isostatic lamination and controlled profile sintering"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj"
+  },
+  {
+    "id": "e-waste-rohs",
+    "title": "Electronic Waste and RoHS",
+    "shortTitle": "E-Waste & RoHS",
+    "summary": "Indigenous recycling technologies for valuable and hazardous materials extraction from electronic scrap with NABL RoHS compliance testing.",
+    "detailedDescription": "Replacement of electronic equipment is very often necessary due to rapid technological progress, creating massive e-waste streams. C-MET develops sustainable hydrometallurgical and pyrometallurgical processes to reclaim precious metals (Au, Ag, Pd), base metals (Cu, Al), and critical metals (Li, Co) while providing certified RoHS testing under IEC 62321.",
+    "associatedCentres": ["hyderabad"],
+    "keyCapabilities": [
+      "Printed Circuit Board (PCB) disassembly and metal leaching",
+      "Spent Li-ion battery recycling pilot plant",
+      "Solar photovoltaic panel delamination and Si recovery",
+      "RoHS toxic substance screening (Pb, Cd, Hg, Cr6+, PBBs, PBDEs, Phthalates)"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/ewaste-building.jpg"
+  },
+  {
+    "id": "nanomaterials",
+    "title": "Nanomaterials and Devices",
+    "shortTitle": "Nanomaterials",
+    "summary": "Engineered nanomaterials and 2D quantum structures for energy conversion, advanced optics, and miniaturized smart electronics.",
+    "detailedDescription": "Nanomaterials and nanostructures play a critical role in recent advancements in energy storage, catalytic conversion, and flexible electronics. C-MET synthesizes metal oxides, quantum dots, graphene nanosheets, and MXenes with controlled morphology and high surface areas.",
+    "associatedCentres": ["pune", "thrissur"],
+    "keyCapabilities": [
+      "Hydrothermal, sol-gel, and chemical vapour deposition synthesis",
+      "High surface-area graphene and aerogel fabrication",
+      "Nanoscale thin film deposition",
+      "Photoluminescence and UV-Vis spectroscopy"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/MEMS.jpg?itok=66tvwQpb"
+  },
+  {
+    "id": "sensors-actuators",
+    "title": "Piezo-sensors and Actuators",
+    "shortTitle": "Sensors & Actuators",
+    "summary": "Smart functional materials and prototypes for environmental gas sensors (H2, NOx, VOCs), biosensors, and piezoelectric transducers.",
+    "detailedDescription": "C-MET Pune develops sensing materials and complete transducer prototypes for industrial safety, automotive, and defence applications. Core work spans Chemiresistive gas sensors, optical fiber sensors, and lead-free piezoelectric actuators for micro-positioning.",
+    "associatedCentres": ["pune"],
+    "keyCapabilities": [
+      "Hydrogen leak detectors for green hydrogen infrastructure",
+      "Room-temperature volatile organic compound (VOC) sensors",
+      "Piezoelectric bimorph and stack actuators",
+      "Sensor signal conditioning electronics"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ONH.jpg?itok=x7cV2XXR"
+  },
+  {
+    "id": "renewable-energy",
+    "title": "Materials for Renewable Energy",
+    "shortTitle": "Renewable Energy",
+    "summary": "Novel materials for solar cells, supercapacitors, lithium-ion, and sodium-ion batteries driving clean energy independence.",
+    "detailedDescription": "Addressing India's strategic push towards decarbonisation, C-MET investigates high-efficiency perovskite solar materials, solid-state electrolytes, and high-energy-density cathode materials for next-generation electric mobility and grid storage.",
+    "associatedCentres": ["pune", "thrissur"],
+    "keyCapabilities": [
+      "Perovskite and dye-sensitized solar cell fabrication",
+      "Asymmetric supercapacitor pouch cell assembly",
+      "Battery electrode slurry preparation and automated coating",
+      "Galvanostatic charge-discharge and electrochemical impedance spectroscopy"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/slide2_0.jpg?itok=dx5H_fPH"
+  },
+  {
+    "id": "ultra-high-purity",
+    "title": "Ultra High Purity Materials",
+    "shortTitle": "High Purity Materials",
+    "summary": "Refining and purification of strategic metals and semiconductor chemicals to 6N and 7N (99.99999%) purity levels.",
+    "detailedDescription": "Semiconductor fabrication and strategic optical detectors mandate ultra-pure feedstocks. C-MET Hyderabad is the premier national facility for refining Gallium, Indium, Tellurium, Cadmium, Tantalum, and Niobium to electronic grades.",
+    "associatedCentres": ["hyderabad"],
+    "keyCapabilities": [
+      "Vacuum distillation and fractional crystallization",
+      "Zone refining of tellurium and cadmium",
+      "Inductively Coupled Plasma Mass Spectrometry (ICP-MS) trace analysis",
+      "Clean-room chemical processing and packaging"
+    ],
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ICP-MS.jpg?itok=SP2ufhy9"
+  }
+]

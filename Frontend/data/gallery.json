@@ -1,0 +1,134 @@
+[
+  {
+    "id": "gal-seed-001",
+    "title": {
+      "en": "Swachhata Pakhwada 2026 Awareness Drive",
+      "hi": "स्वच्छता पखवाड़ा 2026 जागरूकता अभियान"
+    },
+    "caption": {
+      "en": "Scientists and staff participating in campus cleanliness and green laboratory pledge across C-MET.",
+      "hi": "सी-मेट परिसरों में स्वच्छता एवं हरित प्रयोगशाला शपथ में वैज्ञानिकों एवं कर्मचारियों की सहभागिता।"
+    },
+    "event": "Swachhata Pakhwada 2026",
+    "eventDate": "2026-02-15",
+    "centre": "Pune",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/swachhataFeb-2026.jpg?itok=D_omas-8",
+    "sizeKb": 310,
+    "uploadedBy": "superadmin",
+    "uploadedByName": "Dr. R. Ratheesh (Super Admin)",
+    "uploadedByRole": "super_admin",
+    "createdAt": "2026-02-15T10:30:00.000Z",
+    "updatedAt": "2026-02-15T10:30:00.000Z"
+  },
+  {
+    "id": "gal-seed-002",
+    "title": {
+      "en": "MEMS Cleanroom & Sensor Prototyping Laboratory",
+      "hi": "एमईएमएस क्लीनरूम एवं सेंसर प्रोटोटाइपिंग प्रयोगशाला"
+    },
+    "caption": {
+      "en": "Thin-film deposition and lithography cleanroom facility supporting strategic sensor development.",
+      "hi": "रणनीतिक सेंसर विकास हेतु थिन-फिल्म एवं लिथोग्राफी क्लीनरूम सुविधा।"
+    },
+    "event": "Laboratory Infrastructure",
+    "eventDate": "2026-01-22",
+    "centre": "Pune",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj",
+    "sizeKb": 285,
+    "uploadedBy": "admin",
+    "uploadedByName": "Dr. A. Kulkarni (Admin)",
+    "uploadedByRole": "admin",
+    "createdAt": "2026-01-22T09:15:00.000Z",
+    "updatedAt": "2026-01-22T09:15:00.000Z"
+  },
+  {
+    "id": "gal-seed-003",
+    "title": {
+      "en": "Tec-Verse Indigenous Electronic Materials Conclave",
+      "hi": "टेक-वर्स स्वदेशी इलेक्ट्रॉनिक सामग्री सम्मेलन"
+    },
+    "caption": {
+      "en": "Industry showcase of indigenous LTCC, ultra-high purity metals, and solar materials.",
+      "hi": "स्वदेशी एलटीसीसी, अति-शुद्ध धातुओं एवं सौर सामग्री का औद्योगिक प्रदर्शन।"
+    },
+    "event": "Tec-Verse Technology Conclave",
+    "eventDate": "2025-11-18",
+    "centre": "All Centres",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/tec-verse.jpg?itok=Jf9YW5sq",
+    "sizeKb": 260,
+    "uploadedBy": "reviewer",
+    "uploadedByName": "Dr. M. Kulkarni (Reviewer)",
+    "uploadedByRole": "reviewer",
+    "createdAt": "2025-11-18T11:00:00.000Z",
+    "updatedAt": "2025-11-18T11:00:00.000Z"
+  },
+  {
+    "id": "gal-seed-004",
+    "title": {
+      "en": "C-MET Pune Headquarters Main Building",
+      "hi": "सी-मेट पुणे मुख्यालय मुख्य भवन"
+    },
+    "caption": {
+      "en": "C-MET Headquarters campus at Panchawati, Pashan Road, Pune.",
+      "hi": "पंचवटी, पाषाण रोड, पुणे स्थित सी-मेट मुख्यालय परिसर।"
+    },
+    "event": "Campus & Laboratories",
+    "eventDate": "2025-08-15",
+    "centre": "Pune",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/pune.jpg",
+    "sizeKb": 240,
+    "uploadedBy": "superadmin",
+    "uploadedByName": "Dr. R. Ratheesh (Super Admin)",
+    "uploadedByRole": "super_admin",
+    "createdAt": "2025-08-15T08:45:00.000Z",
+    "updatedAt": "2025-08-15T08:45:00.000Z"
+  },
+  {
+    "id": "gal-seed-005",
+    "title": {
+      "en": "C-MET Laboratory Research Wing",
+      "hi": "सी-मेट प्रयोगशाला अनुसंधान प्रभाग"
+    },
+    "caption": {
+      "en": "R&D campus housing microwave dielectric ceramics and analytical characterization suites.",
+      "hi": "माइक्रोवेव डाइइलेक्ट्रिक सिरेमिक एवं विश्लेषणात्मक अनुसंधान प्रयोगशाला परिसर।"
+    },
+    "event": "Campus & Laboratories",
+    "eventDate": "2025-07-10",
+    "centre": "Thrissur",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/thrissur.jpg",
+    "sizeKb": 225,
+    "uploadedBy": "admin",
+    "uploadedByName": "Dr. A. Kulkarni (Admin)",
+    "uploadedByRole": "admin",
+    "createdAt": "2025-07-10T10:00:00.000Z",
+    "updatedAt": "2025-07-10T10:00:00.000Z"
+  },
+  {
+    "id": "gal-seed-006",
+    "title": {
+      "en": "Har Ghar Tiranga Celebration Across C-MET",
+      "hi": "सी-मेट में हर घर तिरंगा उत्सव"
+    },
+    "caption": {
+      "en": "Commemorative national campaign held across Pune, Hyderabad, and Thrissur laboratories.",
+      "hi": "पुणे, हैदराबाद एवं त्रिशूर प्रयोगशालाओं में आयोजित राष्ट्रव्यापी अभियान।"
+    },
+    "event": "Har Ghar Tiranga Campaign",
+    "eventDate": "2025-08-14",
+    "centre": "Hyderabad",
+    "visibility": "public",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/HGT%20Website%20Banner1.jpg?itok=xjij4kY7",
+    "sizeKb": 295,
+    "uploadedBy": "reviewer",
+    "uploadedByName": "Dr. M. Kulkarni (Reviewer)",
+    "uploadedByRole": "reviewer",
+    "createdAt": "2025-08-14T12:15:00.000Z",
+    "updatedAt": "2025-08-14T12:15:00.000Z"
+  }
+]

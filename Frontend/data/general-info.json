@@ -1,0 +1,87 @@
+{
+  "title": "General Information",
+  "subtitle": "Officers for Grievances, Liaison and Vigilance Administration",
+  "lead": "Official designated officers for Public & Staff Grievances, Liaison for Persons with Disability, SC/ST, OBC, EWS, and Vigilance Officers across C-MET laboratories.",
+  "sections": [
+    {
+      "id": "grievance-officers",
+      "title": "Public Grievance Officer, Staff Grievance Officer and Assistant Public Grievance Officer",
+      "content": "Designated grievance redressal officers at C-MET:"
+    },
+    {
+      "id": "pwd-sc-st-obc",
+      "title": "Persons with Disability / SC / ST / OBC / EWS Liaison Officers",
+      "content": "Designated liaison officers for special categories and equal opportunities:"
+    },
+    {
+      "id": "vigilance-officers",
+      "title": "Vigilance Officers (VOs)",
+      "content": "Designated Vigilance Officers overseeing institutional integrity across C-MET laboratories:"
+    }
+  ],
+  "grievanceOfficers": [
+    {
+      "role": "Public Grievance Officer",
+      "name": "Dr.S.B.RANE",
+      "address": "Centre for Materals for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+      "designation": "Program Coordinator (Additional Charge), Scientist F",
+      "email": "sunit[at]cmet[dot]gov[dot]in"
+    },
+    {
+      "role": "Assistant Public Grievance Officer",
+      "name": "Dr. R. RATHEESH",
+      "address": "Centre for Materials for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+      "designation": "Director General",
+      "email": "ratheesh[at]cmet[dot]gov[dot]in, ratheeshr[at]yahoo[dot]com"
+    }
+  ],
+  "specialCategoryOfficers": [
+    {
+      "role": "Persons with disability & SC/ST",
+      "name": "Dr. AJAY KAUSHAL (Working in C-MET, Hyderabad)",
+      "address": "Centre for Materals for Electronics Technology (C-MET)\nIDA Phase III, Cherlapally HCL (PO)\nHyderabad - 500 051\nTel: 040-27265673, 27267309 Fax: 040-27261658",
+      "designation": "Scientitst E",
+      "email": "meetuiitr[at]gmail[dot]com"
+    },
+    {
+      "role": "EWS, OBC",
+      "name": "Dr.Mrs.V.B.RAUT",
+      "address": "Centre for Materals for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+      "designation": "Scientitst E",
+      "email": "varsha[at]cmet[dot]gov[dot]in"
+    }
+  ],
+  "vigilanceOfficers": [
+    {
+      "role": "VO",
+      "name": "Dr. STANLY JACOB K",
+      "address": "Centre for Materials for Electronics Technology (C-MET)\nAthani (PO). MG Kavu, Thrissur - 680581\nTel. : +0487-2201757, 2201156-59, Fax: 0487-2201347",
+      "designation": "Scientist D",
+      "email": "stanly[at]cmet[dot]gov[dot]in"
+    },
+    {
+      "role": "VO",
+      "name": "Dr.Y. PURUSHOTHAM",
+      "address": "Centre for Materials for Electronics Technology (C-MET)\nAthani (PO). MG Kavu, Thrissur - 680581\nTel. : +0487-2201757, 2201156-59, Fax: 0487-2201347",
+      "designation": "Centre Head Thrissur, Scientist F",
+      "email": "ypurushotham[at]cmet[dot]gov[dot]in"
+    },
+    {
+      "role": "VO",
+      "name": "Dr.Mrs.SHANY JOSEPH",
+      "address": "Centre for Materals for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+      "designation": "Scientitst E",
+      "email": "shany[at]cmet[dot]gov[dot]in"
+    },
+    {
+      "role": "VO",
+      "name": "Dr.P.V.ADHYAPAK",
+      "address": "Centre for Materals for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+      "designation": "Scientitst E",
+      "email": "adhyapak[at]cmet[dot]gov[dot]in"
+    }
+  ],
+  "attachments": [],
+  "lastUpdated": "2024-03-20"
+}
+

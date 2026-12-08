@@ -1,0 +1,26 @@
+{
+  "title": "Website Certification",
+  "subtitle": "STQC and Security Audit Certification",
+  "lead": "Official website security audit and compliance certification issued for Centre for Materials for Electronics Technology (C-MET).",
+  "sections": [
+    {
+      "id": "certificate",
+      "title": "Website Certification",
+      "content": "Official Security Audit Stage-II Certificate issued by C-DAC / STQC:",
+      "image": {
+        "url": "https://cmet.gov.in/sites/default/files/2024-03/Audit-Certificate-C-MET-Sept2019.jpg",
+        "alt": "website certificate",
+        "caption": "Audit Certificate - C-MET (C-DAC / STQC Compliance)"
+      }
+    }
+  ],
+  "attachments": [
+    {
+      "title": "Website Certification (SecurityAudit-Stage-II-Certificate-by-CDAC.pdf)",
+      "href": "https://cmet.gov.in/sites/default/files/files/SecurityAudit-Stage-II-Certificate-by-CDAC.pdf",
+      "external": true
+    }
+  ],
+  "lastUpdated": "2024-03-01"
+}
+

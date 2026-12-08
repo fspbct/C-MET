@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cmet.gov.in</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/vision-mission</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/vision-mission" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/vision-mission" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/vision-mission" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/organization</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/organization" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/organization" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/organization" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/staff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/staff" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/staff" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/staff" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/citizen-charter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/citizen-charter" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/citizen-charter" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/citizen-charter" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/general-information</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/general-information" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/general-information" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/general-information" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/posh-act</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/posh-act" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/posh-act" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/posh-act" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/public-grievances</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/public-grievances" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/public-grievances" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/public-grievances" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/about/website-certification</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/about/website-certification" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/about/website-certification" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/about/website-certification" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/centres</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/centres" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/centres" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/centres" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/centres/pune</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/centres/pune" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/centres/pune" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/centres/pune" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/centres/hyderabad</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/centres/hyderabad" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/centres/hyderabad" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/centres/hyderabad" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/centres/thrissur</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/centres/thrissur" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/centres/thrissur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/centres/thrissur" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/research</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/research" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/research" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/research" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/services" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/services" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/services/rohs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/services/rohs" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/services/rohs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/services/rohs" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/facilities</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/facilities" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/facilities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/facilities" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/facilities/coe-ewaste</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/facilities/coe-ewaste" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/facilities/coe-ewaste" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/facilities/coe-ewaste" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/products</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/products" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/products" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/products" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/technologies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/technologies" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/technologies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/technologies" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/jobs" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/jobs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/jobs" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/tenders</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/tenders" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/tenders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/tenders" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/eoi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/eoi" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/eoi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/eoi" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/rfp</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/rfp" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/rfp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/rfp" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/rti</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/rti" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/rti" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/rti" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/contact" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/contact" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/search" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/search" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/search" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/policies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/policies" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/policies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/policies" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/privacy-policy" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/terms" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/terms" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/disclaimer" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/accessibility" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/accessibility" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cmet.gov.in/sitemap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmet.gov.in/en/sitemap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmet.gov.in/hi/sitemap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmet.gov.in/sitemap" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

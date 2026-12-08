@@ -1,0 +1,666 @@
+{
+  "generatedAt": "2026-12-08T04:47:08.327Z",
+  "totalItems": 71,
+  "fuseOptions": {
+    "keys": [
+      {
+        "name": "title",
+        "weight": 0.5
+      },
+      {
+        "name": "keywords",
+        "weight": 0.3
+      },
+      {
+        "name": "body",
+        "weight": 0.2
+      }
+    ],
+    "threshold": 0.4,
+    "ignoreLocation": true,
+    "includeMatches": true,
+    "includeScore": true,
+    "minMatchCharLength": 2
+  },
+  "items": [
+    {
+      "id": "centre-pune-en",
+      "title": "HQ cum Pune Laboratory",
+      "section": "Centres",
+      "keywords": "C-MET Pune, Headquarters & R&D Laboratory, pune, Integrated Electronics Packaging (LTCC), Nanomaterials and Quantum Devices, Piezo-sensors, Gas Sensors and Actuators, Materials for Renewable Energy (Solar & Supercapacitors), Low Temperature Co-Fired Ceramic (LTCC) Pilot Plant, High-Resolution X-Ray Diffractometer (HR-XRD), Screen Printing & Thick Film Prototyping, Clean Room Class 10,000 / Class 1,000, pune",
+      "body": "CMET's R&D activities have been implemented in three laboratories at Pune, Hyderabad and Thrissur. The laboratory at Pune functions as headquarters and extends central coordination support. Pune specializes in Integrated Electronics Packaging, Nanomaterials, Piezo-sensors and Actuators, and Renewable Energy materials. Head: Dr. M. V. Kulkarni, Scientist F. Facilities: Low Temperature Co-Fired Ceramic (LTCC) Pilot Plant, High-Resolution X-Ray Diffractometer (HR-XRD), Screen Printing & Thick Film Prototyping, Clean Room Class 10,000 / Class 1,000. Contact: Panchawati, Off Pashan Road, Pune - 411 008, Maharashtra, India",
+      "url": "/centres/pune",
+      "locale": "en"
+    },
+    {
+      "id": "centre-pune-hi",
+      "title": "HQ cum Pune Laboratory (सी-मेट)",
+      "section": "Centres",
+      "keywords": "C-MET Pune, Headquarters & R&D Laboratory, pune, Integrated Electronics Packaging (LTCC), Nanomaterials and Quantum Devices, Piezo-sensors, Gas Sensors and Actuators, Materials for Renewable Energy (Solar & Supercapacitors), Low Temperature Co-Fired Ceramic (LTCC) Pilot Plant, High-Resolution X-Ray Diffractometer (HR-XRD), Screen Printing & Thick Film Prototyping, Clean Room Class 10,000 / Class 1,000",
+      "body": "CMET's R&D activities have been implemented in three laboratories at Pune, Hyderabad and Thrissur. The laboratory at Pune functions as headquarters and extends central coordination support. Pune specializes in Integrated Electronics Packaging, Nanomaterials, Piezo-sensors and Actuators, and Renewable Energy materials. प्रमुख: Dr. M. V. Kulkarni, Scientist F",
+      "url": "/centres/pune",
+      "locale": "hi"
+    },
+    {
+      "id": "centre-hyderabad-en",
+      "title": "Hyderabad Laboratory",
+      "section": "Centres",
+      "keywords": "C-MET Hyderabad, R&D Laboratory & Centre of Excellence, hyderabad, Ultra High Purity Materials & Metals (7N purity), Compound Semiconductors (CdTe, CdZnTe), E-Waste Recycling & Circular Economy Technologies, RoHS Testing and Chemical Analysis, CoE in E-Waste Recycling Demonstration Plant, NABL-Accredited RoHS Testing Laboratory, Inductively Coupled Plasma Mass Spectrometer (ICP-MS), Zone Refining & Ultra-Purification Units, hyderabad",
+      "body": "Hyderabad laboratory focuses on Ultra Pure Materials, Compound Semiconductors, Ultra High Purity Metals, Refractory Metals, Alloys, Special Materials, and hosts the Centre of Excellence (CoE) in E-Waste Management and RoHS Testing Services. Head: Dr. S. Rajesh Kumar, Scientist F. Facilities: CoE in E-Waste Recycling Demonstration Plant, NABL-Accredited RoHS Testing Laboratory, Inductively Coupled Plasma Mass Spectrometer (ICP-MS), Zone Refining & Ultra-Purification Units. Contact: IDA Phase III, Cherlapally, HCL (PO), Hyderabad - 500 051, Telangana, India",
+      "url": "/centres/hyderabad",
+      "locale": "en"
+    },
+    {
+      "id": "centre-hyderabad-hi",
+      "title": "Hyderabad Laboratory (सी-मेट)",
+      "section": "Centres",
+      "keywords": "C-MET Hyderabad, R&D Laboratory & Centre of Excellence, hyderabad, Ultra High Purity Materials & Metals (7N purity), Compound Semiconductors (CdTe, CdZnTe), E-Waste Recycling & Circular Economy Technologies, RoHS Testing and Chemical Analysis, CoE in E-Waste Recycling Demonstration Plant, NABL-Accredited RoHS Testing Laboratory, Inductively Coupled Plasma Mass Spectrometer (ICP-MS), Zone Refining & Ultra-Purification Units",
+      "body": "Hyderabad laboratory focuses on Ultra Pure Materials, Compound Semiconductors, Ultra High Purity Metals, Refractory Metals, Alloys, Special Materials, and hosts the Centre of Excellence (CoE) in E-Waste Management and RoHS Testing Services. प्रमुख: Dr. S. Rajesh Kumar, Scientist F",
+      "url": "/centres/hyderabad",
+      "locale": "hi"
+    },
+    {
+      "id": "centre-thrissur-en",
+      "title": "Thrissur Laboratory",
+      "section": "Centres",
+      "keywords": "C-MET Thrissur, R&D Laboratory, thrissur, Microwave Dielectric Substrates & Resonators, Multilayer Ceramic Capacitors & Filters, Aerogels & Graphene Energy Storage, Piezoelectric Actuators & Transducers, Microwave Characterization Facility (up to 40 GHz), Tape Casting & Ceramic Sintering Lines, Impedance & Dielectric Analyzers, Pilot-scale Graphene Synthesis Plant, thrissur",
+      "body": "Thrissur laboratory specializes in Electronic Ceramics, Microwave Dielectrics, Multilayer Ceramics, Actuators, Nanomaterials, Thin Films, Aerogels, and Graphene Supercapacitors for high-frequency microwave and aerospace applications. Head: Dr. Y. Purushotham, Scientist F. Facilities: Microwave Characterization Facility (up to 40 GHz), Tape Casting & Ceramic Sintering Lines, Impedance & Dielectric Analyzers, Pilot-scale Graphene Synthesis Plant. Contact: Athani (PO), M.G. Kavu, Thrissur - 680 581, Kerala, India",
+      "url": "/centres/thrissur",
+      "locale": "en"
+    },
+    {
+      "id": "centre-thrissur-hi",
+      "title": "Thrissur Laboratory (सी-मेट)",
+      "section": "Centres",
+      "keywords": "C-MET Thrissur, R&D Laboratory, thrissur, Microwave Dielectric Substrates & Resonators, Multilayer Ceramic Capacitors & Filters, Aerogels & Graphene Energy Storage, Piezoelectric Actuators & Transducers, Microwave Characterization Facility (up to 40 GHz), Tape Casting & Ceramic Sintering Lines, Impedance & Dielectric Analyzers, Pilot-scale Graphene Synthesis Plant",
+      "body": "Thrissur laboratory specializes in Electronic Ceramics, Microwave Dielectrics, Multilayer Ceramics, Actuators, Nanomaterials, Thin Films, Aerogels, and Graphene Supercapacitors for high-frequency microwave and aerospace applications. प्रमुख: Dr. Y. Purushotham, Scientist F",
+      "url": "/centres/thrissur",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-electronic-packaging-en",
+      "title": "Integrated Electronics Packaging",
+      "section": "Research",
+      "keywords": "Packaging & LTCC, pune, Tape casting of ceramic green tapes, Via punching (down to 100 μm diameter), High-precision screen printing of conductive, resistive, and dielectric pastes, Isostatic lamination and controlled profile sintering, R&D, materials, technology",
+      "body": "Low Temperature Co-Fired Ceramic (LTCC) technology for high-density, hermetic multilayer circuit boards with embedded passives. C-MET has been pioneering Low Temperature Co-Fired Ceramic (LTCC) technology since 2006. LTCC combines multilayer ceramic tape casting, precision micro-via punching, screen-printing of thick film pastes, and co-firing at sub-900°C temperatures to deliver compact modules for radar, wireless communication, and aerospace. Capabilities: Tape casting of ceramic green tapes; Via punching (down to 100 μm diameter); High-precision screen printing of conductive, resistive, and dielectric pastes; Isostatic lamination and controlled profile sintering",
+      "url": "/research/electronic-packaging",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-electronic-packaging-hi",
+      "title": "Integrated Electronics Packaging",
+      "section": "Research",
+      "keywords": "Packaging & LTCC, pune, Tape casting of ceramic green tapes, Via punching (down to 100 μm diameter), High-precision screen printing of conductive, resistive, and dielectric pastes, Isostatic lamination and controlled profile sintering, अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Low Temperature Co-Fired Ceramic (LTCC) technology for high-density, hermetic multilayer circuit boards with embedded passives. C-MET has been pioneering Low Temperature Co-Fired Ceramic (LTCC) technology since 2006. LTCC combines multilayer ceramic tape casting, precision micro-via punching, screen-printing of thick film pastes, and co-firing at sub-900°C temperatures to deliver compact modules for radar, wireless communication, and aerospace.",
+      "url": "/research/electronic-packaging",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-e-waste-rohs-en",
+      "title": "Electronic Waste and RoHS",
+      "section": "Research",
+      "keywords": "E-Waste & RoHS, hyderabad, Printed Circuit Board (PCB) disassembly and metal leaching, Spent Li-ion battery recycling pilot plant, Solar photovoltaic panel delamination and Si recovery, RoHS toxic substance screening (Pb, Cd, Hg, Cr6+, PBBs, PBDEs, Phthalates), R&D, materials, technology",
+      "body": "Indigenous recycling technologies for valuable and hazardous materials extraction from electronic scrap with NABL RoHS compliance testing. Replacement of electronic equipment is very often necessary due to rapid technological progress, creating massive e-waste streams. C-MET develops sustainable hydrometallurgical and pyrometallurgical processes to reclaim precious metals (Au, Ag, Pd), base metals (Cu, Al), and critical metals (Li, Co) while providing certified RoHS testing under IEC 62321. Capabilities: Printed Circuit Board (PCB) disassembly and metal leaching; Spent Li-ion battery recycling pilot plant; Solar photovoltaic panel delamination and Si recovery; RoHS toxic substance screening (Pb, Cd, Hg, Cr6+, PBBs, PBDEs, Phthalates)",
+      "url": "/research/e-waste-rohs",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-e-waste-rohs-hi",
+      "title": "Electronic Waste and RoHS",
+      "section": "Research",
+      "keywords": "E-Waste & RoHS, hyderabad, Printed Circuit Board (PCB) disassembly and metal leaching, Spent Li-ion battery recycling pilot plant, Solar photovoltaic panel delamination and Si recovery, RoHS toxic substance screening (Pb, Cd, Hg, Cr6+, PBBs, PBDEs, Phthalates), अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Indigenous recycling technologies for valuable and hazardous materials extraction from electronic scrap with NABL RoHS compliance testing. Replacement of electronic equipment is very often necessary due to rapid technological progress, creating massive e-waste streams. C-MET develops sustainable hydrometallurgical and pyrometallurgical processes to reclaim precious metals (Au, Ag, Pd), base metals (Cu, Al), and critical metals (Li, Co) while providing certified RoHS testing under IEC 62321.",
+      "url": "/research/e-waste-rohs",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-nanomaterials-en",
+      "title": "Nanomaterials and Devices",
+      "section": "Research",
+      "keywords": "Nanomaterials, pune, thrissur, Hydrothermal, sol-gel, and chemical vapour deposition synthesis, High surface-area graphene and aerogel fabrication, Nanoscale thin film deposition, Photoluminescence and UV-Vis spectroscopy, R&D, materials, technology",
+      "body": "Engineered nanomaterials and 2D quantum structures for energy conversion, advanced optics, and miniaturized smart electronics. Nanomaterials and nanostructures play a critical role in recent advancements in energy storage, catalytic conversion, and flexible electronics. C-MET synthesizes metal oxides, quantum dots, graphene nanosheets, and MXenes with controlled morphology and high surface areas. Capabilities: Hydrothermal, sol-gel, and chemical vapour deposition synthesis; High surface-area graphene and aerogel fabrication; Nanoscale thin film deposition; Photoluminescence and UV-Vis spectroscopy",
+      "url": "/research/nanomaterials",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-nanomaterials-hi",
+      "title": "Nanomaterials and Devices",
+      "section": "Research",
+      "keywords": "Nanomaterials, pune, thrissur, Hydrothermal, sol-gel, and chemical vapour deposition synthesis, High surface-area graphene and aerogel fabrication, Nanoscale thin film deposition, Photoluminescence and UV-Vis spectroscopy, अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Engineered nanomaterials and 2D quantum structures for energy conversion, advanced optics, and miniaturized smart electronics. Nanomaterials and nanostructures play a critical role in recent advancements in energy storage, catalytic conversion, and flexible electronics. C-MET synthesizes metal oxides, quantum dots, graphene nanosheets, and MXenes with controlled morphology and high surface areas.",
+      "url": "/research/nanomaterials",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-sensors-actuators-en",
+      "title": "Piezo-sensors and Actuators",
+      "section": "Research",
+      "keywords": "Sensors & Actuators, pune, Hydrogen leak detectors for green hydrogen infrastructure, Room-temperature volatile organic compound (VOC) sensors, Piezoelectric bimorph and stack actuators, Sensor signal conditioning electronics, R&D, materials, technology",
+      "body": "Smart functional materials and prototypes for environmental gas sensors (H2, NOx, VOCs), biosensors, and piezoelectric transducers. C-MET Pune develops sensing materials and complete transducer prototypes for industrial safety, automotive, and defence applications. Core work spans Chemiresistive gas sensors, optical fiber sensors, and lead-free piezoelectric actuators for micro-positioning. Capabilities: Hydrogen leak detectors for green hydrogen infrastructure; Room-temperature volatile organic compound (VOC) sensors; Piezoelectric bimorph and stack actuators; Sensor signal conditioning electronics",
+      "url": "/research/sensors-actuators",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-sensors-actuators-hi",
+      "title": "Piezo-sensors and Actuators",
+      "section": "Research",
+      "keywords": "Sensors & Actuators, pune, Hydrogen leak detectors for green hydrogen infrastructure, Room-temperature volatile organic compound (VOC) sensors, Piezoelectric bimorph and stack actuators, Sensor signal conditioning electronics, अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Smart functional materials and prototypes for environmental gas sensors (H2, NOx, VOCs), biosensors, and piezoelectric transducers. C-MET Pune develops sensing materials and complete transducer prototypes for industrial safety, automotive, and defence applications. Core work spans Chemiresistive gas sensors, optical fiber sensors, and lead-free piezoelectric actuators for micro-positioning.",
+      "url": "/research/sensors-actuators",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-renewable-energy-en",
+      "title": "Materials for Renewable Energy",
+      "section": "Research",
+      "keywords": "Renewable Energy, pune, thrissur, Perovskite and dye-sensitized solar cell fabrication, Asymmetric supercapacitor pouch cell assembly, Battery electrode slurry preparation and automated coating, Galvanostatic charge-discharge and electrochemical impedance spectroscopy, R&D, materials, technology",
+      "body": "Novel materials for solar cells, supercapacitors, lithium-ion, and sodium-ion batteries driving clean energy independence. Addressing India's strategic push towards decarbonisation, C-MET investigates high-efficiency perovskite solar materials, solid-state electrolytes, and high-energy-density cathode materials for next-generation electric mobility and grid storage. Capabilities: Perovskite and dye-sensitized solar cell fabrication; Asymmetric supercapacitor pouch cell assembly; Battery electrode slurry preparation and automated coating; Galvanostatic charge-discharge and electrochemical impedance spectroscopy",
+      "url": "/research/renewable-energy",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-renewable-energy-hi",
+      "title": "Materials for Renewable Energy",
+      "section": "Research",
+      "keywords": "Renewable Energy, pune, thrissur, Perovskite and dye-sensitized solar cell fabrication, Asymmetric supercapacitor pouch cell assembly, Battery electrode slurry preparation and automated coating, Galvanostatic charge-discharge and electrochemical impedance spectroscopy, अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Novel materials for solar cells, supercapacitors, lithium-ion, and sodium-ion batteries driving clean energy independence. Addressing India's strategic push towards decarbonisation, C-MET investigates high-efficiency perovskite solar materials, solid-state electrolytes, and high-energy-density cathode materials for next-generation electric mobility and grid storage.",
+      "url": "/research/renewable-energy",
+      "locale": "hi"
+    },
+    {
+      "id": "rnd-ultra-high-purity-en",
+      "title": "Ultra High Purity Materials",
+      "section": "Research",
+      "keywords": "High Purity Materials, hyderabad, Vacuum distillation and fractional crystallization, Zone refining of tellurium and cadmium, Inductively Coupled Plasma Mass Spectrometry (ICP-MS) trace analysis, Clean-room chemical processing and packaging, R&D, materials, technology",
+      "body": "Refining and purification of strategic metals and semiconductor chemicals to 6N and 7N (99.99999%) purity levels. Semiconductor fabrication and strategic optical detectors mandate ultra-pure feedstocks. C-MET Hyderabad is the premier national facility for refining Gallium, Indium, Tellurium, Cadmium, Tantalum, and Niobium to electronic grades. Capabilities: Vacuum distillation and fractional crystallization; Zone refining of tellurium and cadmium; Inductively Coupled Plasma Mass Spectrometry (ICP-MS) trace analysis; Clean-room chemical processing and packaging",
+      "url": "/research/ultra-high-purity",
+      "locale": "en"
+    },
+    {
+      "id": "rnd-ultra-high-purity-hi",
+      "title": "Ultra High Purity Materials",
+      "section": "Research",
+      "keywords": "High Purity Materials, hyderabad, Vacuum distillation and fractional crystallization, Zone refining of tellurium and cadmium, Inductively Coupled Plasma Mass Spectrometry (ICP-MS) trace analysis, Clean-room chemical processing and packaging, अनुसंधान, प्रौद्योगिकी, सामग्री",
+      "body": "Refining and purification of strategic metals and semiconductor chemicals to 6N and 7N (99.99999%) purity levels. Semiconductor fabrication and strategic optical detectors mandate ultra-pure feedstocks. C-MET Hyderabad is the premier national facility for refining Gallium, Indium, Tellurium, Cadmium, Tantalum, and Niobium to electronic grades.",
+      "url": "/research/ultra-high-purity",
+      "locale": "hi"
+    },
+    {
+      "id": "notice-notice-001-en",
+      "title": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System",
+      "section": "Notices",
+      "keywords": "Tender, Pune, Notice, Announcement, 2026-10-15",
+      "body": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System. Category: Tender, Centre: Pune, Published: 2026-10-15",
+      "url": "/tenders#PN-ADM-TEN-002-2026",
+      "locale": "en"
+    },
+    {
+      "id": "notice-notice-001-hi",
+      "title": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System",
+      "section": "Notices",
+      "keywords": "Tender, Pune, सूचना, घोषणा, 2026-10-15",
+      "body": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System. श्रेणी: Tender, केंद्र: Pune",
+      "url": "/tenders#PN-ADM-TEN-002-2026",
+      "locale": "hi"
+    },
+    {
+      "id": "notice-notice-002-en",
+      "title": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC)",
+      "section": "Notices",
+      "keywords": "Job, HQ, Notice, Announcement, 2026-10-10",
+      "body": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC). Category: Job, Centre: HQ, Published: 2026-10-10",
+      "url": "/jobs/selected",
+      "locale": "en"
+    },
+    {
+      "id": "notice-notice-002-hi",
+      "title": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC)",
+      "section": "Notices",
+      "keywords": "Job, HQ, सूचना, घोषणा, 2026-10-10",
+      "body": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC). श्रेणी: Job, केंद्र: HQ",
+      "url": "/jobs/selected",
+      "locale": "hi"
+    },
+    {
+      "id": "notice-notice-003-en",
+      "title": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR)",
+      "section": "Notices",
+      "keywords": "Job, HQ, Notice, Announcement, 2026-10-08",
+      "body": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR). Category: Job, Centre: HQ, Published: 2026-10-08",
+      "url": "/jobs/selected",
+      "locale": "en"
+    },
+    {
+      "id": "notice-notice-003-hi",
+      "title": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR)",
+      "section": "Notices",
+      "keywords": "Job, HQ, सूचना, घोषणा, 2026-10-08",
+      "body": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR). श्रेणी: Job, केंद्र: HQ",
+      "url": "/jobs/selected",
+      "locale": "hi"
+    },
+    {
+      "id": "notice-notice-004-en",
+      "title": "CORRIGENDUM 1: Extension of last date of bid submission for Procurement of Laue Diffractometer",
+      "section": "Notices",
+      "keywords": "Corrigendum, Thrissur, Notice, Announcement, 2026-10-05",
+      "body": "CORRIGENDUM 1: Extension of last date of bid submission for Procurement of Laue Diffractometer. Category: Corrigendum, Centre: Thrissur, Published: 2026-10-05",
+      "url": "/tenders",
+      "locale": "en"
+    },
+    {
+      "id": "notice-notice-004-hi",
+      "title": "CORRIGENDUM 1: Extension of last date of bid submission for Procurement of Laue Diffractometer",
+      "section": "Notices",
+      "keywords": "Corrigendum, Thrissur, सूचना, घोषणा, 2026-10-05",
+      "body": "CORRIGENDUM 1: Extension of last date of bid submission for Procurement of Laue Diffractometer. श्रेणी: Corrigendum, केंद्र: Thrissur",
+      "url": "/tenders",
+      "locale": "hi"
+    },
+    {
+      "id": "notice-notice-005-en",
+      "title": "Walk-in Interviews for Project Associate positions under International Collaborative Research",
+      "section": "Notices",
+      "keywords": "Job, Hyderabad, Notice, Announcement, 2026-10-01",
+      "body": "Walk-in Interviews for Project Associate positions under International Collaborative Research. Category: Job, Centre: Hyderabad, Published: 2026-10-01",
+      "url": "/jobs",
+      "locale": "en"
+    },
+    {
+      "id": "notice-notice-005-hi",
+      "title": "Walk-in Interviews for Project Associate positions under International Collaborative Research",
+      "section": "Notices",
+      "keywords": "Job, Hyderabad, सूचना, घोषणा, 2026-10-01",
+      "body": "Walk-in Interviews for Project Associate positions under International Collaborative Research. श्रेणी: Job, केंद्र: Hyderabad",
+      "url": "/jobs",
+      "locale": "hi"
+    },
+    {
+      "id": "tender-tender-001-en",
+      "title": "PN/ADM/TEN/002/2026: Prospective bidders are requested to submit separate bid in sealed envelope according to Tender Reference Number.",
+      "section": "Tenders",
+      "keywords": "PN/ADM/TEN/002/2026, Pune, Active, Tender, Procurement, Bidding, RFP, EOI",
+      "body": "Procurement of Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, and High-Resolution XRD System. Closing Date: 2026-12-01 15:00. Centre: Pune. Status: Active",
+      "url": "/tenders#PN%2FADM%2FTEN%2F002%2F2026",
+      "locale": "en"
+    },
+    {
+      "id": "tender-tender-001-hi",
+      "title": "निविदा PN/ADM/TEN/002/2026: Prospective bidders are requested to submit separate bid in sealed envelope according to Tender Reference Number.",
+      "section": "Tenders",
+      "keywords": "PN/ADM/TEN/002/2026, Pune, Active, निविदा, खरीद, प्रस्ताव",
+      "body": "Procurement of Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, and High-Resolution XRD System. अंतिम तिथि: 2026-12-01 15:00. केंद्र: Pune",
+      "url": "/tenders#PN%2FADM%2FTEN%2F002%2F2026",
+      "locale": "hi"
+    },
+    {
+      "id": "tender-tender-002-en",
+      "title": "CMET/409/2025-C-MET/3161371: Procurement of Vibrating Sample Magnetometer (VSM) with high temperature and cryo attachment.",
+      "section": "Tenders",
+      "keywords": "CMET/409/2025-C-MET/3161371, Pune, Extended, Tender, Procurement, Bidding, RFP, EOI",
+      "body": "Supply, installation and commissioning of research grade Vibrating Sample Magnetometer at C-MET Pune. Closing Date: 2026-11-25 14:00. Centre: Pune. Status: Extended",
+      "url": "/tenders#CMET%2F409%2F2025-C-MET%2F3161371",
+      "locale": "en"
+    },
+    {
+      "id": "tender-tender-002-hi",
+      "title": "निविदा CMET/409/2025-C-MET/3161371: Procurement of Vibrating Sample Magnetometer (VSM) with high temperature and cryo attachment.",
+      "section": "Tenders",
+      "keywords": "CMET/409/2025-C-MET/3161371, Pune, Extended, निविदा, खरीद, प्रस्ताव",
+      "body": "Supply, installation and commissioning of research grade Vibrating Sample Magnetometer at C-MET Pune. अंतिम तिथि: 2026-11-25 14:00. केंद्र: Pune",
+      "url": "/tenders#CMET%2F409%2F2025-C-MET%2F3161371",
+      "locale": "hi"
+    },
+    {
+      "id": "tender-tender-003-en",
+      "title": "CMET/TH/ADM/06/2025: Disposal of cut, removed and stored timber and firewood at C-MET Thrissur campus.",
+      "section": "Tenders",
+      "keywords": "CMET/TH/ADM/06/2025, Thrissur, Closed, Tender, Procurement, Bidding, RFP, EOI",
+      "body": "Public auction and tender quotation for disposal of timber logs at C-MET Thrissur premises. Closing Date: 2026-08-04 12:00. Centre: Thrissur. Status: Closed",
+      "url": "/tenders#CMET%2FTH%2FADM%2F06%2F2025",
+      "locale": "en"
+    },
+    {
+      "id": "tender-tender-003-hi",
+      "title": "निविदा CMET/TH/ADM/06/2025: Disposal of cut, removed and stored timber and firewood at C-MET Thrissur campus.",
+      "section": "Tenders",
+      "keywords": "CMET/TH/ADM/06/2025, Thrissur, Closed, निविदा, खरीद, प्रस्ताव",
+      "body": "Public auction and tender quotation for disposal of timber logs at C-MET Thrissur premises. अंतिम तिथि: 2026-08-04 12:00. केंद्र: Thrissur",
+      "url": "/tenders#CMET%2FTH%2FADM%2F06%2F2025",
+      "locale": "hi"
+    },
+    {
+      "id": "job-job-001-en",
+      "title": "Project Associate - I / II (IICG Project) (CMET/TH/ADM/06/2026)",
+      "section": "Careers",
+      "keywords": "CMET/TH/ADM/06/2026, Thrissur, Walk-in Interview, Job, Recruitment, Walk-in Interview, Vacancy",
+      "body": "Project Associate - I / II (IICG Project). Advt No: CMET/TH/ADM/06/2026. Centre: Thrissur. Type: Walk-in Interview. Venue: C-MET Thrissur Laboratory, Athani, M.G. Kavu, Thrissur",
+      "url": "/jobs",
+      "locale": "en"
+    },
+    {
+      "id": "job-job-001-hi",
+      "title": "Project Associate - I / II (IICG Project) (विज्ञापन संख्या: CMET/TH/ADM/06/2026)",
+      "section": "Careers",
+      "keywords": "CMET/TH/ADM/06/2026, Thrissur, Walk-in Interview, करियर, भर्ती, साक्षात्कार, रिक्तियां",
+      "body": "Project Associate - I / II (IICG Project). विज्ञापन: CMET/TH/ADM/06/2026. केंद्र: Thrissur. प्रकार: Walk-in Interview",
+      "url": "/jobs",
+      "locale": "hi"
+    },
+    {
+      "id": "job-job-002-en",
+      "title": "Scientist B (Unreserved) (CMET/PN/RECT/01/2026)",
+      "section": "Careers",
+      "keywords": "CMET/PN/RECT/01/2026, HQ, Regular, Job, Recruitment, Walk-in Interview, Vacancy",
+      "body": "Scientist B (Unreserved). Advt No: CMET/PN/RECT/01/2026. Centre: HQ. Type: Regular. Venue: C-MET Campus",
+      "url": "/jobs/selected",
+      "locale": "en"
+    },
+    {
+      "id": "job-job-002-hi",
+      "title": "Scientist B (Unreserved) (विज्ञापन संख्या: CMET/PN/RECT/01/2026)",
+      "section": "Careers",
+      "keywords": "CMET/PN/RECT/01/2026, HQ, Regular, करियर, भर्ती, साक्षात्कार, रिक्तियां",
+      "body": "Scientist B (Unreserved). विज्ञापन: CMET/PN/RECT/01/2026. केंद्र: HQ. प्रकार: Regular",
+      "url": "/jobs/selected",
+      "locale": "hi"
+    },
+    {
+      "id": "job-job-003-en",
+      "title": "Scientific Assistant - IV (SC Category) (CMET/PN/RECT/02/2026)",
+      "section": "Careers",
+      "keywords": "CMET/PN/RECT/02/2026, HQ, Regular, Job, Recruitment, Walk-in Interview, Vacancy",
+      "body": "Scientific Assistant - IV (SC Category). Advt No: CMET/PN/RECT/02/2026. Centre: HQ. Type: Regular. Venue: C-MET Campus",
+      "url": "/jobs/selected",
+      "locale": "en"
+    },
+    {
+      "id": "job-job-003-hi",
+      "title": "Scientific Assistant - IV (SC Category) (विज्ञापन संख्या: CMET/PN/RECT/02/2026)",
+      "section": "Careers",
+      "keywords": "CMET/PN/RECT/02/2026, HQ, Regular, करियर, भर्ती, साक्षात्कार, रिक्तियां",
+      "body": "Scientific Assistant - IV (SC Category). विज्ञापन: CMET/PN/RECT/02/2026. केंद्र: HQ. प्रकार: Regular",
+      "url": "/jobs/selected",
+      "locale": "hi"
+    },
+    {
+      "id": "director-message-en",
+      "title": "Message from the Director General",
+      "section": "About",
+      "keywords": "Dr. R. Ratheesh, Director General, Leadership, Director General, Vision, Director, About C-MET",
+      "body": "A warm welcome to Centre for Materials for Electronics Technology (C-MET). I am extremely privileged and honoured to introduce Centre for Materials for Electronics Technology (C-MET), a premier R&D institute under Ministry of Electronics & Information Technology (MeitY), Government of India with laboratories located at Pune, Hyderabad and Thrissur. C-MET is the only research institute in the country exclusively dedicated for the development of leap-frogging electronic materials for Indian industries and strategic sectors. Established in the year 1990, C-MET's core competence remains persistent and technological prowess stands unique – to foster nation's self-reliance in the domain of advanced electronic and strategic materials. C-MET has been harmonizing between the basic/applied research activities leading to technologically important processes and products to cater to the requirements of Indian electronic industries. Over the years, C-MET has established state-of-the-art infrastructure and galloped in advanced research areas such as Compound Semiconductors, Ultra-high purity materials, IIoT Sensors, 2D materials, critical metals, energy materials, additive manufacturing, Quantum materials, microwave materials, circular economy etc to keep pace with the expectations bestowed on it. Today, C-MET stands as a symbol of India's electronic materials excellence, where inventive ideas transforms to innovative products. This website is an exposition of our research journey through unchartered pathways towards the quest for innovation. A voyage through our website gives you an update on the R&D programmes being implemented in the Institute, recent research outcomes such as patents, publications, technology transfers etc., avenues for collaboration and future vision of C-MET. We welcome prospective industries, ingenious researchers, agile start-ups, talented students and visionary policy makers to be a part of our 'Advancement through Association' initiative to transmute C-MET into a user focused and performance driven institution. - R. Ratheesh, Director General",
+      "url": "/about",
+      "locale": "en"
+    },
+    {
+      "id": "page-0-en",
+      "title": "About C-MET - Overview & Mandate",
+      "section": "About",
+      "keywords": "About, Mandate, History, MeitY, autonomous scientific society, established 1990",
+      "body": "Centre for Materials for Electronics Technology (C-MET) is an autonomous scientific society under the Ministry of Electronics and Information Technology (MeitY), Government of India, established in 1990.",
+      "url": "/about",
+      "locale": "en"
+    },
+    {
+      "id": "page-0-hi",
+      "title": "सी-मेट के बारे में - अवलोकन एवं अधिदेश",
+      "section": "About",
+      "keywords": "परिचय, इतिहास, अधिदेश, इलेक्ट्रॉनिकी सामग्री",
+      "body": "इलेक्ट्रॉनिकी सामग्री प्रौद्योगिकी केंद्र (सी-मेट) इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय, भारत सरकार के अंतर्गत 1990 में स्थापित एक स्वायत्त वैज्ञानिक संस्था है।",
+      "url": "/about",
+      "locale": "hi"
+    },
+    {
+      "id": "page-1-en",
+      "title": "Vision & Mission",
+      "section": "About",
+      "keywords": "Vision, Mission, Core values, mandate, strategic electronic materials, self-reliance",
+      "body": "To foster nation's self-reliance in the domain of electronic materials through world-class research, pilot-scale technology demonstration, and industry incubation.",
+      "url": "/about/vision-mission",
+      "locale": "en"
+    },
+    {
+      "id": "page-1-hi",
+      "title": "दृष्टि और लक्ष्य (Vision & Mission)",
+      "section": "About",
+      "keywords": "दृष्टि, लक्ष्य, उद्देश्य, आत्मनिर्भरता",
+      "body": "विश्वस्तरीय अनुसंधान, पायलट-स्तरीय प्रौद्योगिकी प्रदर्शन और औद्योगिक ऊष्मायन के माध्यम से इलेक्ट्रॉनिक सामग्रियों में देश की आत्मनिर्भरता को बढ़ावा देना।",
+      "url": "/about/vision-mission",
+      "locale": "hi"
+    },
+    {
+      "id": "page-2-en",
+      "title": "Organization Chart & Leadership",
+      "section": "About",
+      "keywords": "Organization Chart, Leadership, Governing Council, Director General, Scientists, Hierarchy",
+      "body": "C-MET is governed by a Governing Council headed by the Secretary, MeitY, Govt. of India, with executive management led by the Director General.",
+      "url": "/about/organization",
+      "locale": "en"
+    },
+    {
+      "id": "page-2-hi",
+      "title": "संगठन चार्ट एवं नेतृत्व संरचना",
+      "section": "About",
+      "keywords": "संगठन संरचना, शासी निकाय, महानिदेशक",
+      "body": "सी-मेट का संचालन सचिव, इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय की अध्यक्षता में शासी परिषद द्वारा किया जाता है।",
+      "url": "/about/organization",
+      "locale": "hi"
+    },
+    {
+      "id": "page-3-en",
+      "title": "Citizen Charter (CCC)",
+      "section": "About",
+      "keywords": "Citizen Charter, CCC, mandate, vision, mission, objectives, functions, electronics materials",
+      "body": "Client’s/Citizen Charter of C-MET: vision, mission, objectives, pilot-plant scale technology development, analytical facilities, and functions.",
+      "url": "/about/citizen-charter",
+      "locale": "en"
+    },
+    {
+      "id": "page-3-hi",
+      "title": "नागरिक अधिकार पत्र (Citizen Charter)",
+      "section": "About",
+      "keywords": "नागरिक अधिकार पत्र, विजन, मिशन, उद्देश्य, कार्य",
+      "body": "सी-मेट का नागरिक अधिकार पत्र: दृष्टिकोण, लक्ष्य, उद्देश्य, पायलट-प्लांट स्तर पर प्रौद्योगिकी विकास और विश्लेषणात्मक सुविधाएं।",
+      "url": "/about/citizen-charter",
+      "locale": "hi"
+    },
+    {
+      "id": "page-4-en",
+      "title": "General Information & Designated Officers",
+      "section": "About",
+      "keywords": "General Information, Public Grievance Officer, Staff Grievance Officer, Liaison Officers, PWD, SC, ST, OBC, EWS, Vigilance Officers",
+      "body": "Official designated officers for Public and Staff Grievances, Liaison Officers for Persons with Disability, SC/ST, OBC, EWS, and Vigilance Officers across C-MET.",
+      "url": "/about/general-information",
+      "locale": "en"
+    },
+    {
+      "id": "page-4-hi",
+      "title": "सामान्य जानकारी एवं नामित अधिकारी",
+      "section": "About",
+      "keywords": "सामान्य जानकारी, लोक शिकायत अधिकारी, सतर्कता अधिकारी, संपर्क अधिकारी",
+      "body": "लोक एवं कार्मिक शिकायत निवारण अधिकारी, दिव्यांगजन/एससी/एसटी/ओबीसी/ईडब्ल्यूएस संपर्क अधिकारी तथा सतर्कता अधिकारी विवरण।",
+      "url": "/about/general-information",
+      "locale": "hi"
+    },
+    {
+      "id": "page-5-en",
+      "title": "POSH Act, 2013 Compliance",
+      "section": "About",
+      "keywords": "POSH Act 2013, Prevention of Sexual Harassment, Internal Complaints Committee, ICC, women at workplace, handbook",
+      "body": "Compliance with the Sexual Harassment of Women at Workplace Act 2013: statutory guidelines, Internal Complaints Committee (ICC) constitution, and handbook.",
+      "url": "/about/posh-act",
+      "locale": "en"
+    },
+    {
+      "id": "page-5-hi",
+      "title": "पॉश अधिनियम 2013 अनुपालन (POSH Act)",
+      "section": "About",
+      "keywords": "पॉश अधिनियम 2013, कार्यस्थल पर महिलाओं का लैंगिक उत्पीड़न निवारण, आंतरिक शिकायत समिति",
+      "body": "कार्यस्थल पर महिलाओं के लैंगिक उत्पीड़न (रोकथाम, निषेध और निवारण) अधिनियम 2013 के तहत वैधानिक दिशा-निर्देश एवं आंतरिक शिकायत समिति गठन।",
+      "url": "/about/posh-act",
+      "locale": "hi"
+    },
+    {
+      "id": "page-6-en",
+      "title": "Public Grievances Redressal Mechanism",
+      "section": "About",
+      "keywords": "Public Grievances, Public Grievance Officer, Dr S B Rane, CPGRAMS, redressal mechanism, complaints",
+      "body": "C-MET Public Grievance Redressal mechanism: contact details of the Public Grievance Officer and integration with Government of India CPGRAMS portal.",
+      "url": "/about/public-grievances",
+      "locale": "en"
+    },
+    {
+      "id": "page-6-hi",
+      "title": "लोक शिकायत निवारण तंत्र",
+      "section": "About",
+      "keywords": "लोक शिकायतें, लोक शिकायत अधिकारी, सीपीग्राम्स पोर्टल",
+      "body": "सी-मेट लोक शिकायत निवारण तंत्र: लोक शिकायत अधिकारी संपर्क विवरण और भारत सरकार सीपीग्राम्स पोर्टल लिंक।",
+      "url": "/about/public-grievances",
+      "locale": "hi"
+    },
+    {
+      "id": "page-7-en",
+      "title": "Website Certification & Security Audit",
+      "section": "About",
+      "keywords": "Website Certification, STQC, CDAC, Security Audit Certificate, GIGW compliance, website audit",
+      "body": "Official Security Audit Stage-II Certificate issued by C-DAC and STQC for the official website of Centre for Materials for Electronics Technology (C-MET).",
+      "url": "/about/website-certification",
+      "locale": "en"
+    },
+    {
+      "id": "page-7-hi",
+      "title": "वेबसाइट प्रमाणन एवं सुरक्षा ऑडिट",
+      "section": "About",
+      "keywords": "वेबसाइट प्रमाणन, एसटीक्यूसी, सी-डैक, सुरक्षा ऑडिट प्रमाणपत्र",
+      "body": "इलेक्ट्रॉनिकी सामग्री प्रौद्योगिकी केंद्र (सी-मेट) की आधिकारिक वेबसाइट के लिए सी-डैक / एसटीक्यूसी द्वारा जारी सुरक्षा ऑडिट प्रमाणपत्र।",
+      "url": "/about/website-certification",
+      "locale": "hi"
+    },
+    {
+      "id": "page-8-en",
+      "title": "RoHS Testing Services (NABL Accredited)",
+      "section": "Services",
+      "keywords": "RoHS, IEC 62321, NABL, heavy metals, Lead Pb, Cadmium Cd, Mercury Hg, Hexavalent Chromium, PBB, PBDE, Phthalates, compliance",
+      "body": "NABL-accredited laboratory for testing hazardous substances under European and Indian RoHS regulations as per IEC 62321 standards at Hyderabad.",
+      "url": "/services/rohs",
+      "locale": "en"
+    },
+    {
+      "id": "page-8-hi",
+      "title": "आरओएचएस परीक्षण सेवाएं (एनएबीएल मान्यता प्राप्त)",
+      "section": "Services",
+      "keywords": "आरओएचएस परीक्षण, एनएबीएल मान्यता, सीसा, कैडमियम, पारा, खतरनाक पदार्थ",
+      "body": "आईईसी 62321 मानकों के अनुसार हैदराबाद में यूरोपीय और भारतीय आरओएचएस विनियमों के तहत खतरनाक पदार्थों के परीक्षण हेतु एनएबीएल-मान्यता प्राप्त प्रयोगशाला।",
+      "url": "/services/rohs",
+      "locale": "hi"
+    },
+    {
+      "id": "page-9-en",
+      "title": "Centre of Excellence in E-Waste Management",
+      "section": "Facilities",
+      "keywords": "CoE E-Waste, circular economy, PCB recycling, lithium ion battery recycling, precious metals extraction, electronic scrap",
+      "body": "State-of-the-art Centre of Excellence in E-Waste Management at C-MET Hyderabad dedicated to circular economy and precious metals recovery from electronics waste.",
+      "url": "/facilities/coe-ewaste",
+      "locale": "en"
+    },
+    {
+      "id": "page-9-hi",
+      "title": "ई-अपशिष्ट प्रबंधन में उत्कृष्टता केंद्र (CoE in E-Waste)",
+      "section": "Facilities",
+      "keywords": "ई-कचरा उत्कृष्टता केंद्र, चक्रीय अर्थव्यवस्था, पीसीबी पुनर्चक्रण, लिथियम बैटरी पुनर्चक्रण",
+      "body": "सी-मेट हैदराबाद में ई-कचरे से बहुमूल्य धातुओं की प्राप्ति और चक्रीय अर्थव्यवस्था को समर्पित अत्याधुनिक ई-अपशिष्ट प्रबंधन उत्कृष्टता केंद्र।",
+      "url": "/facilities/coe-ewaste",
+      "locale": "hi"
+    },
+    {
+      "id": "page-10-en",
+      "title": "Low Temperature Co-Fired Ceramic (LTCC) Technology Facility",
+      "section": "Facilities",
+      "keywords": "LTCC, multilayer ceramics, tape casting, screen printing, high-frequency radar modules, Pune facility",
+      "body": "Dedicated LTCC pilot plant at C-MET Pune for microelectronics packaging, defense and aerospace communication modules.",
+      "url": "/facilities/ltcc",
+      "locale": "en"
+    },
+    {
+      "id": "page-10-hi",
+      "title": "एलटीसीसी प्रौद्योगिकी सुविधा (LTCC Pilot Plant)",
+      "section": "Facilities",
+      "keywords": "एलटीसीसी पायलट प्लांट, बहुस्तरीय सिरेमिक, टेप कास्टिंग, पुणे",
+      "body": "माइक्रोइलेक्ट्रॉनिक्स पैकेजिंग, रक्षा और एयरोस्पेस संचार मॉड्यूल हेतु सी-मेट पुणे में समर्पित एलटीसीसी पायलट प्लांट।",
+      "url": "/facilities/ltcc",
+      "locale": "hi"
+    },
+    {
+      "id": "page-11-en",
+      "title": "SAIF Characterization Facilities",
+      "section": "Services",
+      "keywords": "SAIF, sophisticated analytical instruments, XRD, SEM, TEM, ICP-MS, FTIR, characterization",
+      "body": "Sophisticated Analytical Instrument Facilities (SAIF) offering advanced material characterization to industries, universities, and research institutions.",
+      "url": "/services/saif",
+      "locale": "en"
+    },
+    {
+      "id": "page-11-hi",
+      "title": "सैफ़ लक्षण वर्णन सुविधाएं (SAIF Facilities)",
+      "section": "Services",
+      "keywords": "सैफ़, विश्लेषणात्मक उपकरण, लक्षण वर्णन, एक्सआरडी, एसईएम",
+      "body": "उद्योगों, विश्वविद्यालयों और अनुसंधान संस्थानों को उन्नत सामग्री लक्षण वर्णन प्रदान करने वाली अत्याधुनिक विश्लेषणात्मक उपकरण सुविधाएं।",
+      "url": "/services/saif",
+      "locale": "hi"
+    },
+    {
+      "id": "page-12-en",
+      "title": "Technology Transfer & Products Catalog",
+      "section": "Products",
+      "keywords": "Technology Transfer, EoI, Commercialization, Patents, Licensing, Aerogels, Sensors, Paste formulations",
+      "body": "Commercializable technologies and products available for technology transfer and licensing to Indian industries and start-ups.",
+      "url": "/technologies",
+      "locale": "en"
+    },
+    {
+      "id": "page-12-hi",
+      "title": "प्रौद्योगिकी हस्तांतरण एवं उत्पाद सूची",
+      "section": "Products",
+      "keywords": "प्रौद्योगिकी हस्तांतरण, उत्पाद, व्यावसायीकरण, पेटेंट, लाइसेंसिंग",
+      "body": "भारतीय उद्योगों और स्टार्टअप्स को प्रौद्योगिकी हस्तांतरण और लाइसेंसिंग के लिए उपलब्ध वाणिज्यिक प्रौद्योगिकियां और उत्पाद।",
+      "url": "/technologies",
+      "locale": "hi"
+    },
+    {
+      "id": "page-13-en",
+      "title": "Right to Information (RTI)",
+      "section": "About",
+      "keywords": "RTI, Public Information Officer, Appellate Authority, Section 4 1 b, proactive disclosure",
+      "body": "Proactive disclosures under Section 4(1)(b) of the RTI Act, 2005, CPIO details, First Appellate Authority details and RTI filing guidelines.",
+      "url": "/rti",
+      "locale": "en"
+    },
+    {
+      "id": "page-13-hi",
+      "title": "सूचना का अधिकार (RTI)",
+      "section": "About",
+      "keywords": "सूचना का अधिकार, आरटीआई, लोक सूचना अधिकारी",
+      "body": "आरटीआई अधिनियम 2005 की धारा 4(1)(ख) के तहत सक्रिय प्रकटीकरण, सीपीआईओ और प्रथम अपीलीय प्राधिकारी विवरण।",
+      "url": "/rti",
+      "locale": "hi"
+    },
+    {
+      "id": "page-14-en",
+      "title": "Contact C-MET - Pune, Hyderabad & Thrissur",
+      "section": "Contact",
+      "keywords": "Contact, Address, Email, Telephone, Pune HQ, Hyderabad, Thrissur, location map, directions",
+      "body": "Official contact information, email addresses, phone numbers, and addresses for C-MET Headquarters at Pune and regional laboratories at Hyderabad and Thrissur.",
+      "url": "/contact",
+      "locale": "en"
+    },
+    {
+      "id": "page-14-hi",
+      "title": "संपर्क करें - पुणे, हैदराबाद एवं त्रिशूर प्रयोगशालाएं",
+      "section": "Contact",
+      "keywords": "संपर्क विवरण, पता, ईमेल, दूरभाष, पुणे, हैदराबाद, त्रिशूर",
+      "body": "सी-मेट मुख्यालय पुणे और हैदराबाद एवं त्रिशूर की क्षेत्रीय प्रयोगशालाओं के आधिकारिक संपर्क सूत्र, पते और फोन नंबर।",
+      "url": "/contact",
+      "locale": "hi"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "id": "notice-tender-001",
+    "slug": "green-tape-stacker-hr-xrd-tender-2026",
+    "type": "tender",
+    "refNo": "PN/ADM/TEN/002/2026",
+    "title": {
+      "en": "Supply & Installation of Green Tape Stacker, Gas Sorption Analyzer & HR-XRD System",
+      "hi": "ग्रीन टेप स्टैकर, गैस सोर्प्शन एनालाइजर और एचआर-एक्सआरडी सिस्टम की आपूर्ति एवं स्थापना हेतु निविदा"
+    },
+    "summary": {
+      "en": "Procurement of Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, and High-Resolution XRD System at C-MET Pune.",
+      "hi": "सी-मेट पुणे में ग्रीन टेप स्टैकर, गैस सोर्प्शन एनालाइजर, माइक्रोवेव सिंथेसाइज़र और उच्च-रिज़ॉल्यूशन एक्सआरडी प्रणाली की खरीद।"
+    },
+    "description": {
+      "en": "Prospective bidders are requested to submit separate bids in sealed envelopes according to the Tender Reference Number PN/ADM/TEN/002/2026 for laboratory equipment at C-MET Pune HQ.",
+      "hi": "संभावित बोलीदाताओं से अनुरोध है कि वे सी-मेट पुणे मुख्यालय में प्रयोगशाला उपकरणों के लिए निविदा संदर्भ संख्या PN/ADM/TEN/002/2026 के अनुसार अलग-अलग मुहरबंद लिफाफों में बोलियां जमा करें।"
+    },
+    "centre": "Pune",
+    "publishedOn": "2026-10-15",
+    "closingOn": "2026-12-30",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "GTE-Tender Document 2026-27.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/tenders/GTE-Tender%20Document%202026-27_0.pdf",
+        "sizeKb": 2457,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-tender-002",
+    "slug": "vibrating-sample-magnetometer-vsm-2026",
+    "type": "tender",
+    "refNo": "CMET/409/2025-C-MET/3161371",
+    "title": {
+      "en": "Procurement of Vibrating Sample Magnetometer (VSM) with High Temperature & Cryo Attachment",
+      "hi": "उच्च तापमान और क्रायो अटैचमेंट के साथ वाइब्रेटिंग सैंपल मैग्नेटोमीटर (VSM) की खरीद"
+    },
+    "summary": {
+      "en": "Supply, installation and commissioning of research grade Vibrating Sample Magnetometer at C-MET Pune (Corrigendum Issued).",
+      "hi": "सी-मेट पुणे में अनुसंधान ग्रेड वाइब्रेटिंग सैंपल मैग्नेटोमीटर की आपूर्ति, स्थापना और कमीशनिंग (शुद्धिपत्र जारी)।"
+    },
+    "description": {
+      "en": "Corrigendum 1 issued: Bid submission date extended. Technical specifications and compliance sheet available in attached tender document.",
+      "hi": "शुद्धिपत्र 1 जारी: बोली जमा करने की अंतिम तिथि बढ़ाई गई। तकनीकी विनिर्देश संलग्न दस्तावेज़ में उपलब्ध हैं।"
+    },
+    "centre": "Pune",
+    "publishedOn": "2026-09-20",
+    "closingOn": "2026-12-20",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "FinalTenderDocPDf_VSM_190012026.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/tenders/FinalTenderDocPDf_VSM_190012026.pdf",
+        "sizeKb": 1840,
+        "mimeType": "application/pdf"
+      },
+      {
+        "name": "Corrigendum_VSM_Extension.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/tenders/Corrigendum__VSM_0.pdf",
+        "sizeKb": 350,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-tender-arch-001",
+    "slug": "disposal-timber-thrissur-2025",
+    "type": "tender",
+    "refNo": "CMET/TH/ADM/06/2025",
+    "title": {
+      "en": "Disposal of Cut, Removed and Stored Timber & Firewood at C-MET Thrissur Campus",
+      "hi": "सी-मेट त्रिशूर परिसर में कटी हुई लकड़ी और जलाऊ लकड़ी का निपटान"
+    },
+    "summary": {
+      "en": "Public auction and tender quotation for disposal of timber logs at C-MET Thrissur premises (Archived).",
+      "hi": "सी-मेट त्रिशूर परिसर में लकड़ी के लट्ठों के निपटान हेतु सार्वजनिक नीलामी एवं निविदा (पुरालेख)।"
+    },
+    "centre": "Thrissur",
+    "publishedOn": "2025-07-17",
+    "closingOn": "2025-08-04",
+    "status": "archived",
+    "workflowStatus": "archived",
+    "createdBy": "usr-admin",
+    "reviewedBy": "usr-admin",
+    "files": [
+      {
+        "name": "Quotation_for_Timber_and_Fire_Wood.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/tenders/Quotation_for_Timber_and_Fire_Wood_-_17.07.2025.pdf",
+        "sizeKb": 680,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-eoi-001",
+    "slug": "eoi-aerogel-supercapacitor-transfer",
+    "type": "eoi",
+    "refNo": "CMET/TT/EOI/2026/01",
+    "title": {
+      "en": "Expression of Interest (EoI) for Technology Transfer of Carbon Aerogel & Supercapacitor Electrodes",
+      "hi": "कार्बन एरोजेल और सुपरकैपेसिटर इलेक्ट्रोड के प्रौद्योगिकी हस्तांतरण हेतु अभिरुचि की अभिव्यक्ति (EoI)"
+    },
+    "summary": {
+      "en": "Inviting Indian industries and startups to license indigenous carbon aerogel and graphene electrode synthesis know-how developed at C-MET Thrissur.",
+      "hi": "सी-मेट त्रिशूर में विकसित स्वदेशी कार्बन एरोजेल और ग्राफीन इलेक्ट्रोड संश्लेषण तकनीक के लाइसेंसिंग हेतु भारतीय उद्योगों एवं स्टार्टअप्स को आमंत्रण।"
+    },
+    "centre": "Thrissur",
+    "publishedOn": "2026-10-05",
+    "closingOn": "2027-01-15",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "EoI_Aerogel_Supercapacitor_TechTransfer.pdf",
+        "url": "https://cmet.gov.in/index.php/eoi",
+        "sizeKb": 920,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-eoi-002",
+    "slug": "eoi-pcb-ewaste-recycling-technology",
+    "type": "eoi",
+    "refNo": "CMET/HYD/EOI/2026/03",
+    "title": {
+      "en": "Expression of Interest for Precious Metals Recovery Technology from Waste Printed Circuit Boards (PCBs)",
+      "hi": "अपशिष्ट प्रिंटेड सर्किट बोर्ड (पीसीबी) से बहुमूल्य धातु प्राप्ति तकनीक हेतु ईओआई"
+    },
+    "summary": {
+      "en": "Non-exclusive technology transfer for eco-friendly hydrometallurgical recovery of Gold, Silver, Palladium and Copper from e-waste PCBs developed at CoE Hyderabad.",
+      "hi": "सीओई हैदराबाद द्वारा ई-कचरे के पीसीबी से सोना, चांदी, पैलेडियम और तांबे की पर्यावरण-अनुकूल पुनर्प्राप्ति तकनीक का हस्तांतरण।"
+    },
+    "centre": "Hyderabad",
+    "publishedOn": "2026-09-10",
+    "closingOn": "2027-02-01",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "EoI_PCB_Metal_Recovery_Brochure.pdf",
+        "url": "https://cmet.gov.in/index.php/eoi",
+        "sizeKb": 1150,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-rfp-001",
+    "slug": "rfp-ltcc-rf-modules-2026",
+    "type": "rfp",
+    "refNo": "CMET/PN/RFP/2026/02",
+    "title": {
+      "en": "Request for Proposal (RFP) for Collaborative Development & Volume Production of LTCC Multilayer Packages",
+      "hi": "एलटीसीसी मल्टीलेयर पैकेज के सहयोगात्मक विकास एवं उत्पादन हेतु प्रस्ताव का अनुरोध (RFP)"
+    },
+    "summary": {
+      "en": "Inviting strategic electronics manufacturing partners for Low Temperature Co-fired Ceramic (LTCC) RF/Microwave packaging collaboration.",
+      "hi": "एलटीसीसी आरएफ/माइक्रोवेव पैकेजिंग सहयोग हेतु रणनीतिक इलेक्ट्रॉनिक्स विनिर्माण भागीदारों से प्रस्ताव आमंत्रण।"
+    },
+    "centre": "Pune",
+    "publishedOn": "2026-10-01",
+    "closingOn": "2027-01-10",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "CMET_RFP_LTCC_2026.pdf",
+        "url": "https://cmet.gov.in/index.php/node/4032",
+        "sizeKb": 1420,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-job-001",
+    "slug": "walk-in-project-associate-thrissur-2026",
+    "type": "job",
+    "refNo": "CMET/TH/ADM/06/2026",
+    "title": {
+      "en": "Walk-in Interview for Project Associate - I / II (IICG Project) — 3 Vacancies",
+      "hi": "प्रोजेक्ट एसोसिएट - I / II (IICG परियोजना) के लिए वॉक-इन साक्षात्कार — 3 रिक्तियां"
+    },
+    "summary": {
+      "en": "Temporary contractual engagement at C-MET Thrissur Laboratory, Athani, M.G. Kavu, Thrissur.",
+      "hi": "सी-मेट त्रिशूर प्रयोगशाला, अथानी, एम.जी. कावु, त्रिशूर में अस्थायी संविदा नियुक्ति।"
+    },
+    "description": {
+      "en": "Candidates possessing M.Sc. / B.Tech / M.Tech in Chemistry, Physics, or Materials Science may attend the walk-in interview with original testimonials.",
+      "hi": "रसायन विज्ञान, भौतिकी या सामग्री विज्ञान में एम.एससी./बी.टेक/एम.टेक योग्यता रखने वाले अभ्यर्थी मूल प्रमाणपत्रों के साथ वॉक-इन साक्षात्कार में भाग ले सकते हैं।"
+    },
+    "centre": "Thrissur",
+    "publishedOn": "2026-09-15",
+    "closingOn": "2026-12-28",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "Detailed_notification_IICG_Project_Associate.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/jobs/Detailed_notification_for_web_site_IICG-%20Project%20Associate.pdf",
+        "sizeKb": 840,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-job-arch-001",
+    "slug": "scientist-b-recruitment-pune-2025",
+    "type": "job",
+    "refNo": "CMET/PN/RECT/01/2025",
+    "title": {
+      "en": "Recruitment for Scientist B (Unreserved) & Scientific Assistant IV — HQ Pune",
+      "hi": "साइंटिस्ट बी (अनारक्षित) एवं वैज्ञानिक सहायक IV — मुख्यालय पुणे भर्ती (पुरालेख)"
+    },
+    "summary": {
+      "en": "Archived recruitment notification for regular scientific posts at C-MET Headquarters, Pune.",
+      "hi": "सी-मेट मुख्यालय पुणे में नियमित वैज्ञानिक पदों हेतु पुरालेख भर्ती अधिसूचना।"
+    },
+    "centre": "HQ Pune",
+    "publishedOn": "2025-07-01",
+    "closingOn": "2025-08-15",
+    "status": "archived",
+    "workflowStatus": "archived",
+    "createdBy": "usr-admin",
+    "reviewedBy": "usr-admin",
+    "files": [
+      {
+        "name": "CMET_Scientist_B_Advt.pdf",
+        "url": "https://cmet.gov.in/index.php/job-archival",
+        "sizeKb": 610,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-intern-001",
+    "slug": "winter-dissertation-internship-2026",
+    "type": "internship",
+    "refNo": "CMET/HRD/INT/2026-W",
+    "title": {
+      "en": "Student Internship, B.Tech / M.Tech / M.Sc Dissertation Program (Pune, Hyderabad, Thrissur)",
+      "hi": "छात्र इंटर्नशिप एवं बी.टेक / एम.टेक / एम.एससी शोध प्रबंध कार्यक्रम (पुणे, हैदराबाद, त्रिशूर)"
+    },
+    "summary": {
+      "en": "Applications invited from final-year engineering and postgraduate science students for 2–6 month project training in electronic materials.",
+      "hi": "इलेक्ट्रॉनिक सामग्रियों में 2–6 माह के परियोजना प्रशिक्षण हेतु अंतिम वर्ष के इंजीनियरिंग और स्नातकोत्तर विज्ञान छात्रों से आवेदन आमंत्रित।"
+    },
+    "centre": "All Centres",
+    "publishedOn": "2026-10-10",
+    "closingOn": "2027-01-31",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "Internship_Guidelines_and_Application_Form.pdf",
+        "url": "https://cmet.gov.in/index.php/internships",
+        "sizeKb": 520,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-selected-001",
+    "slug": "selected-candidates-project-scientist-thrissur",
+    "type": "selected",
+    "refNo": "CMET/TH/SEL/2026/04",
+    "title": {
+      "en": "List of Screened-In & Selected Candidates for Project Scientist / JRF Positions",
+      "hi": "प्रोजेक्ट साइंटिस्ट / जेआरएफ पदों हेतु चयनित एवं शॉर्टलिस्ट अभ्यर्थियों की सूची"
+    },
+    "summary": {
+      "en": "Result notification of interviews conducted for MeitY-sponsored R&D projects at C-MET Thrissur and Hyderabad.",
+      "hi": "सी-मेट त्रिशूर और हैदराबाद में MeitY प्रायोजित परियोजनाओं के साक्षात्कार परिणाम अधिसूचना।"
+    },
+    "centre": "Thrissur",
+    "publishedOn": "2026-09-28",
+    "status": "closed",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "usr-reviewer",
+    "files": [
+      {
+        "name": "Screened_Selected_Candidates_List_2026.pdf",
+        "url": "https://cmet.gov.in/index.php/selected-candidates",
+        "sizeKb": 410,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "notice-circular-001",
+    "slug": "vigilance-awareness-week-2026-circular",
+    "type": "circular",
+    "refNo": "CMET/VIG/2026/11",
+    "title": {
+      "en": "Observance of Vigilance Awareness Week & Integrity Pledge Circular",
+      "hi": "सतर्कता जागरूकता सप्ताह एवं सत्यनिष्ठा प्रतिज्ञा परिपत्र"
+    },
+    "summary": {
+      "en": "Office order issued in pursuance of CVC directives across C-MET Pune, Hyderabad, and Thrissur.",
+      "hi": "केंद्रीय सतर्कता आयोग के निर्देशानुसार सी-मेट पुणे, हैदराबाद और त्रिशूर में जारी कार्यालय आदेश।"
+    },
+    "centre": "All Centres",
+    "publishedOn": "2026-10-18",
+    "status": "archived",
+    "workflowStatus": "published",
+    "createdBy": "usr-admin",
+    "reviewedBy": "superadmin",
+    "files": [
+      {
+        "name": "Vigilance_Awareness_Circular_2026.pdf",
+        "url": "https://cmet.gov.in/index.php/circulars-notifications-archival",
+        "sizeKb": 310,
+        "mimeType": "application/pdf"
+      }
+    ],
+    "updatedAt": "2026-12-04T11:13:52.780Z",
+    "updatedBy": "superadmin",
+    "reviewedAt": "2026-12-04T11:13:52.780Z"
+  },
+  {
+    "id": "notice-deputation-001",
+    "slug": "ex-deputation-registrar-admn-2026",
+    "type": "deputation",
+    "refNo": "CMET/HQ/DEP/2025/02",
+    "title": {
+      "en": "Deputation Notification for Post of Registrar / Chief Administrative Officer (Ex-Deputation)",
+      "hi": "कुलसचिव / मुख्य प्रशासनिक अधिकारी के पद हेतु प्रतिनियुक्ति अधिसूचना (पूर्व-प्रतिनियुक्ति)"
+    },
+    "summary": {
+      "en": "Circular inviting applications on deputation basis from eligible officers in Central/State Govt. & Autonomous Bodies.",
+      "hi": "केंद्र/राज्य सरकार एवं स्वायत्त निकायों के पात्र अधिकारियों से प्रतिनियुक्ति के आधार पर आवेदन आमंत्रित करने वाला परिपत्र।"
+    },
+    "centre": "HQ Pune",
+    "publishedOn": "2025-11-12",
+    "closingOn": "2026-01-15",
+    "status": "archived",
+    "workflowStatus": "published",
+    "createdBy": "usr-admin",
+    "reviewedBy": "superadmin",
+    "files": [
+      {
+        "name": "Deputation_Registrar_Notification.pdf",
+        "url": "https://cmet.gov.in/index.php/about_organization",
+        "sizeKb": 480,
+        "mimeType": "application/pdf"
+      }
+    ],
+    "updatedAt": "2026-12-04T11:14:02.905Z",
+    "updatedBy": "superadmin",
+    "reviewedAt": "2026-12-04T11:14:02.905Z"
+  },
+  {
+    "id": "notice-review-demo-001",
+    "slug": "jrf-nanomaterials-pune-pending-review",
+    "type": "job",
+    "refNo": "CMET/PN/REC/2026/DRAFT-09",
+    "title": {
+      "en": "Junior Research Fellow (JRF) for Quantum Dot Solar Cell Project (Pending Approval Demo)",
+      "hi": "क्वांटम डॉट सोलर सेल परियोजना हेतु जूनियर रिसर्च फेलो (अनुमोदन हेतु लंबित)"
+    },
+    "summary": {
+      "en": "Submitted by Creator for Reviewer approval before public release.",
+      "hi": "सार्वजनिक प्रकाशन से पूर्व समीक्षक की स्वीकृति हेतु प्रस्तुत।"
+    },
+    "centre": "Pune",
+    "publishedOn": "2026-12-03",
+    "closingOn": "2027-01-20",
+    "status": "open",
+    "workflowStatus": "published",
+    "createdBy": "usr-creator",
+    "reviewedBy": "reviewer",
+    "files": [],
+    "updatedAt": "2026-12-04T09:13:30.322Z",
+    "updatedBy": "reviewer",
+    "reviewedAt": "2026-12-04T09:13:30.322Z"
+  }
+]

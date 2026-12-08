@@ -1,0 +1,89 @@
+[
+  {
+    "id": "pune",
+    "name": "HQ cum Pune Laboratory",
+    "shortName": "C-MET Pune",
+    "role": "Headquarters & R&D Laboratory",
+    "centreHead": "Dr. M. V. Kulkarni, Scientist F",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/pune.jpg",
+    "overview": "CMET's R&D activities have been implemented in three laboratories at Pune, Hyderabad and Thrissur. The laboratory at Pune functions as headquarters and extends central coordination support. Pune specializes in Integrated Electronics Packaging, Nanomaterials, Piezo-sensors and Actuators, and Renewable Energy materials.",
+    "coreThrustAreas": [
+      "Integrated Electronics Packaging (LTCC)",
+      "Nanomaterials and Quantum Devices",
+      "Piezo-sensors, Gas Sensors and Actuators",
+      "Materials for Renewable Energy (Solar & Supercapacitors)"
+    ],
+    "majorFacilities": [
+      "Low Temperature Co-Fired Ceramic (LTCC) Pilot Plant",
+      "High-Resolution X-Ray Diffractometer (HR-XRD)",
+      "Screen Printing & Thick Film Prototyping",
+      "Clean Room Class 10,000 / Class 1,000"
+    ],
+    "contact": {
+      "address": "Panchawati, Off Pashan Road, Pune - 411 008, Maharashtra, India",
+      "pin": "411008",
+      "phones": ["+91 (020) 25898724", "+91 (020) 25898141", "+91 (020) 25898390"],
+      "faxes": ["+91 (020) 25898180", "+91 (020) 25898085"],
+      "email": "cmetpune@cmet.gov.in",
+      "coordinates": "18.5362, 73.8052"
+    }
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad Laboratory",
+    "shortName": "C-MET Hyderabad",
+    "role": "R&D Laboratory & Centre of Excellence",
+    "centreHead": "Dr. S. Rajesh Kumar, Scientist F",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/thrissur.jpg",
+    "overview": "Hyderabad laboratory focuses on Ultra Pure Materials, Compound Semiconductors, Ultra High Purity Metals, Refractory Metals, Alloys, Special Materials, and hosts the Centre of Excellence (CoE) in E-Waste Management and RoHS Testing Services.",
+    "coreThrustAreas": [
+      "Ultra High Purity Materials & Metals (7N purity)",
+      "Compound Semiconductors (CdTe, CdZnTe)",
+      "E-Waste Recycling & Circular Economy Technologies",
+      "RoHS Testing and Chemical Analysis"
+    ],
+    "majorFacilities": [
+      "CoE in E-Waste Recycling Demonstration Plant",
+      "NABL-Accredited RoHS Testing Laboratory",
+      "Inductively Coupled Plasma Mass Spectrometer (ICP-MS)",
+      "Zone Refining & Ultra-Purification Units"
+    ],
+    "contact": {
+      "address": "IDA Phase III, Cherlapally, HCL (PO), Hyderabad - 500 051, Telangana, India",
+      "pin": "500051",
+      "phones": ["+91 (040) 27265673", "+91 (040) 27267309"],
+      "faxes": ["+91 (040) 27261658"],
+      "email": "cmet_hyd@cmet.gov.in",
+      "coordinates": "17.4682, 78.6014"
+    }
+  },
+  {
+    "id": "thrissur",
+    "name": "Thrissur Laboratory",
+    "shortName": "C-MET Thrissur",
+    "role": "R&D Laboratory",
+    "centreHead": "Dr. Y. Purushotham, Scientist F",
+    "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/lab-thr.jpg",
+    "overview": "Thrissur laboratory specializes in Electronic Ceramics, Microwave Dielectrics, Multilayer Ceramics, Actuators, Nanomaterials, Thin Films, Aerogels, and Graphene Supercapacitors for high-frequency microwave and aerospace applications.",
+    "coreThrustAreas": [
+      "Microwave Dielectric Substrates & Resonators",
+      "Multilayer Ceramic Capacitors & Filters",
+      "Aerogels & Graphene Energy Storage",
+      "Piezoelectric Actuators & Transducers"
+    ],
+    "majorFacilities": [
+      "Microwave Characterization Facility (up to 40 GHz)",
+      "Tape Casting & Ceramic Sintering Lines",
+      "Impedance & Dielectric Analyzers",
+      "Pilot-scale Graphene Synthesis Plant"
+    ],
+    "contact": {
+      "address": "Athani (PO), M.G. Kavu, Thrissur - 680 581, Kerala, India",
+      "pin": "680581",
+      "phones": ["+91 (0487) 2201757", "+91 (0487) 2201156", "+91 (0487) 2201159"],
+      "faxes": ["+91 (0487) 2201347"],
+      "email": "cmet_tcr@cmet.gov.in",
+      "coordinates": "10.5985, 76.2238"
+    }
+  }
+]

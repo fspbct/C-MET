@@ -1,0 +1,7 @@
+# robots.txt for https://cmet.gov.in/
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://cmet.gov.in/sitemap.xml
+

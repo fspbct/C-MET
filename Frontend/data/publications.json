@@ -1,0 +1,125 @@
+[
+  {
+    "id": "pub-001",
+    "slug": "low-loss-ltcc-dielectrics-millimeter-wave",
+    "kind": "publication",
+    "title": {
+      "en": "Low-loss CaO–B2O3–SiO2 Glass-Ceramic LTCC Substrates for Millimeter-Wave Communication Modules",
+      "hi": "मिलीमीटर-वेव संचार मॉड्यूल हेतु लो-लॉस ग्लास-सिरेमिक एलटीसीसी सबस्ट्रेट अध्ययन"
+    },
+    "authors": "S. B. Rane, P. V. Adhyapak, M. V. Kulkarni et al.",
+    "journalOrAgency": "Journal of the European Ceramic Society",
+    "year": 2025,
+    "centre": "Pune",
+    "publishedOn": "2025-11-01",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "pub-002",
+    "slug": "hydrometallurgical-recovery-gold-ewaste-pcb",
+    "kind": "publication",
+    "title": {
+      "en": "Selective Hydrometallurgical Recovery of Gold, Palladium and Copper from End-of-Life Printed Circuit Boards",
+      "hi": "अपशिष्ट प्रिंटेड सर्किट बोर्ड से सोना, पैलेडियम एवं तांबे की चयनात्मक हाइड्रोमेटलर्जिकल पुनर्प्राप्ति"
+    },
+    "authors": "S. Rajesh Kumar, R. Ratheesh et al.",
+    "journalOrAgency": "Resources, Conservation & Recycling",
+    "year": 2026,
+    "centre": "Hyderabad",
+    "publishedOn": "2026-02-18",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "pub-003",
+    "slug": "porous-carbon-aerogel-supercapacitor-electrodes",
+    "kind": "publication",
+    "title": {
+      "en": "Hierarchical Porous Carbon Aerogel Electrodes Derived from Biopolymers for High-Rate Supercapacitors",
+      "hi": "उच्च-दर सुपरकैपेसिटर के लिए बायोपॉलिमर-व्युत्पन्न पोरस कार्बन एरोजेल इलेक्ट्रोड"
+    },
+    "authors": "Y. Purushotham, Stanly Jacob K et al.",
+    "journalOrAgency": "ACS Applied Energy Materials",
+    "year": 2025,
+    "centre": "Thrissur",
+    "publishedOn": "2025-08-22",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "pat-001",
+    "slug": "patent-method-gold-recovery-ewaste-pcbs",
+    "kind": "patent",
+    "refNo": "IN 412890 (Granted)",
+    "title": {
+      "en": "A Process for Eco-Friendly Recovery of Precious Metals and Tin-Lead Solder from Waste PCBs",
+      "hi": "अपशिष्ट पीसीबी से बहुमूल्य धातुओं और सोल्डर की पर्यावरण-अनुकूल पुनर्प्राप्ति की प्रक्रिया (भारतीय पेटेंट)"
+    },
+    "authors": "C-MET Hyderabad E-Waste Research Group",
+    "journalOrAgency": "Indian Patent Office (Granted)",
+    "year": 2025,
+    "centre": "Hyderabad",
+    "publishedOn": "2025-05-14",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "pat-002",
+    "slug": "patent-zero-shrinkage-ltcc-green-tape",
+    "kind": "patent",
+    "refNo": "IN 398451 (Granted)",
+    "title": {
+      "en": "Glass-Ceramic Composition and Process for Zero-Shrinkage Low Temperature Co-Fired Ceramic (LTCC) Tapes",
+      "hi": "जीरो-श्रिंकेज एलटीसीसी टेप हेतु ग्लास-सिरेमिक संरचना और निर्माण प्रक्रिया (पेटेंट)"
+    },
+    "authors": "C-MET Pune Electronics Packaging Division",
+    "journalOrAgency": "Indian Patent Office (Granted)",
+    "year": 2024,
+    "centre": "Pune",
+    "publishedOn": "2024-12-03",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "pat-003",
+    "slug": "patent-microwave-dielectric-resonator-ceramic",
+    "kind": "patent",
+    "refNo": "IN 425112 (Granted)",
+    "title": {
+      "en": "Temperature-Stable Ba(Zn1/3Nb2/3)O3 Microwave Dielectric Ceramic Resonator Material",
+      "hi": "तापमान-स्थिर माइक्रोवेव डाइइलेक्ट्रिक सिरेमिक रेजोनेटर सामग्री (पेटेंट)"
+    },
+    "authors": "C-MET Thrissur Ceramic Substrates Team",
+    "journalOrAgency": "Indian Patent Office (Granted)",
+    "year": 2026,
+    "centre": "Thrissur",
+    "publishedOn": "2026-03-11",
+    "workflowStatus": "published",
+    "files": []
+  },
+  {
+    "id": "ar-001",
+    "slug": "cmet-annual-report-2023-24",
+    "kind": "annual_report",
+    "refNo": "AR-2023-24",
+    "title": {
+      "en": "C-MET Annual Report 2023–24 (Bilingual English & Hindi)",
+      "hi": "सी-मेट वार्षिक रिपोर्ट 2023–24 (अंग्रेजी एवं हिंदी)"
+    },
+    "authors": "C-MET Headquarters, Pune",
+    "journalOrAgency": "Centre for Materials for Electronics Technology (MeitY)",
+    "year": 2024,
+    "centre": "All Centres",
+    "publishedOn": "2024-12-20",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "CMET_Annual_Report_2023_24.pdf",
+        "url": "https://cmet.gov.in/index.php/annual-report-views",
+        "sizeKb": 4850,
+        "mimeType": "application/pdf"
+      }
+    ]
+  }
+]

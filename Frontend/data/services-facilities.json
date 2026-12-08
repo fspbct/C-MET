@@ -1,0 +1,424 @@
+{
+  "services": {
+    "rohs": {
+      "slug": "rohs",
+      "title": {
+        "en": "RoHS Testing Services (NABL Accredited)",
+        "hi": "आरओएचएस परीक्षण सेवाएं (NABL प्रत्यायित)"
+      },
+      "subtitle": {
+        "en": "ISO/IEC 17025 Accredited Compliance Testing under IEC 62321",
+        "hi": "IEC 62321 के अंतर्गत ISO/IEC 17025 प्रत्यायित अनुपालन परीक्षण"
+      },
+      "badge": {
+        "en": "NABL Accredited Facility",
+        "hi": "NABL प्रत्यायित सुविधा"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/ewaste-building.jpg",
+      "lead": {
+        "en": "C-MET operates a national NABL-accredited Restriction of Hazardous Substances (RoHS) testing facility at Hyderabad (with Pune support), empowering electronics manufacturers and importers to comply with India's E-Waste Management Rules and EU RoHS directives.",
+        "hi": "सी-मेट हैदराबाद में एक राष्ट्रीय NABL प्रत्यायित आरओएचएस (RoHS) परीक्षण सुविधा संचालित करता है, जो इलेक्ट्रॉनिक्स निर्माताओं को ई-अपशिष्ट प्रबंधन नियमों के अनुपालन में सक्षम बनाता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Testing Scope & Regulatory Compliance",
+            "hi": "परीक्षण क्षेत्र एवं नियामक अनुपालन"
+          },
+          "content": {
+            "en": "Analytical screening and quantitative determination of restricted hazardous substances in electrical and electronic equipment (EEE) components, PCBs, solders, polymers, and packaging materials per IEC 62321 test standards.",
+            "hi": "IEC 62321 परीक्षण मानकों के अनुसार विद्युत और इलेक्ट्रॉनिक उपकरण (EEE) घटकों, पीसीबी, सोल्डर और पॉलिमर में प्रतिबंधित खतरनाक पदार्थों की मात्रात्मक जांच।"
+          },
+          "bullets": {
+            "en": [
+              "Lead (Pb) — Limit 1000 ppm (0.1% by weight)",
+              "Cadmium (Cd) — Limit 100 ppm (0.01% by weight)",
+              "Mercury (Hg) — Limit 1000 ppm (0.1% by weight)",
+              "Hexavalent Chromium (Cr6+) — Limit 1000 ppm (0.1% by weight)",
+              "Polybrominated Biphenyls (PBBs) & Diphenyl Ethers (PBDEs) — Limit 1000 ppm",
+              "Restricted Phthalates (DEHP, BBP, DBP, DIBP) — Limit 1000 ppm"
+            ],
+            "hi": [
+              "सीसा (Pb) — सीमा 1000 ppm",
+              "कैडमियम (Cd) — सीमा 100 ppm",
+              "पारा (Hg) — सीमा 1000 ppm",
+              "हेक्सावलेंट क्रोमियम (Cr6+) — सीमा 1000 ppm",
+              "PBBs एवं PBDEs — सीमा 1000 ppm",
+              "प्रतिबंधित थैलेट्स (DEHP, BBP, DBP, DIBP) — सीमा 1000 ppm"
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Dedicated RoHS Portal & Sample Submission",
+            "hi": "समर्पित आरओएचएस पोर्टल एवं नमूना जमा करना"
+          },
+          "content": {
+            "en": "Industry partners can register test requests, inspect sample preparation guidelines, and download official tariff schedules through C-MET's dedicated RoHS portal (rohs-cmet.in).",
+            "hi": "उद्योग भागीदार सी-मेट के समर्पित आरओएचएस पोर्टल (rohs-cmet.in) के माध्यम से परीक्षण अनुरोध दर्ज कर सकते हैं और शुल्क विवरण देख सकते हैं।"
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Accreditation", "value": "NABL (ISO/IEC 17025)" },
+        { "label": "Primary Standard", "value": "IEC 62321 Series" },
+        { "label": "Key Instruments", "value": "ICP-MS, ICP-OES, GC-MS, UV-Vis, XRF" },
+        { "label": "Dedicated Portal", "value": "https://www.rohs-cmet.in/" }
+      ],
+      "externalPortalUrl": "https://www.rohs-cmet.in/",
+      "centreId": "hyderabad"
+    },
+    "analysis": {
+      "slug": "analysis",
+      "title": {
+        "en": "Materials Characterization & Analysis Services",
+        "hi": "सामग्री लक्षण वर्णन एवं विश्लेषण सेवाएं"
+      },
+      "subtitle": {
+        "en": "Chemical, Structural, Thermal, Surface & Electrical Characterization",
+        "hi": "रासायनिक, संरचनात्मक, तापीय, सतह और विद्युत लक्षण वर्णन"
+      },
+      "badge": {
+        "en": "Testing & Analytical Services",
+        "hi": "परीक्षण एवं विश्लेषणात्मक सेवाएं"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ICP-MS.jpg?itok=SP2ufhy9",
+      "lead": {
+        "en": "C-MET extends advanced analytical and materials characterization services to academic researchers, start-ups, strategic agencies, and electronics industries across Pune, Hyderabad, and Thrissur.",
+        "hi": "सी-मेट पुणे, हैदराबाद और त्रिशूर में शैक्षणिक शोधकर्ताओं, स्टार्ट-अप और इलेक्ट्रॉनिक्स उद्योगों को उन्नत सामग्री विश्लेषण सेवाएं प्रदान करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Available Analytical Techniques",
+            "hi": "उपलब्ध विश्लेषणात्मक तकनीकें"
+          },
+          "bullets": {
+            "en": [
+              "Trace Elemental & Purity Analysis via ICP-MS and ICP-OES (up to ppt/ppb detection)",
+              "Phase Identification & Crystallography via High-Resolution XRD (HR-XRD)",
+              "Microstructure & Elemental Mapping via Field Emission SEM / EDS",
+              "Thermal Stability & Phase Transitions via TGA-DSC and Dilatometry",
+              "Specific Surface Area & Pore Size Distribution via BET Gas Sorption",
+              "Dielectric & Impedance Spectroscopy from mHz to 40 GHz"
+            ],
+            "hi": [
+              "ICP-MS और ICP-OES द्वारा ट्रेस तत्व एवं शुद्धता विश्लेषण",
+              "उच्च-रिज़ॉल्यूशन XRD (HR-XRD) द्वारा क्रिस्टल चरण विश्लेषण",
+              "FE-SEM / EDS द्वारा सूक्ष्म संरचना और तत्व मैपिंग",
+              "TGA-DSC द्वारा तापीय स्थिरता विश्लेषण",
+              "BET गैस सोर्प्शन द्वारा सतह क्षेत्रफल एवं छिद्र मापन",
+              "40 GHz तक डाइइलेक्ट्रिक एवं इम्पीडेंस स्पेक्ट्रोस्कोपी"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Elemental Sensitivity", "value": "ppb to ppt (ICP-MS)" },
+        { "label": "Frequency Range", "value": "mHz – 40 GHz" },
+        { "label": "Campuses Offering", "value": "Pune HQ, Hyderabad, Thrissur" }
+      ],
+      "centreId": "pune"
+    },
+    "analytical-instruments": {
+      "slug": "analytical-instruments",
+      "title": {
+        "en": "Sophisticated Analytical Instrument Facility (SAIF)",
+        "hi": "परिष्कृत विश्लेषणात्मक उपकरण सुविधा (SAIF)"
+      },
+      "subtitle": {
+        "en": "Centralized Instrumentation Catalog & External User Access",
+        "hi": "केंद्रीकृत उपकरण सूची और बाहरी उपयोगकर्ता पहुंच"
+      },
+      "badge": {
+        "en": "Shared Research Infrastructure",
+        "hi": "साझा अनुसंधान बुनियादी ढांचा"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/ONH.jpg?itok=x7cV2XXR",
+      "lead": {
+        "en": "C-MET's laboratories house specialized analytical, spectroscopic, thermal, and electronic test instrumentation accessible to external industry and university researchers on a slot-booking basis.",
+        "hi": "सी-मेट की प्रयोगशालाओं में स्थित विशिष्ट विश्लेषणात्मक और इलेक्ट्रॉनिक परीक्षण उपकरण स्लॉट बुकिंग के आधार पर बाहरी शोधकर्ताओं और उद्योगों के लिए उपलब्ध हैं।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Core Instrumentation Inventory",
+            "hi": "प्रमुख उपकरण सूची"
+          },
+          "content": {
+            "en": "Key analytical instruments available across C-MET campuses (TODO(content: confirm latest SAIF per-sample tariff & booking schedule per GAP-001)):",
+            "hi": "सी-मेट परिसरों में उपलब्ध प्रमुख विश्लेषणात्मक उपकरण (नवीनतम शुल्क अनुसूची सत्यापन के अधीन):"
+          },
+          "bullets": {
+            "en": [
+              "High-Resolution X-Ray Diffractometer (HR-XRD) — Pune",
+              "Inductively Coupled Plasma Mass Spectrometer (ICP-MS) — Hyderabad",
+              "Scanning Electron Microscope (SEM) with EDS — Pune / Hyderabad",
+              "Gravimetric Gas Sorption & BET Surface Area Analyzer — Pune",
+              "Vector Network Analyzer & Dielectric Cavity Fixture (up to 40 GHz) — Thrissur",
+              "Oxygen, Nitrogen & Hydrogen (ONH) Elemental Analyzer — Hyderabad"
+            ],
+            "hi": [
+              "हाई-रिज़ॉल्यूशन एक्स-रे डिफ्रैक्टोमीटर (HR-XRD) — पुणे",
+              "इंडक्टिवली कपल्ड प्लाज्मा मास स्पेक्ट्रोमीटर (ICP-MS) — हैदराबाद",
+              "EDS के साथ स्कैनिंग इलेक्ट्रॉन माइक्रोस्कोप (SEM) — पुणे / हैदराबाद",
+              "गैस सोर्प्शन एवं BET सतह क्षेत्रफल विश्लेषक — पुणे",
+              "वेक्टर नेटवर्क एनालाइज़र (40 GHz तक) — त्रिशूर",
+              "ऑक्सीजन, नाइट्रोजन एवं हाइड्रोजन (ONH) एनालाइज़र — हैदराबाद"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Booking Mode", "value": "Prior Email / Sample Request" },
+        { "label": "User Categories", "value": "Academia, MSMEs, Strategic & Industry" },
+        { "label": "Tariff Verification", "value": "TODO(content: confirm latest SAIF schedule)" }
+      ],
+      "centreId": "pune"
+    },
+    "consultancy": {
+      "slug": "consultancy",
+      "title": {
+        "en": "Industrial Consultancy & Problem Solving",
+        "hi": "औद्योगिक परामर्श एवं समस्या समाधान सेवाएं"
+      },
+      "subtitle": {
+        "en": "Contract R&D, Failure Analysis & Custom Materials Formulation",
+        "hi": "अनुबंध अनुसंधान, विफलता विश्लेषण और कस्टम सामग्री निर्माण"
+      },
+      "badge": {
+        "en": "Industry Advisory",
+        "hi": "उद्योग परामर्श"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/pune.jpg",
+      "lead": {
+        "en": "C-MET partners with public sector undertakings, defence agencies, MSMEs, and private manufacturers to solve materials bottlenecks, perform root-cause failure analysis, and establish indigenous process routes.",
+        "hi": "सी-मेट सामग्री संबंधी बाधाओं को हल करने, विफलता विश्लेषण करने और स्वदेशी प्रक्रियाएं स्थापित करने के लिए सार्वजनिक उपक्रमों, रक्षा एजेंसियों और उद्योगों के साथ साझेदारी करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Consultancy Practice Areas",
+            "hi": "परामर्श सेवा के प्रमुख क्षेत्र"
+          },
+          "bullets": {
+            "en": [
+              "Electronic ceramic substrate & thick-film hybrid circuit troubleshooting",
+              "E-waste plant feasibility, hydrometallurgical recovery & environmental compliance",
+              "Ultra-pure metal purification & trace impurity root-cause diagnostics",
+              "Battery, supercapacitor, and solar material formulation & cell testing"
+            ],
+            "hi": [
+              "इलेक्ट्रॉनिक सिरेमिक सबस्ट्रेट और थिक-फिल्म हाइब्रिड सर्किट समस्या निवारण",
+              "ई-कचरा संयंत्र व्यवहार्यता और धातु पुनर्प्राप्ति प्रक्रिया डिज़ाइन",
+              "अति-शुद्ध धातु शुद्धिकरण एवं अशुद्धता निदान",
+              "बैटरी, सुपरकैपेसिटर और सौर सामग्री परीक्षण"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Engagement Model", "value": "Sponsored R&D / Technical Consultancy" },
+        { "label": "IP Protection", "value": "NDA & Custom MoU Framework" }
+      ],
+      "centreId": "pune"
+    },
+    "technology": {
+      "slug": "technology",
+      "title": {
+        "en": "Technology Incubation & Transfer Services",
+        "hi": "प्रौद्योगिकी ऊष्मायन एवं हस्तांतरण सेवाएं"
+      },
+      "subtitle": {
+        "en": "Lab-to-Pilot Scale-Up, Licensing & Industry Handholding",
+        "hi": "प्रयोगशाला से पायलट स्केल-अप, लाइसेंसिंग और औद्योगिक सहायता"
+      },
+      "badge": {
+        "en": "Tech Transfer & Incubation",
+        "hi": "प्रौद्योगिकी हस्तांतरण"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj",
+      "lead": {
+        "en": "C-MET translates indigenous laboratory breakthroughs into commercial-ready processes, offering non-exclusive technology licensing, pilot-scale batch validation, and technical handholding to Indian industry.",
+        "hi": "सी-मेट स्वदेशी प्रयोगशाला नवाचारों को वाणिज्यिक-तैयार प्रक्रियाओं में परिवर्तित करता है और भारतीय उद्योग को प्रौद्योगिकी लाइसेंसिंग एवं तकनीकी प्रशिक्षण प्रदान करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Incubation & Transfer Workflow",
+            "hi": "ऊष्मायन और हस्तांतरण प्रक्रिया"
+          },
+          "bullets": {
+            "en": [
+              "Expression of Interest (EoI) announcement & technology evaluation",
+              "Non-Disclosure Agreement (NDA) & technical dossier review",
+              "Pilot plant demonstration & trial batch validation at C-MET facilities",
+              "Technology Transfer Agreement (ToT), know-how transfer & operator training"
+            ],
+            "hi": [
+              "रुचि की अभिव्यक्ति (EoI) प्रकाशन और प्रौद्योगिकी मूल्यांकन",
+              "गोपनीयता समझौता (NDA) और तकनीकी दस्तावेज़ समीक्षा",
+              "पायलट प्लांट प्रदर्शन और परीक्षण बैच सत्यापन",
+              "प्रौद्योगिकी हस्तांतरण समझौता (ToT) और प्रशिक्षण"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Transfer Mechanism", "value": "EoI / NRDC / Direct MoU" },
+        { "label": "Active Opportunities", "value": "See Expression of Interest (/expression-of-interest)" }
+      ],
+      "centreId": "pune"
+    }
+  },
+  "facilities": {
+    "cmet": {
+      "slug": "cmet",
+      "title": {
+        "en": "C-MET Pilot Plants & Prototyping Facilities",
+        "hi": "सी-मेट पायलट प्लांट एवं प्रोटोटाइपिंग सुविधाएं"
+      },
+      "subtitle": {
+        "en": "National Pilot-Scale Infrastructure across Pune, Hyderabad & Thrissur",
+        "hi": "पुणे, हैदराबाद और त्रिशूर में राष्ट्रीय पायलट-स्तरीय बुनियादी ढांचा"
+      },
+      "badge": {
+        "en": "Pilot & Prototyping Infrastructure",
+        "hi": "पायलट बुनियादी ढांचा"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/MEMS.jpg?itok=66tvwQpb",
+      "lead": {
+        "en": "Beyond bench-scale research, C-MET bridges the 'Valley of Death' in electronics manufacturing through dedicated pilot plants for LTCC packaging, microwave dielectric substrates, ultra-high purity refining, and e-waste metal recovery.",
+        "hi": "सी-मेट एलटीसीसी पैकेजिंग, माइक्रोवेव सबस्ट्रेट्स, अति-शुद्ध धातु शोधन और ई-कचरा पुनर्चक्रण के लिए समर्पित पायलट प्लांट सुविधाओं के माध्यम से प्रयोगशाला और उद्योग के बीच सेतु का कार्य करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Major Pilot Scale Facilities",
+            "hi": "प्रमुख पायलट स्केल सुविधाएं"
+          },
+          "bullets": {
+            "en": [
+              "Low Temperature Co-Fired Ceramic (LTCC) Multilayer Prototyping Line — Pune HQ",
+              "Centre of Excellence (CoE) E-Waste, Li-ion Battery & Solar Recycling Pilot Plant — Hyderabad",
+              "Zone Refining & Vacuum Distillation 6N/7N Metal Purification Facility — Hyderabad",
+              "Microwave Ceramic Substrates, Tape Casting & 40 GHz Characterization Line — Thrissur",
+              "Clean Room (Class 1,000 / 10,000) & Thick-Film Screen Printing Facility — Pune HQ"
+            ],
+            "hi": [
+              "लो टेम्परेचर को-फायर्ड सिरेमिक (LTCC) प्रोटोटाइपिंग लाइन — पुणे मुख्यालय",
+              "ई-कचरा, ली-आयन बैटरी और सौर पैनल पुनर्चक्रण पायलट प्लांट (CoE) — हैदराबाद",
+              "जोन रिफाइनिंग एवं वैक्यूम डिस्टिलेशन 6N/7N धातु शुद्धिकरण सुविधा — हैदराबाद",
+              "माइक्रोवेव सिरेमिक सबस्ट्रेट्स और 40 GHz परीक्षण लाइन — त्रिशूर",
+              "क्लीन रूम (Class 1,000 / 10,000) और थिक-फिल्म स्क्रीन प्रिंटिंग — पुणे मुख्यालय"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Campuses", "value": "Pune HQ, Hyderabad, Thrissur" },
+        { "label": "Readiness Level", "value": "TRL 5 – TRL 8 Pilot Demonstration" }
+      ],
+      "centreId": "pune"
+    },
+    "low-temperature": {
+      "slug": "low-temperature",
+      "title": {
+        "en": "Low Temperature Co-Fired Ceramic (LTCC) Facility",
+        "hi": "लो टेम्परेचर को-फायर्ड सिरेमिक (LTCC) सुविधा"
+      },
+      "subtitle": {
+        "en": "End-to-End Indigenous Multilayer Ceramic Packaging Line (C-MET Pune)",
+        "hi": "संपूर्ण स्वदेशी बहु-स्तरीय सिरेमिक पैकेजिंग लाइन (सी-मेट पुणे)"
+      },
+      "badge": {
+        "en": "Flagship Pilot Facility",
+        "hi": "प्रमुख पायलट सुविधा"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj",
+      "lead": {
+        "en": "Established since 2006 at C-MET Pune, the LTCC pilot plant fabricates hermetic, high-frequency multilayer ceramic packages and embedded-passive RF modules for space, defence, radar, and telecommunications.",
+        "hi": "सी-मेट पुणे में स्थापित एलटीसीसी पायलट प्लांट अंतरिक्ष, रक्षा, रडार और दूरसंचार अनुप्रयोगों के लिए हर्मेटिक, उच्च-आवृत्ति बहु-स्तरीय सिरेमिक पैकेज का निर्माण करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "End-to-End Fabrication Capabilities",
+            "hi": "एंड-टू-एंड निर्माण क्षमताएं"
+          },
+          "bullets": {
+            "en": [
+              "Glass-ceramic slurry formulation and precision doctor-blade green tape casting",
+              "Automated mechanical & laser micro-via punching (down to 100 μm diameter)",
+              "Via filling and high-precision screen printing of Ag/Au/Cu compatible pastes",
+              "Optical registration stacking, isostatic lamination, and sub-900°C co-firing",
+              "Hermeticity, thermal cycling, and high-frequency RF package qualification"
+            ],
+            "hi": [
+              "ग्लास-सिरेमिक स्लरी निर्माण और ग्रीन टेप कास्टिंग",
+              "स्वचालित माइक्रो-वाया पंचिंग (100 μm व्यास तक)",
+              "वाया फिलिंग और उच्च-सटीकता स्क्रीन प्रिंटिंग",
+              "ऑप्टिकल स्टैकिंग, आइसोस्टैटिक लैमिनेशन और 900°C से कम पर को-फायरिंग",
+              "हर्मेटिसिटी और उच्च-आवृत्ति आरएफ पैकेज परीक्षण"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Co-firing Temperature", "value": "< 900 °C" },
+        { "label": "Minimum Via Diameter", "value": "100 μm" },
+        { "label": "Layer Count", "value": "Multi-layer (up to 20+ layers)" },
+        { "label": "Location", "value": "C-MET Pune HQ" }
+      ],
+      "centreId": "pune"
+    },
+    "microwave-substrates": {
+      "slug": "microwave-substrates",
+      "title": {
+        "en": "Microwave Substrates & Dielectrics Pilot Facility",
+        "hi": "माइक्रोवेव सबस्ट्रेट्स एवं डाइइलेक्ट्रिक पायलट सुविधा"
+      },
+      "subtitle": {
+        "en": "High-Q Microwave Ceramics, Resonators & RF Substrates (C-MET Thrissur)",
+        "hi": "उच्च-Q माइक्रोवेव सिरेमिक, रेज़ोनेटर और आरएफ सबस्ट्रेट्स (सी-मेट त्रिशूर)"
+      },
+      "badge": {
+        "en": "RF & Microwave Facility",
+        "hi": "आरएफ एवं माइक्रोवेव सुविधा"
+      },
+      "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/lab-thr.jpg",
+      "lead": {
+        "en": "C-MET Thrissur develops low-loss ceramic microwave substrates, dielectric resonators, and PTFE-ceramic composites tailored for X-band, Ku-band, and Ka-band satellite and radar subsystems.",
+        "hi": "सी-मेट त्रिशूर सैटेलाइट और रडार उप-प्रणालियों के लिए कम-हानि वाले सिरेमिक माइक्रोवेव सबस्ट्रेट्स, डाइइलेक्ट्रिक रेज़ोनेटर और PTFE-सिरेमिक कंपोजिट विकसित करता है।"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Core Processing & Testing Infrastructure",
+            "hi": "प्रमुख प्रसंस्करण एवं परीक्षण बुनियादी ढांचा"
+          },
+          "bullets": {
+            "en": [
+              "High-permittivity, low-tan-delta ceramic powder synthesis and tape casting",
+              "Dielectric resonator pucks and copper-clad PTFE/ceramic laminate fabrication",
+              "Precision surface lapping, polishing, and metallization",
+              "Microwave permittivity, Q×f factor, and temperature coefficient testing up to 40 GHz"
+            ],
+            "hi": [
+              "उच्च-पर्मिटिविटी, कम-हानि सिरेमिक पाउडर संश्लेषण और टेप कास्टिंग",
+              "डाइइलेक्ट्रिक रेज़ोनेटर और कॉपर-क्लैड PTFE/सिरेमिक लैमिनेट निर्माण",
+              "सटीक सतह पॉलिशिंग और मेटलाइज़ेशन",
+              "40 GHz तक माइक्रोवेव परीक्षण और गुणवत्ता मूल्यांकन"
+            ]
+          }
+        }
+      ],
+      "specifications": [
+        { "label": "Test Frequency Band", "value": "Up to 40 GHz" },
+        { "label": "Target Applications", "value": "Space, Radar, 5G/6G RF Subsystems" },
+        { "label": "Location", "value": "C-MET Thrissur" }
+      ],
+      "centreId": "thrissur"
+    }
+  }
+}

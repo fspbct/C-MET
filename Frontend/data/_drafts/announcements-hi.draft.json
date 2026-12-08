@@ -1,0 +1,55 @@
+{
+  "_metadata": {
+    "sourceFile": "announcements.json",
+    "draftedAt": "2026-10-21T07:31:37.565Z",
+    "status": "draft_for_human_review",
+    "instructions": "DO NOT AUTO-PUBLISH. Review each translation for official terminology before merging into public/locales or production data."
+  },
+  "draftItems": [
+    {
+      "id": "notice-001",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "notice-001",
+        "title": "Open Tender: Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, HR-XRD System",
+        "category": "Tender",
+        "publishDate": "2026-10-15",
+        "expiryDate": "2026-12-01",
+        "linkUrl": "/tenders#PN-ADM-TEN-002-2026",
+        "isNew": true,
+        "isUrgent": true,
+        "centre": "Pune"
+      }
+    },
+    {
+      "id": "notice-002",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "notice-002",
+        "title": "LIST OF SCREENED-IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIFIC ASSISTANT-IV (1 POST – SC)",
+        "category": "Job",
+        "publishDate": "2026-10-10",
+        "expiryDate": "2026-11-30",
+        "linkUrl": "/jobs/selected",
+        "isNew": true,
+        "isUrgent": false,
+        "centre": "HQ"
+      }
+    },
+    {
+      "id": "notice-003",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "notice-003",
+        "title": "LIST OF SCREENED IN / ELIGIBLE CANDIDATES FOR THE POST OF SCIENTIST B (1 POST – UR)",
+        "category": "Job",
+        "publishDate": "2026-10-08",
+        "expiryDate": "2026-11-30",
+        "linkUrl": "/jobs/selected",
+        "isNew": true,
+        "isUrgent": false,
+        "centre": "HQ"
+      }
+    }
+  ]
+}

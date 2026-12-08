@@ -1,0 +1,68 @@
+{
+  "title": "POSH Act, 2013",
+  "subtitle": "Prevention of Sexual Harassment of Women at Workplace",
+  "lead": "Official statutory documents, handbook and committee constitution in compliance with the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 at C-MET.",
+  "sections": [
+    {
+      "id": "statutory-documents",
+      "title": "Statutory Guidelines & Committee Constitution",
+      "content": "Official notifications and documents issued under the POSH Act 2013:"
+    }
+  ],
+  "documents": [
+    {
+      "title": "INFORMATION DOCUMENT ON PREVENTION OF SEXUAL HARASSMENT OF WOMEN AT THE WORKPLACE",
+      "url": "https://cmet.gov.in/sites/default/files/files/Information%20Document%20on%20Prevention%20of%20Sexual%20Harassment.pdf",
+      "type": "PDF"
+    },
+    {
+      "title": "SHWW(PPR) ACT 2013",
+      "url": "https://cmet.gov.in/sites/default/files/files/Sexual-Harassment-at-Workplace-Act.pdf",
+      "type": "PDF"
+    },
+    {
+      "title": "COMMITTEE CONSTITUTION ON SHWW (PPR)",
+      "url": "https://cmet.gov.in/sites/default/files/files/Internal%20Complaints%20Com_(ICC).pdf",
+      "type": "PDF"
+    },
+    {
+      "title": "HANDBOOK on Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "url": "https://cmet.gov.in/sites/default/files/files/Handbook%20on%20Sexual%20Harassment%20of%20Women%20at%20Workplace.pdf",
+      "type": "PDF"
+    },
+    {
+      "title": "THE SEXUAL HARASSMENT OF WOMEN AT WORKPLACE (PREVENTION, PROHIBITION AND REDRESSAL) ACT, 2013",
+      "url": "https://cmet.gov.in/sites/default/files/files/Act%202013.pdf",
+      "type": "PDF"
+    }
+  ],
+  "attachments": [
+    {
+      "title": "INFORMATION DOCUMENT ON PREVENTION OF SEXUAL HARASSMENT OF WOMEN AT THE WORKPLACE",
+      "href": "https://cmet.gov.in/sites/default/files/files/Information%20Document%20on%20Prevention%20of%20Sexual%20Harassment.pdf",
+      "external": true
+    },
+    {
+      "title": "SHWW(PPR) ACT 2013",
+      "href": "https://cmet.gov.in/sites/default/files/files/Sexual-Harassment-at-Workplace-Act.pdf",
+      "external": true
+    },
+    {
+      "title": "COMMITTEE CONSTITUTION ON SHWW (PPR)",
+      "href": "https://cmet.gov.in/sites/default/files/files/Internal%20Complaints%20Com_(ICC).pdf",
+      "external": true
+    },
+    {
+      "title": "HANDBOOK on Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "href": "https://cmet.gov.in/sites/default/files/files/Handbook%20on%20Sexual%20Harassment%20of%20Women%20at%20Workplace.pdf",
+      "external": true
+    },
+    {
+      "title": "THE SEXUAL HARASSMENT OF WOMEN AT WORKPLACE (PREVENTION, PROHIBITION AND REDRESSAL) ACT, 2013",
+      "href": "https://cmet.gov.in/sites/default/files/files/Act%202013.pdf",
+      "external": true
+    }
+  ],
+  "lastUpdated": "2024-03-10"
+}
+

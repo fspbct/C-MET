@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tender-001",
+    "tenderNo": "PN/ADM/TEN/002/2026",
+    "title": "Prospective bidders are requested to submit separate bid in sealed envelope according to Tender Reference Number.",
+    "description": "Procurement of Green Tape Stacker, Gas Sorption Analyzer (Gravimetric), Microwave Synthesizer, and High-Resolution XRD System.",
+    "centre": "Pune",
+    "publishDate": "2026-10-15",
+    "closingDate": "2026-12-01 15:00",
+    "status": "Active",
+    "documents": [
+      {
+        "fileName": "GTE-Tender Document 2026-27.pdf",
+        "fileUrl": "https://cmet.gov.in/sites/default/files/tenders/GTE-Tender%20Document%202026-27_0.pdf",
+        "fileSize": "2.4 MB",
+        "docType": "Tender Notice"
+      }
+    ],
+    "corrigenda": []
+  },
+  {
+    "id": "tender-002",
+    "tenderNo": "CMET/409/2025-C-MET/3161371",
+    "title": "Procurement of Vibrating Sample Magnetometer (VSM) with high temperature and cryo attachment.",
+    "description": "Supply, installation and commissioning of research grade Vibrating Sample Magnetometer at C-MET Pune.",
+    "centre": "Pune",
+    "publishDate": "2026-09-20",
+    "closingDate": "2026-11-25 14:00",
+    "status": "Extended",
+    "documents": [
+      {
+        "fileName": "FinalTenderDocPDf_VSM_190012026.pdf",
+        "fileUrl": "https://cmet.gov.in/sites/default/files/tenders/FinalTenderDocPDf_VSM_190012026.pdf",
+        "fileSize": "1.8 MB",
+        "docType": "Tender Notice"
+      },
+      {
+        "fileName": "Corrigendum_VSM_Extension.pdf",
+        "fileUrl": "https://cmet.gov.in/sites/default/files/tenders/Corrigendum__VSM_0.pdf",
+        "fileSize": "350 KB",
+        "docType": "Corrigendum"
+      }
+    ],
+    "corrigenda": ["Corrigendum 1: Bid submission date extended to 25th November 2026."]
+  },
+  {
+    "id": "tender-003",
+    "tenderNo": "CMET/TH/ADM/06/2025",
+    "title": "Disposal of cut, removed and stored timber and firewood at C-MET Thrissur campus.",
+    "description": "Public auction and tender quotation for disposal of timber logs at C-MET Thrissur premises.",
+    "centre": "Thrissur",
+    "publishDate": "2026-07-17",
+    "closingDate": "2026-08-04 12:00",
+    "status": "Closed",
+    "documents": [
+      {
+        "fileName": "Quotation_for_Timber_and_Fire_Wood.pdf",
+        "fileUrl": "https://cmet.gov.in/sites/default/files/tenders/Quotation_for_Timber_and_Fire_Wood_-_17.07.2025.pdf",
+        "fileSize": "680 KB",
+        "docType": "Tender Notice"
+      }
+    ],
+    "corrigenda": []
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "Page": "Home",
+    "Route": "/",
+    "Desktop Perf": 99,
+    "Mobile Perf": 59,
+    "Accessibility": 98,
+    "Best Practices": 96,
+    "SEO": 100
+  },
+  {
+    "Page": "Centres List",
+    "Route": "/centres",
+    "Desktop Perf": 100,
+    "Mobile Perf": 96,
+    "Accessibility": 98,
+    "Best Practices": 96,
+    "SEO": 100
+  },
+  {
+    "Page": "Pune Centre Detail",
+    "Route": "/centres/pune",
+    "Desktop Perf": 99,
+    "Mobile Perf": 70,
+    "Accessibility": 100,
+    "Best Practices": 96,
+    "SEO": 100
+  },
+  {
+    "Page": "Search Page",
+    "Route": "/search?q=materials",
+    "Desktop Perf": 86,
+    "Mobile Perf": 74,
+    "Accessibility": 98,
+    "Best Practices": 96,
+    "SEO": 100
+  }
+]

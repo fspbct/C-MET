@@ -1,0 +1,36 @@
+{
+  "totalPageViews": 76,
+  "totalApiHits": 48,
+  "pageCounts": {
+    "/": 25,
+    "/about/general-information": 1,
+    "/admin/login": 15,
+    "/admin": 10,
+    "/admin/register": 4,
+    "/tenders": 4,
+    "/tenders/fsdfs-0156": 1,
+    "/about/citizen-charter": 1,
+    "/hi": 2,
+    "/research/e-waste-rohs": 2,
+    "/tenders/junior-research-fellow-jrf-for-quantum-dot-solar-cell-project-pending-ap-8175": 1,
+    "/contact": 2,
+    "/expression-of-interest": 1,
+    "/archive/jobs": 2,
+    "/gallery": 3,
+    "/products": 1,
+    "/services/rohs": 1
+  },
+  "apiCounts": {
+    "/api/auth/login": 7,
+    "/api/cms/products": 5,
+    "/api/cms/publications": 4,
+    "/api/cms/projects": 4,
+    "/api/cms/notices": 13,
+    "/api/cms/downloads": 2,
+    "/api/cms/hero": 1,
+    "/api/cms/staff": 2,
+    "/api/gallery": 6,
+    "/api/chat": 4
+  },
+  "lastUpdated": "2026-12-08T04:49:32.682Z"
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "prod-001",
+    "slug": "ltcc-green-tapes-metallization-pastes",
+    "category": "Electronic Packaging",
+    "title": {
+      "en": "LTCC Green Tapes & Compatible Silver / Silver-Palladium Pastes",
+      "hi": "एलटीसीसी ग्रीन टेप्स एवं संगत सिल्वर / सिल्वर-पैलेडियम पेस्ट"
+    },
+    "summary": {
+      "en": "Indigenous 850°C co-fireable glass-ceramic tapes and conductor/via-fill pastes for high-frequency multilayer packages.",
+      "hi": "उच्च-आवृत्ति मल्टीलेयर पैकेज हेतु 850°C सह-फायरेबल ग्लास-सिरेमिक टेप एवं कंडक्टर पेस्ट।"
+    },
+    "centre": "Pune",
+    "trl": "TRL 7 — Pilot Scale Ready",
+    "publishedOn": "2026-01-15",
+    "workflowStatus": "published",
+    "specifications": [
+      { "label": "Dielectric Constant (10 GHz)", "value": "7.2 – 7.8" },
+      { "label": "Loss Tangent (tan δ)", "value": "< 0.002" },
+      { "label": "Firing Temperature", "value": "850 °C ± 10 °C" }
+    ],
+    "files": [
+      {
+        "name": "LTCC_Product_Datasheet.pdf",
+        "url": "https://cmet.gov.in/index.php/products-list",
+        "sizeKb": 640,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "prod-002",
+    "slug": "ultra-high-purity-gallium-tellurium-cadmium",
+    "category": "Semiconductor Materials",
+    "title": {
+      "en": "Ultra-High Purity (6N / 7N) Gallium, Tellurium & Cadmium Metals",
+      "hi": "अल्ट्रा-हाई शुद्धता (6N / 7N) गैलियम, टेल्यूरियम एवं कैडमियम धातुएं"
+    },
+    "summary": {
+      "en": "Electronic-grade ultra-pure precursor metals for CdTe/CdZnTe radiation detectors, IR optics, and compound semiconductors.",
+      "hi": "CdTe/CdZnTe रेडिएशन डिटेक्टर और कंपाउंड सेमीकंडक्टर्स के लिए इलेक्ट्रॉनिक ग्रेड अल्ट्रा-शुद्ध धातुएं।"
+    },
+    "centre": "Hyderabad",
+    "trl": "TRL 8 — Commercialized",
+    "publishedOn": "2026-02-01",
+    "workflowStatus": "published",
+    "specifications": [
+      { "label": "Purity Grade", "value": "99.9999% (6N) to 99.99999% (7N)" },
+      { "label": "Assay Method", "value": "GD-MS & ICP-MS Certified" }
+    ],
+    "files": []
+  },
+  {
+    "id": "prod-003",
+    "slug": "microwave-ptfe-ceramic-substrates",
+    "category": "RF & Microwave Ceramics",
+    "title": {
+      "en": "Ceramic-Filled PTFE Microwave Clad Substrates & Dielectric Resonators",
+      "hi": "सिरेमिक-भरे PTFE माइक्रोवेव क्लैड सबस्ट्रेट्स एवं डाइइलेक्ट्रिक रेजोनेटर"
+    },
+    "summary": {
+      "en": "Low-loss copper-clad dielectric laminates and high-Q ceramic resonators tailored for L, S, C, and X-band radar antennas.",
+      "hi": "L, S, C और X-बैंड रडार एंटीना के लिए लो-लॉस कॉपर-क्लैड डाइइलेक्ट्रिक लैमिनेट्स।"
+    },
+    "centre": "Thrissur",
+    "trl": "TRL 7 — Pilot Scale",
+    "publishedOn": "2026-01-25",
+    "workflowStatus": "published",
+    "specifications": [
+      { "label": "Permittivity Range (εr)", "value": "2.94, 6.15, 10.2" },
+      { "label": "Frequency Coverage", "value": "1 GHz – 40 GHz" }
+    ],
+    "files": []
+  },
+  {
+    "id": "prod-004",
+    "slug": "thick-film-ptc-heaters-piezo-actuators",
+    "category": "Sensors & Actuators",
+    "title": {
+      "en": "Thick Film Thermistors, Gas Sensors & Multilayer Piezo Actuators",
+      "hi": "थिक फिल्म थर्मिस्टर, गैस सेंसर और मल्टीलेयर पीजो एक्चुएटर"
+    },
+    "summary": {
+      "en": "Screen-printed resistive heaters, NTC thermistors, and precision piezoelectric stacks for strategic aerospace actuators.",
+      "hi": "रणनीतिक एयरोस्पेस एक्चुएटर्स के लिए स्क्रीन-प्रिंटेड रेजिस्टिव हीटर, NTC थर्मिस्टर और पीजोइलेक्ट्रिक स्टैक।"
+    },
+    "centre": "Pune",
+    "trl": "TRL 7 — Available for Transfer",
+    "publishedOn": "2025-12-10",
+    "workflowStatus": "published",
+    "specifications": [
+      { "label": "Operating Range", "value": "-40 °C to +250 °C" }
+    ],
+    "files": []
+  }
+]

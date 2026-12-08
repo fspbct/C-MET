@@ -1,0 +1,81 @@
+{
+  "explore": [
+    { "title": "About C-MET", "href": "/about" },
+    {
+      "title": "Act and Rules (Byelaws)",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/Byelaws.pdf",
+      "external": true
+    },
+    {
+      "title": "Delegation of Powers",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/DELEGATION%20OF%20POWERS.pdf",
+      "external": true
+    },
+    { "title": "Career Opportunities", "href": "/jobs" },
+    { "title": "Annual Reports", "href": "/about" },
+    { "title": "Right to Information (RTI)", "href": "/rti" },
+    { "title": "Public Grievances Portal", "href": "https://pgportal.gov.in/", "external": true }
+  ],
+  "policies": [
+    { "title": "Website Policies", "href": "/policies" },
+    { "title": "Privacy Policy", "href": "/privacy-policy" },
+    { "title": "Terms and Conditions", "href": "/terms" },
+    { "title": "Disclaimer", "href": "/disclaimer" },
+    { "title": "Hyperlinking Policy", "href": "/policies#hyperlinking" },
+    { "title": "Accessibility Statement", "href": "/accessibility" },
+    { "title": "Sitemap", "href": "/sitemap" },
+    { "title": "Help", "href": "/help" }
+  ],
+  "usefulLinks": [
+    {
+      "title": "Ministry of Electronics & IT (MeitY)",
+      "href": "https://meity.gov.in/",
+      "external": true
+    },
+    {
+      "title": "National Portal of India (india.gov.in)",
+      "href": "https://india.gov.in/",
+      "external": true
+    },
+    {
+      "title": "MyGov Citizen Engagement (mygov.in)",
+      "href": "https://www.mygov.in/",
+      "external": true
+    },
+    {
+      "title": "RTI Online (rtionline.gov.in)",
+      "href": "https://rtionline.gov.in/",
+      "external": true
+    },
+    {
+      "title": "Central Vigilance Commission (cvc.gov.in)",
+      "href": "https://portal.cvc.gov.in/",
+      "external": true
+    },
+    {
+      "title": "India Code (indiacode.nic.in)",
+      "href": "https://www.indiacode.nic.in/",
+      "external": true
+    },
+    {
+      "title": "Government Webmail (mail.gov.in)",
+      "href": "https://mail.gov.in/",
+      "external": true
+    }
+  ],
+  "contact": {
+    "org": "Centre for Materials for Electronics Technology (C-MET)",
+    "address": "Panchawati, Off Pashan Road, Pune - 411 008, Maharashtra, India",
+    "phone": "+91 (020) 25898724 / 25898141",
+    "fax": "+91 (020) 25898180",
+    "email": "cmetpune@cmet.gov.in",
+    "workingHours": "Monday to Friday: 9:00 AM - 5:30 PM (IST)"
+  },
+  "compliance": {
+    "webInformationManager": "Scientist In-Charge (Website & IT Services), C-MET Pune",
+    "lastUpdated": "2026-10-21",
+    "visitorsCount": "1,489,204",
+    "hostedBy": "National Informatics Centre (NIC)",
+    "gigwCompliant": true
+  }
+}

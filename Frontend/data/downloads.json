@@ -1,0 +1,120 @@
+[
+  {
+    "id": "dl-001",
+    "category": "Application Forms",
+    "title": {
+      "en": "C-MET Standard Job & Walk-in Application Form",
+      "hi": "सी-मेट मानक भर्ती एवं वॉक-इन साक्षात्कार आवेदन प्रपत्र"
+    },
+    "centre": "All Centres",
+    "publishedOn": "2026-08-01",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "CMET_Recruitment_Application_Form.pdf",
+        "url": "https://cmet.gov.in/index.php/download",
+        "sizeKb": 320,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "dl-002",
+    "category": "Testing & Services",
+    "title": {
+      "en": "RoHS Compliance Testing Request Form & Tariff Schedule (IEC 62321)",
+      "hi": "आरओएचएस अनुपालन परीक्षण अनुरोध प्रपत्र एवं शुल्क तालिका (IEC 62321)"
+    },
+    "centre": "Hyderabad",
+    "publishedOn": "2026-06-15",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "RoHS_Sample_Submission_and_Tariff.pdf",
+        "url": "https://cmet.gov.in/index.php/rohs-services",
+        "sizeKb": 540,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "dl-003",
+    "category": "Testing & Services",
+    "title": {
+      "en": "SAIF Analytical Instrumentation Sample Requisition Form & User Charges",
+      "hi": "सैफ विश्लेषणात्मक उपकरण नमूना अनुरोध प्रपत्र एवं उपयोगकर्ता शुल्क"
+    },
+    "centre": "All Centres",
+    "publishedOn": "2026-07-20",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "SAIF_Sample_Booking_Form.pdf",
+        "url": "https://cmet.gov.in/index.php/equipments-list",
+        "sizeKb": 415,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "dl-004",
+    "category": "Governance & RTI",
+    "title": {
+      "en": "C-MET Memorandum of Association, Act & Rules (Bye-Laws)",
+      "hi": "सी-मेट संस्थापन प्रलेख, अधिनियम एवं नियम (उपनियम)"
+    },
+    "centre": "HQ Pune",
+    "publishedOn": "2024-03-10",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "Byelaws.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/RTI/Byelaws.pdf",
+        "sizeKb": 1240,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "dl-005",
+    "category": "Governance & RTI",
+    "title": {
+      "en": "Delegation of Administrative & Financial Powers",
+      "hi": "प्रशासनिक एवं वित्तीय शक्तियों का प्रत्यायोजन"
+    },
+    "centre": "HQ Pune",
+    "publishedOn": "2024-03-10",
+    "workflowStatus": "published",
+    "files": [
+      {
+        "name": "DELEGATION_OF_POWERS.pdf",
+        "url": "https://cmet.gov.in/sites/default/files/RTI/DELEGATION%20OF%20POWERS.pdf",
+        "sizeKb": 890,
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "dl-006",
+    "category": "Internships & Training",
+    "title": {
+      "en": "Student Internship / Project Dissertation Application Proforma",
+      "hi": "छात्र इंटर्नशिप / परियोजना शोध प्रबंध आवेदन प्रपत्र"
+    },
+    "centre": "All Centres",
+    "publishedOn": "2026-09-01",
+    "workflowStatus": "archived",
+    "files": [
+      {
+        "name": "Internship_Proforma.pdf",
+        "url": "https://cmet.gov.in/index.php/internships",
+        "sizeKb": 280,
+        "mimeType": "application/pdf"
+      }
+    ],
+    "updatedAt": "2026-12-04T09:14:39.738Z",
+    "updatedBy": "reviewer",
+    "reviewedBy": "reviewer",
+    "reviewedAt": "2026-12-04T09:14:39.738Z"
+  }
+]

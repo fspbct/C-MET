@@ -1,0 +1,54 @@
+{
+  "title": "About Us",
+  "subtitle": "Centre for Materials for Electronics Technology (C-MET)",
+  "lead": "Dedicated to the furtherance of competent research and development in the firmament of Electronic Materials, the Centre for Materials for Electronics Technology (C-MET) functions as an autonomous scientific society under Ministry of Electronics & Information Technology (MeitY), Govt. of India. Besides augmenting core competence, C-MET envisions attainment of self-sufficiency in the sphere of Electronic Materials, components and devices to cater to India's strategic and industrial requirements.",
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Major Activities of C-MET",
+      "content": "C-MET's research and development activities span three specialized laboratories located at Pune (Headquarters), Hyderabad, and Thrissur. Each laboratory pursues focused technological domains with state-of-the-art pilot plants, analytical facilities, and expertise to foster indigenous manufacturing.",
+      "listItems": [
+        "Development of thick film materials, polymer compositions, and dielectric formulations",
+        "Pioneering Low Temperature Co-fired Ceramic (LTCC) packaging and microwave dielectrics",
+        "Refining strategic metals (Ga, In, Te, Cd, Ta, Nb) to ultra-high purities (6N/7N)",
+        "Advanced functional nanomaterials, 2D structures, and quantum dots for energy storage",
+        "Circular economy pilot plants for electronic waste recycling and strategic metal reclamation",
+        "NABL-accredited chemical testing for Restriction of Hazardous Substances (RoHS)"
+      ]
+    },
+    {
+      "id": "rnd",
+      "title": "Research and Development",
+      "content": "C-MET carries out applied research and technology development keeping in view the present and future needs of the electronics industry. Core emphasis is placed on translational research that bridges the gap between laboratory synthesis and pilot-scale industrial feasibility."
+    },
+    {
+      "id": "sponsored-research",
+      "title": "Sponsored Research & Industry Partnerships",
+      "content": "C-MET actively partners with private industries, public sector undertakings (PSUs), and strategic defence and space organizations (DRDO, ISRO, DAE) in developing customized materials and specialized components tailored to stringent operational environments."
+    },
+    {
+      "id": "tech-transfer",
+      "title": "Technology Transfer & Incubation",
+      "content": "C-MET is continuously engaged in technology transfer and commercialization. The institute transfers proven processes, supplies prototype batches, provides pilot plant demonstration facilities, and supports start-ups through technical advisory services."
+    },
+    {
+      "id": "consultancy",
+      "title": "Industrial Consultancy & Technical Services",
+      "content": "C-MET provides expert advice, failure analysis, and troubleshooting services to the electronic and materials industries. Through its Sophisticated Analytical Instrument Facility (SAIF) and NABL-accredited RoHS laboratories, C-MET extends high-precision material characterization (HR-XRD, SEM-EDAX, GD-MS, ICP-MS, Thermal Analysis) to industries and academic institutions nationwide."
+    }
+  ],
+  "attachments": [
+    {
+      "title": "C-MET Citizen Charter Complete Policy",
+      "href": "https://cmet.gov.in/sites/default/files/documents/CMET_Citizen_Charter_Official.pdf",
+      "fileSize": "1.2 MB"
+    },
+    {
+      "title": "Byelaws and Constitution of C-MET Society",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/Byelaws.pdf",
+      "fileSize": "850 KB"
+    }
+  ],
+  "lastUpdated": "2026-10-21"
+}
+

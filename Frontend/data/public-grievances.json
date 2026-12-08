@@ -1,0 +1,26 @@
+{
+  "title": "Public Grievances",
+  "subtitle": "Public Grievance Redressal Mechanism",
+  "lead": "For public grievance, the concerned can contact the public grievance officer.",
+  "sections": [
+    {
+      "id": "designated-officer",
+      "title": "Public Grievance Officer",
+      "content": "C-MET's public grievance officer is:"
+    }
+  ],
+  "grievanceOfficer": {
+    "role": "Public Grievance Officer",
+    "name": "Dr.S.B.RANE",
+    "address": "Centre for Materals for Electronics Technology (C-MET)\nPanchawati, Off Pashan Road Pune : 411 008.\nTel. : +91(020) 25898724,25898141,25898390\nFax : +91(020)25898085,25898180",
+    "designation": "Program Coordinator (Additional Charge), Scientist F",
+    "email": "sunit[at]cmet[dot]gov[dot]in"
+  },
+  "portalLink": {
+    "title": "Centralised Public Grievance Redress And Monitoring System (CPGRAMS)",
+    "url": "https://pgportal.gov.in"
+  },
+  "attachments": [],
+  "lastUpdated": "2024-03-22"
+}
+

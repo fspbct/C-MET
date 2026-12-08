@@ -1,0 +1,41 @@
+[
+  {
+    "id": "job-001",
+    "advtNo": "CMET/TH/ADM/06/2026",
+    "postName": "Project Associate - I / II (IICG Project)",
+    "centre": "Thrissur",
+    "vacancies": 3,
+    "employmentType": "Walk-in Interview",
+    "publishDate": "2026-09-15",
+    "lastDate": "2026-10-01 08:00",
+    "interviewVenue": "C-MET Thrissur Laboratory, Athani, M.G. Kavu, Thrissur",
+    "detailedAdvtPdf": "https://cmet.gov.in/sites/default/files/jobs/Detailed_notification_for_web_site_IICG-%20Project%20Associate.pdf",
+    "isActive": true
+  },
+  {
+    "id": "job-002",
+    "advtNo": "CMET/PN/RECT/01/2026",
+    "postName": "Scientist B (Unreserved)",
+    "centre": "HQ",
+    "vacancies": 1,
+    "employmentType": "Regular",
+    "publishDate": "2026-07-01",
+    "lastDate": "2026-08-15 17:00",
+    "detailedAdvtPdf": "https://cmet.gov.in/sites/default/files/jobs/CMET_Scientist_B_Advt.pdf",
+    "screenedListUrl": "/jobs/selected",
+    "isActive": false
+  },
+  {
+    "id": "job-003",
+    "advtNo": "CMET/PN/RECT/02/2026",
+    "postName": "Scientific Assistant - IV (SC Category)",
+    "centre": "HQ",
+    "vacancies": 1,
+    "employmentType": "Regular",
+    "publishDate": "2026-07-01",
+    "lastDate": "2026-08-15 17:00",
+    "detailedAdvtPdf": "https://cmet.gov.in/sites/default/files/jobs/CMET_SA_IV_Advt.pdf",
+    "screenedListUrl": "/jobs/selected",
+    "isActive": false
+  }
+]

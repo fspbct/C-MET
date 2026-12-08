@@ -1,0 +1,56 @@
+{
+  "name": "cmet-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build:sitemap": "node scripts/build-sitemap.js",
+    "build:search": "node scripts/build-search-index.js",
+    "translate": "node scripts/translate-content.js",
+    "build": "node scripts/build-sitemap.js && node scripts/build-search-index.js && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write .",
+    "test": "jest --passWithNoTests",
+    "test:smoke": "playwright test",
+    "test:watch": "jest --watch",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.13.3",
+    "@emotion/server": "^11.11.0",
+    "@emotion/styled": "^11.13.0",
+    "@mui/icons-material": "^6.1.6",
+    "@mui/material": "^6.1.6",
+    "@mui/material-nextjs": "^6.1.6",
+    "@next/swc-linux-x64-gnu": "^16.4.2",
+    "fuse.js": "^7.0.0",
+    "i18next": "^23.16.8",
+    "next": "^14.2.15",
+    "next-i18next": "^15.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^15.1.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.0.1",
+    "es-abstract": "^1.24.2",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.15",
+    "eslint-plugin-react": "^7.37.5",
+    "husky": "^9.1.6",
+    "jest": "^29.7.0",
+    "jest-axe": "^11.0.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "lint-staged": "^15.2.10",
+    "msw": "^2.6.4",
+    "prettier": "^3.3.3"
+  },
+  "lint-staged": {
+    "*.{js,jsx,json,md}": [
+      "prettier --write"
+    ]
+  }
+}

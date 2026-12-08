@@ -1,0 +1,48 @@
+{
+  "title": "Organization Chart",
+  "subtitle": "Governance Hierarchy & Administrative Structure",
+  "lead": "The Centre for Materials for Electronics Technology (C-MET) is governed as an Autonomous Scientific Society under the administrative control of the Ministry of Electronics and Information Technology (MeitY), Government of India. The governance structure ensures strategic scientific direction, rigorous financial oversight, and decentralized operational agility across its three specialized campuses.",
+  "sections": [
+    {
+      "id": "governing-council",
+      "title": "Apex Governance Structure",
+      "content": "The overall superintendence, direction, and control of the affairs of C-MET vest in the Governing Council, chaired by the Secretary, Ministry of Electronics and Information Technology (MeitY), Government of India.",
+      "listItems": [
+        "Governing Council (Apex Body): Chaired by Secretary, MeitY; comprises distinguished scientists, academic leaders, industrial representatives, and government dignitaries.",
+        "Executive Committee: Chaired by Director General, C-MET; oversees operational implementation and executive management.",
+        "Research Advisory Committee (RAC): Guides institutional R&D priorities, peer reviews ongoing thrust area projects, and formulates future scientific directions.",
+        "Finance & Administrative Committee: Reviews annual budgets, institutional expenditures, and audit compliances."
+      ],
+      "image": {
+        "url": "https://cmet.gov.in/sites/default/files/2024-03/organization-structure1.gif",
+        "alt": "C-MET Organization Hierarchy Chart",
+        "caption": "Official C-MET Organizational Structure (Governing Council, Director General, Headquarters and Laboratory Campuses)"
+      }
+    },
+    {
+      "id": "operational-divisions",
+      "title": "Campus Leadership & Operational Laboratories",
+      "content": "The Director General coordinates institutional initiatives from Headquarters (Pune), supported by Centre Heads at each of the three laboratory campuses:",
+      "listItems": [
+        "Headquarters & Pune Laboratory: Focuses on Integrated Electronics Packaging (LTCC), Nanomaterials & Quantum Devices, Piezo-sensors & Actuators, and Energy Materials.",
+        "Hyderabad Laboratory: Specializes in Ultra-High Purity Materials (7N purity), Compound Semiconductors, Centre of Excellence in E-Waste Management, and NABL-Accredited RoHS Testing Services.",
+        "Thrissur Laboratory: Dedicated to Electronic Ceramics, Microwave Dielectrics, Polymer-Ceramic Composites, and High-Frequency Components.",
+        "Central Administration & Finance: Oversees human resources, procurement, vigilance, official language implementation (Rajbhasha), and legal affairs."
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "title": "C-MET Society Constitution and Governance Rules",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/Byelaws.pdf",
+      "fileSize": "850 KB"
+    },
+    {
+      "title": "Delegation of Powers to Director General & Centre Heads",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/DELEGATION%20OF%20POWERS.pdf",
+      "fileSize": "620 KB"
+    }
+  ],
+  "lastUpdated": "2026-10-21"
+}
+

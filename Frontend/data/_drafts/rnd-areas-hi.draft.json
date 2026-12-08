@@ -1,0 +1,70 @@
+{
+  "_metadata": {
+    "sourceFile": "rnd-areas.json",
+    "draftedAt": "2026-10-21T07:31:37.565Z",
+    "status": "draft_for_human_review",
+    "instructions": "DO NOT AUTO-PUBLISH. Review each translation for official terminology before merging into public/locales or production data."
+  },
+  "draftItems": [
+    {
+      "id": "electronic-packaging",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "summary": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "electronic-packaging",
+        "title": "Integrated Electronics Packaging",
+        "shortTitle": "Packaging & LTCC",
+        "summary": "Low Temperature Co-Fired Ceramic (LTCC) technology for high-density, hermetic multilayer circuit boards with embedded passives.",
+        "detailedDescription": "C-MET has been pioneering Low Temperature Co-Fired Ceramic (LTCC) technology since 2006. LTCC combines multilayer ceramic tape casting, precision micro-via punching, screen-printing of thick film pastes, and co-firing at sub-900°C temperatures to deliver compact modules for radar, wireless communication, and aerospace.",
+        "associatedCentres": ["pune"],
+        "keyCapabilities": [
+          "Tape casting of ceramic green tapes",
+          "Via punching (down to 100 μm diameter)",
+          "High-precision screen printing of conductive, resistive, and dielectric pastes",
+          "Isostatic lamination and controlled profile sintering"
+        ],
+        "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/mems4.jpg?itok=97rgY-Kj"
+      }
+    },
+    {
+      "id": "e-waste-rohs",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "summary": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "e-waste-rohs",
+        "title": "Electronic Waste and RoHS",
+        "shortTitle": "E-Waste & RoHS",
+        "summary": "Indigenous recycling technologies for valuable and hazardous materials extraction from electronic scrap with NABL RoHS compliance testing.",
+        "detailedDescription": "Replacement of electronic equipment is very often necessary due to rapid technological progress, creating massive e-waste streams. C-MET develops sustainable hydrometallurgical and pyrometallurgical processes to reclaim precious metals (Au, Ag, Pd), base metals (Cu, Al), and critical metals (Li, Co) while providing certified RoHS testing under IEC 62321.",
+        "associatedCentres": ["hyderabad"],
+        "keyCapabilities": [
+          "Printed Circuit Board (PCB) disassembly and metal leaching",
+          "Spent Li-ion battery recycling pilot plant",
+          "Solar photovoltaic panel delamination and Si recovery",
+          "RoHS toxic substance screening (Pb, Cd, Hg, Cr6+, PBBs, PBDEs, Phthalates)"
+        ],
+        "imageUrl": "https://cmet.gov.in/sites/default/files/2024-03/ewaste-building.jpg"
+      }
+    },
+    {
+      "id": "nanomaterials",
+      "title": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "summary": "C-MET (Centre for Materials for Electronics Technology) is an autonomous scientific society under MeitY, Government of India, with laboratories located at Pune, Hyderabad, and Thrissur.",
+      "original": {
+        "id": "nanomaterials",
+        "title": "Nanomaterials and Devices",
+        "shortTitle": "Nanomaterials",
+        "summary": "Engineered nanomaterials and 2D quantum structures for energy conversion, advanced optics, and miniaturized smart electronics.",
+        "detailedDescription": "Nanomaterials and nanostructures play a critical role in recent advancements in energy storage, catalytic conversion, and flexible electronics. C-MET synthesizes metal oxides, quantum dots, graphene nanosheets, and MXenes with controlled morphology and high surface areas.",
+        "associatedCentres": ["pune", "thrissur"],
+        "keyCapabilities": [
+          "Hydrothermal, sol-gel, and chemical vapour deposition synthesis",
+          "High surface-area graphene and aerogel fabrication",
+          "Nanoscale thin film deposition",
+          "Photoluminescence and UV-Vis spectroscopy"
+        ],
+        "imageUrl": "https://cmet.gov.in/sites/default/files/styles/hero_slider_banner/public/MEMS.jpg?itok=66tvwQpb"
+      }
+    }
+  ]
+}

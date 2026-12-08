@@ -1,0 +1,254 @@
+{
+  "policies": {
+    "title": {
+      "en": "Website Policies",
+      "hi": "वेबसाइट नीतियां"
+    },
+    "subtitle": {
+      "en": "Hyperlinking, Copyright, Content Review & Archival Policies (GIGW Compliant)",
+      "hi": "हाइपरलिंकिंग, कॉपीराइट, सामग्री समीक्षा एवं पुरालेख नीतियां (GIGW अनुपालक)"
+    },
+    "lead": {
+      "en": "This portal of the Centre for Materials for Electronics Technology (C-MET) is designed, developed, and maintained in accordance with the Guidelines for Indian Government Websites (GIGW).",
+      "hi": "इलेक्ट्रॉनिकी सामग्री प्रौद्योगिकी केंद्र (सी-मेट) का यह पोर्टल भारत सरकार की वेबसाइटों के दिशानिर्देशों (GIGW) के अनुरूप विकसित और अनुरक्षित है।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "hyperlinking",
+        "title": {
+          "en": "Hyperlinking Policy",
+          "hi": "हाइपरलिंकिंग नीति"
+        },
+        "content": {
+          "en": "Links to external government websites and partner portals are provided for citizen convenience. C-MET is not responsible for the contents or reliability of linked external websites and does not necessarily endorse the views expressed within them. Prior permission is not required to link directly to information hosted on this site, provided pages are loaded into a new browser window and not within frames.",
+          "hi": "नागरिक सुविधा के लिए बाहरी सरकारी वेबसाइटों और साझेदार पोर्टलों के लिंक प्रदान किए गए हैं। सी-मेट बाहरी वेबसाइटों की सामग्री या विश्वसनीयता के लिए उत्तरदायी नहीं है।"
+        }
+      },
+      {
+        "id": "copyright",
+        "title": {
+          "en": "Copyright Policy",
+          "hi": "कॉपीराइट नीति"
+        },
+        "content": {
+          "en": "Material featured on this website may be reproduced free of charge after taking proper permission by sending a mail to us. The material must be reproduced accurately and not in a derogatory manner or misleading context. Wherever the material is published or issued to others, the source must be prominently acknowledged as C-MET, MeitY, Government of India.",
+          "hi": "इस वेबसाइट पर प्रदर्शित सामग्री को उचित अनुमति के बाद सटीक रूप से और स्रोत (सी-मेट, MeitY, भारत सरकार) के उल्लेख के साथ पुनः प्रस्तुत किया जा सकता है।"
+        }
+      },
+      {
+        "id": "content-archival",
+        "title": {
+          "en": "Content Contribution, Moderation & Archival Policy",
+          "hi": "सामग्री योगदान, मॉडरेशन और पुरालेख नीति"
+        },
+        "content": {
+          "en": "All notices, tenders, recruitment advertisements, and circulars follow an editorial review and approval workflow before publication. Time-bound items (expired tenders, closed recruitments, past circulars) are moved to dedicated archival sections for transparency and record retention.",
+          "hi": "सभी सूचनाएं, निविदाएं, भर्ती विज्ञापन और परिपत्र प्रकाशन से पहले संपादकीय समीक्षा और अनुमोदन प्रक्रिया से गुजरते हैं। समयबद्ध दस्तावेज़ पारदर्शिता हेतु पुरालेख अनुभाग में रखे जाते हैं।"
+        }
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": {
+      "en": "Privacy Policy",
+      "hi": "गोपनीयता नीति"
+    },
+    "subtitle": {
+      "en": "Citizen Data Protection & Portal Usage Privacy",
+      "hi": "नागरिक डेटा संरक्षण और पोर्टल उपयोग गोपनीयता"
+    },
+    "lead": {
+      "en": "As a general rule, this website does not automatically capture specific personal information (like name, phone number, or email address) that allows us to identify you individually unless you voluntarily submit an inquiry.",
+      "hi": "सामान्य नियम के रूप में, यह वेबसाइट आपकी व्यक्तिगत जानकारी तब तक स्वतः एकत्र नहीं करती जब तक आप स्वेच्छा से कोई पूछताछ या फॉर्म सबमिट नहीं करते।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "personal-info",
+        "title": {
+          "en": "Collection of Personal Information",
+          "hi": "व्यक्तिगत जानकारी का संग्रह"
+        },
+        "content": {
+          "en": "If the C-MET website requests you to provide personal information through the Contact / Inquiry form, you will be informed of the specific purpose. Information submitted is used strictly to respond to your inquiry and is never sold or shared with commercial third parties.",
+          "hi": "संपर्क प्रपत्र के माध्यम से प्रदान की गई जानकारी का उपयोग केवल आपकी पूछताछ का उत्तर देने के लिए किया जाता है और इसे किसी वाणिज्यिक तृतीय पक्ष के साथ साझा नहीं किया जाता है।"
+        }
+      },
+      {
+        "id": "cookies-logs",
+        "title": {
+          "en": "Cookies, Preferences & Site Logs",
+          "hi": "कुकीज़, प्राथमिकताएं और साइट लॉग"
+        },
+        "content": {
+          "en": "This portal uses lightweight client-side preferences (such as selected language, font size, and high-contrast accessibility mode). Server logs record standard technical telemetry (browser type, date/time, pages visited) solely for security auditing and performance monitoring. The AI demo assistant operates strictly on public website content and does not retain personal data.",
+          "hi": "यह पोर्टल भाषा, फ़ॉन्ट आकार और उच्च-कंट्रास्ट मोड जैसी सुगम्यता प्राथमिकताओं का उपयोग करता है। एआई सहायक केवल सार्वजनिक वेबसाइट सामग्री का उपयोग करता है।"
+        }
+      }
+    ]
+  },
+  "terms": {
+    "title": {
+      "en": "Terms and Conditions",
+      "hi": "नियम एवं शर्तें"
+    },
+    "subtitle": {
+      "en": "Portal Governance & Usage Terms",
+      "hi": "पोर्टल संचालन एवं उपयोग की शर्तें"
+    },
+    "lead": {
+      "en": "This official website is hosted for public access to information regarding Centre for Materials for Electronics Technology (C-MET), Ministry of Electronics and Information Technology (MeitY), Government of India.",
+      "hi": "यह आधिकारिक वेबसाइट इलेक्ट्रॉनिकी सामग्री प्रौद्योगिकी केंद्र (सी-मेट), MeitY, भारत सरकार की जानकारी तक सार्वजनिक पहुंच के लिए संचालित है।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "usage",
+        "title": {
+          "en": "Terms of Use",
+          "hi": "उपयोग की शर्तें"
+        },
+        "content": {
+          "en": "Though all efforts have been made to ensure the accuracy and currency of the content on this website, the same should not be construed as a statement of law or used for any legal purposes. In case of any ambiguity or doubts, users are advised to verify with official printed circulars, tender documents, or C-MET administration.",
+          "hi": "यद्यपि इस वेबसाइट पर सामग्री की सटीकता सुनिश्चित करने के लिए सभी प्रयास किए गए हैं, किसी भी संदेह की स्थिति में उपयोगकर्ताओं को आधिकारिक मुद्रित परिपत्रों या सी-मेट प्रशासन से सत्यापन करने की सलाह दी जाती है।"
+        }
+      },
+      {
+        "id": "jurisdiction",
+        "title": {
+          "en": "Governing Law & Jurisdiction",
+          "hi": "शासी कानून और क्षेत्राधिकार"
+        },
+        "content": {
+          "en": "These terms and conditions shall be governed by and construed in accordance with the Laws of India. Any dispute arising under these terms and conditions shall be subject to the exclusive jurisdiction of the courts of India.",
+          "hi": "ये नियम और शर्तें भारत के कानूनों द्वारा शासित होंगी और किसी भी विवाद का निपटारा भारतीय न्यायालयों के अधिकार क्षेत्र में होगा।"
+        }
+      }
+    ]
+  },
+  "disclaimer": {
+    "title": {
+      "en": "Disclaimer",
+      "hi": "अस्वीकरण"
+    },
+    "subtitle": {
+      "en": "Accuracy, External Links & Availability Notice",
+      "hi": "सटीकता, बाहरी लिंक और उपलब्धता सूचना"
+    },
+    "lead": {
+      "en": "Information on this website is provided by C-MET as a public service. While every care is taken to maintain accurate and up-to-date records, C-MET makes no warranties regarding uninterrupted availability or completeness.",
+      "hi": "इस वेबसाइट पर जानकारी सी-मेट द्वारा जनसेवा के रूप में प्रदान की जाती है।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "liability",
+        "title": {
+          "en": "Limitation of Liability",
+          "hi": "दायित्व की सीमा"
+        },
+        "content": {
+          "en": "Under no circumstances will C-MET be liable for any expense, loss, or damage including indirect or consequential loss arising from the use or loss of use of data hosted on this portal. Tender notices, corrigenda, and recruitment notifications published on official GeM/CPPP portals or signed PDFs shall prevail in case of discrepancy.",
+          "hi": "इस पोर्टल के उपयोग से उत्पन्न किसी भी अप्रत्यक्ष क्षति के लिए सी-मेट उत्तरदायी नहीं होगा। किसी विसंगति की स्थिति में आधिकारिक हस्ताक्षरित पीडीएफ दस्तावेज़ मान्य होंगे।"
+        }
+      },
+      {
+        "id": "ai-notice",
+        "title": {
+          "en": "AI Search & Assistant Notice",
+          "hi": "एआई खोज और सहायक सूचना"
+        },
+        "content": {
+          "en": "Automated search, Hindi translation drafts, and the AI assistant are provided solely as navigation aids grounded in public site content. Please verify critical dates, eligibility rules, and tender specifications against official PDFs.",
+          "hi": "स्वचालित खोज और एआई सहायक केवल नेविगेशन सहायता के लिए हैं। कृपया महत्वपूर्ण तिथियां और नियम आधिकारिक पीडीएफ से सत्यापित करें।"
+        }
+      }
+    ]
+  },
+  "accessibility": {
+    "title": {
+      "en": "Accessibility Statement",
+      "hi": "सुगम्यता वक्तव्य"
+    },
+    "subtitle": {
+      "en": "WCAG 2.1 Level AA & GIGW 3.0 Accessibility Commitment",
+      "hi": "WCAG 2.1 स्तर AA और GIGW 3.0 सुगम्यता प्रतिबद्धता"
+    },
+    "lead": {
+      "en": "We are committed to ensuring that the C-MET website is accessible to all users irrespective of device, technology, or ability, in compliance with Guidelines for Indian Government Websites (GIGW) and WCAG 2.1 AA.",
+      "hi": "हम यह सुनिश्चित करने के लिए प्रतिबद्ध हैं कि सी-मेट वेबसाइट GIGW और WCAG 2.1 AA मानकों के अनुसार सभी उपयोगकर्ताओं के लिए सुगम हो।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "features",
+        "title": {
+          "en": "Built-in Accessibility Features",
+          "hi": "अंतर्निहित सुगम्यता विशेषताएं"
+        },
+        "content": {
+          "en": "The top Accessibility Bar and navigation shell provide the following assistive controls across every page:",
+          "hi": "शीर्ष सुगम्यता पट्टी प्रत्येक पृष्ठ पर निम्नलिखित सहायक नियंत्रण प्रदान करती है:"
+        },
+        "listItems": {
+          "en": [
+            "Skip to Main Content link for immediate keyboard navigation past the header.",
+            "Text Size Adjustment controls (A-, A, A+) scaling typography dynamically.",
+            "High Contrast Mode toggle providing WCAG AA/AAA black-and-yellow contrast.",
+            "Bilingual Switcher (English / हिन्दी) with Devanagari typography support.",
+            "Browser Read-Aloud (Web Speech TTS) and Voice Input controls.",
+            "Keyboard shortcuts: Press Ctrl+K or '/' to open instant global site search."
+          ],
+          "hi": [
+            "कीबोर्ड नेविगेशन के लिए 'मुख्य सामग्री पर जाएं' (Skip to Content) लिंक।",
+            "टेक्स्ट आकार नियंत्रण (A-, A, A+)।",
+            "उच्च कंट्रास्ट मोड टॉगल।",
+            "द्विभाषी स्विचर (English / हिन्दी)।",
+            "बोलकर सुनें (Read Aloud) और वॉइस इनपुट नियंत्रण।",
+            "त्वरित वैश्विक खोज के लिए Ctrl+K या '/' शॉर्टकट।"
+          ]
+        }
+      }
+    ]
+  },
+  "help": {
+    "title": {
+      "en": "Help & Viewing Guidelines",
+      "hi": "सहायता एवं देखने के दिशानिर्देश"
+    },
+    "subtitle": {
+      "en": "Document Formats, Search Shortcuts & Browser Compatibility",
+      "hi": "दस्तावेज़ प्रारूप, खोज शॉर्टकट और ब्राउज़र संगतता"
+    },
+    "lead": {
+      "en": "This section helps visitors view official documents, use global search, and navigate C-MET services smoothly.",
+      "hi": "यह अनुभाग आगंतुकों को आधिकारिक दस्तावेज़ देखने, वैश्विक खोज का उपयोग करने और सी-मेट सेवाओं को सुगमता से नेविगेट करने में सहायता करता है।"
+    },
+    "lastUpdated": "2026-10-21",
+    "sections": [
+      {
+        "id": "formats",
+        "title": {
+          "en": "Viewing Different File Formats",
+          "hi": "विभिन्न फ़ाइल प्रारूप देखना"
+        },
+        "content": {
+          "en": "Official tenders, recruitment notifications, annual reports, and circulars are published in Portable Document Format (PDF). Modern browsers (Chrome, Firefox, Edge, Safari) render PDFs natively without requiring external plugins.",
+          "hi": "आधिकारिक निविदाएं, भर्ती सूचनाएं और वार्षिक रिपोर्ट PDF प्रारूप में प्रकाशित की जाती हैं, जिन्हें आधुनिक ब्राउज़र में सीधे देखा जा सकता है।"
+        }
+      },
+      {
+        "id": "search-tips",
+        "title": {
+          "en": "Using Search & AI Assistant",
+          "hi": "खोज और एआई सहायक का उपयोग"
+        },
+        "content": {
+          "en": "Press Ctrl+K (or click the Search icon in the top navigation bar) to search across notices, tenders, laboratories, R&D areas, publications, and projects. You can also use the bottom-right C-MET Assistant widget to ask questions in English or Hindi.",
+          "hi": "सूचनाओं, निविदाओं, प्रयोगशालाओं और परियोजनाओं को खोजने के लिए Ctrl+K दबाएं। आप नीचे-दाईं ओर स्थित सी-मेट सहायक का उपयोग भी कर सकते हैं।"
+        }
+      }
+    ]
+  }
+}

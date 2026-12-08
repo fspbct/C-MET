@@ -1,0 +1,52 @@
+{
+  "title": "Vision and Mission",
+  "subtitle": "Institutional Direction & Core Principles",
+  "lead": "Centre for Materials for Electronics Technology (C-MET), established in 1990, is an Autonomous Scientific Society under Ministry of Electronics & Information Technology (MeitY), Government of India. C-MET operates with a clear mandate to drive indigenous technological prowess and self-reliance in electronic materials.",
+  "sections": [
+    {
+      "id": "vision",
+      "title": "THE VISION",
+      "content": "C-MET will become a premier R&D organization known all over the world for its knowledge base, innovation and customer focus in the area of electronic materials.",
+      "listItems": [
+        "Global recognition for pioneering contributions to electronic materials research",
+        "National leadership in high-purity metals, piezoelectric components, and ceramics",
+        "Preferred R&D partner for electronics manufacturers and strategic sectors",
+        "Excellence in eco-friendly and circular economy recycling solutions"
+      ]
+    },
+    {
+      "id": "mission",
+      "title": "THE MISSION",
+      "content": "To develop a robust knowledge base in electronic materials and their processing technologies for Indian industries and strategic sectors.",
+      "listItems": [
+        "Develop commercially viable, indigenous technologies for electronic materials and packaging",
+        "Establish state-of-the-art facilities for synthesis, characterization, and pilot-scale prototyping",
+        "Foster strong linkages with industries, universities, and national research institutes",
+        "Accelerate technology transfer, pilot demonstration, and commercialization",
+        "Train human resources in advanced materials science and electronic technologies"
+      ]
+    },
+    {
+      "id": "values",
+      "title": "CORE VALUES",
+      "content": "C-MET's research ecosystem is built upon six foundational pillars guiding scientific conduct, collaboration, and national service:",
+      "listItems": [
+        "Scientific Excellence & Rigour in all research investigations",
+        "National Self-Reliance (Atmanirbhar Bharat) in strategic electronic materials",
+        "Environmental Sustainability & Circular Economy through green technologies",
+        "Customer & Industry Focus ensuring impactful translational outcomes",
+        "Integrity, Transparency, and Good Governance in institutional stewardship",
+        "Inclusivity & Continuous Capacity Building for emerging scientists and engineers"
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "title": "C-MET Strategic Vision & R&D Road Map",
+      "href": "https://cmet.gov.in/sites/default/files/RTI/Byelaws.pdf",
+      "fileSize": "680 KB"
+    }
+  ],
+  "lastUpdated": "2026-10-21"
+}
+
