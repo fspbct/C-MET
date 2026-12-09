@@ -66,7 +66,7 @@ describe('Hero Carousel Component', () => {
 });
 
 describe('Home Page Full Parity (/ route)', () => {
-  test('renders all 9 sections including carousel, 3 latest cards, R&D grid, and 8 statutory links', () => {
+  test('renders all 9 sections including carousel, 3 latest cards, R&D grid, and 8 statutory links', async () => {
     renderWithTheme(
       <HomePage
         announcements={announcementsData}
@@ -94,10 +94,22 @@ describe('Home Page Full Parity (/ route)', () => {
     expect(screen.getAllByText(/Green Tape Stacker/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Single-Window C-MET Knowledge & Service Explorer/i)).toBeInTheDocument();
 
-    // 2. Carousel & Homepage Photo Gallery Showcase
+    // 2. Carousel, Ecosystem Metrics, Tech Showcase & Homepage Photo Gallery Showcase
     expect(screen.getByRole('region', { name: /C-MET Highlights Carousel/i })).toBeInTheDocument();
-    expect(screen.getByText(/Photo Gallery & Campus Highlights/i)).toBeInTheDocument();
-    expect(screen.getByText('Swachhata Pakhwada Home Highlight')).toBeInTheDocument();
+    expect(
+      await screen.findByText(/Connecting Deep-Tech Materials Research with Indian Industry/i)
+    ).toBeInTheDocument();
+    expect(
+      await screen.findByText(/Indigenous Technologies & Innovations Showcase/i)
+    ).toBeInTheDocument();
+    expect(await screen.findByText(/Photo Gallery & Campus Highlights/i)).toBeInTheDocument();
+    expect(await screen.findByText('Swachhata Pakhwada Home Highlight')).toBeInTheDocument();
+    expect(await screen.findByText(/Media Coverage & C-MET Videos/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Institutional Partners & Ecosystem/i)).toBeInTheDocument();
+    expect(await screen.findByAltText(/C-MET Partner Logo/i)).toBeInTheDocument();
+    expect(await screen.findByAltText(/MeitY Partner Logo/i)).toBeInTheDocument();
+    expect(await screen.findByAltText(/C-DAC Partner Logo/i)).toBeInTheDocument();
+    expect(await screen.findByAltText(/SAMEER Partner Logo/i)).toBeInTheDocument();
 
     // 3. Latest Info 3-Card Bar
     expect(screen.getByRole('heading', { level: 2, name: /Latest Information/i })).toBeInTheDocument();

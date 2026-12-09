@@ -6,7 +6,6 @@ import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
-import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import CardActions from '@mui/material/CardActions';
 import Typography from '@mui/material/Typography';
@@ -34,11 +33,36 @@ import Seo from '@/components/common/Seo';
 import NoticeTicker from '@/components/common/NoticeTicker';
 import HeroCarousel from '@/components/common/HeroCarousel';
 import HomeQuickDiscoverBar from '@/components/sections/HomeQuickDiscoverBar';
-import HomeGalleryCarousel from '@/components/sections/HomeGalleryCarousel';
+import LazyViewportSection from '@/components/common/LazyViewportSection';
+import ProgressiveImage from '@/components/common/ProgressiveImage';
 import SectionTitle from '@/components/common/SectionTitle';
 import Skeleton from '@mui/material/Skeleton';
 import dynamic from 'next/dynamic';
 
+const HomeEcosystemMetrics = dynamic(
+  () => import('@/components/sections/HomeEcosystemMetrics'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={260} /> }
+);
+const HomeTechShowcaseCarousel = dynamic(
+  () => import('@/components/sections/HomeTechShowcaseCarousel'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={320} /> }
+);
+const HomeRndMarquee = dynamic(
+  () => import('@/components/sections/HomeRndMarquee'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={300} /> }
+);
+const HomeGalleryCarousel = dynamic(
+  () => import('@/components/sections/HomeGalleryCarousel'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={320} /> }
+);
+const HomeMediaVideos = dynamic(
+  () => import('@/components/sections/HomeMediaVideos'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={320} /> }
+);
+const HomePartnersStrip = dynamic(
+  () => import('@/components/sections/HomePartnersStrip'),
+  { ssr: false, loading: () => <Skeleton variant="rounded" height={220} /> }
+);
 const DataTable = dynamic(() => import('@/components/common/DataTable'), {
   loading: () => <Skeleton variant="rounded" height={240} />,
 });
@@ -49,6 +73,7 @@ import {
   getDirectorMessage,
   getTenders,
   getHeroSlides,
+  getProducts,
 } from '@/lib/api';
 import { queryGalleryItems } from '@/lib/cms/gallery';
 
@@ -59,6 +84,7 @@ export default function HomePage({
   rndAreas = [],
   directorMessage = {},
   tenders = [],
+  products = [],
   galleryPhotos = [],
 }) {
   const { t } = useTranslation('common');
@@ -150,6 +176,11 @@ export default function HomePage({
 
       {/* 2B. Vikaspedia-style Single-Window Search & Domain Explorer */}
       <HomeQuickDiscoverBar />
+
+      {/* 2C. Tec-Verse-style Institutional Impact & Ecosystem Counters (Lazy Viewport) */}
+      <LazyViewportSection minHeight={360} cards={4}>
+        <HomeEcosystemMetrics />
+      </LazyViewportSection>
 
       {/* 3. "Latest Information" 3-Card Quick Action Bar */}
       <Box sx={{ bgcolor: 'background.paper', py: { xs: 3, md: 4 }, borderBottom: 1, borderColor: 'divider' }}>
@@ -332,20 +363,19 @@ export default function HomePage({
           >
             <Grid container spacing={4} alignItems="center">
               <Grid item xs={12} sm={4} md={3} sx={{ textAlign: 'center' }}>
-                <Box
-                  component="img"
+                <ProgressiveImage
                   src={directorMessage.photoUrl}
                   alt={directorMessage.name}
+                  height={250}
+                  objectFit="cover"
                   sx={{
                     width: { xs: 190, md: 215 },
-                    height: { xs: 230, md: 260 },
-                    objectFit: 'cover',
-                    objectPosition: 'top center',
                     borderRadius: 2,
                     boxShadow: 2,
                     mx: 'auto',
                     mb: 1.5,
                   }}
+                  imgProps={{ style: { objectPosition: 'top center' } }}
                 />
                 <Typography variant="h6" component="h3" sx={{ fontWeight: 700 }}>
                   {directorMessage.name}
@@ -389,77 +419,15 @@ export default function HomePage({
         </Container>
       </Box>
 
-      {/* 5. R&D Activities & Thrust Areas Grid */}
-      <Box sx={{ py: { xs: 5, md: 7 }, bgcolor: 'background.subtle' }}>
-        <Container maxWidth="xl">
-          <SectionTitle
-            title={t('home.rndTitle')}
-            subtitle={t('home.rndSubtitle')}
-            action={
-              <NextLink href="/research" passHref legacyBehavior>
-                <Button variant="outlined" color="primary" sx={{ fontWeight: 600 }}>
-                  {t('common.viewAll')} {t('nav.research')} »
-                </Button>
-              </NextLink>
-            }
-          />
+      {/* 5. Tec-Verse-style Indigenous Technologies & R&D Carousel (Lazy Viewport) */}
+      <LazyViewportSection minHeight={440} cards={3}>
+        <HomeTechShowcaseCarousel products={products} rndAreas={rndAreas} />
+      </LazyViewportSection>
 
-          <Grid container spacing={3}>
-            {rndAreas.map((area) => (
-              <Grid item xs={12} sm={6} md={4} key={area.id}>
-                <Card
-                  sx={{
-                    height: '100%',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    borderRadius: 2,
-                    border: 1,
-                    borderColor: 'divider',
-                    transition: 'transform 0.2s, box-shadow 0.2s',
-                    '&:hover': { transform: 'translateY(-3px)', boxShadow: 4 },
-                  }}
-                >
-                  <CardMedia
-                    component="img"
-                    height="170"
-                    image={area.imageUrl}
-                    alt={area.title}
-                    loading="lazy"
-                    sx={{ objectFit: 'cover' }}
-                  />
-                  <CardContent sx={{ flexGrow: 1, p: 2.5 }}>
-                    <Typography variant="h6" component="h3" sx={{ fontWeight: 700, mb: 1, fontSize: '1.1rem' }}>
-                      {area.title}
-                    </Typography>
-                    <Typography variant="body2" color="text.secondary" sx={{ mb: 2, lineHeight: 1.6 }}>
-                      {area.summary}
-                    </Typography>
-                    <Stack direction="row" spacing={0.5} flexWrap="wrap" useFlexGap sx={{ mb: 1 }}>
-                      {area.associatedCentres?.map((centreId) => (
-                        <Chip
-                          key={centreId}
-                          label={centreId.toUpperCase()}
-                          size="small"
-                          color="secondary"
-                          variant="outlined"
-                          sx={{ fontSize: '0.7rem', fontWeight: 600 }}
-                        />
-                      ))}
-                    </Stack>
-                  </CardContent>
-                  <CardActions sx={{ p: 2, pt: 0 }}>
-                    <NextLink href={`/research/${area.id}`} passHref legacyBehavior>
-                      <Button size="small" variant="text" color="primary" endIcon={<ArrowForwardIcon />} sx={{ fontWeight: 600 }}>
-                        {t('common.readMore')}
-                      </Button>
-                    </NextLink>
-                  </CardActions>
-                </Card>
-              </Grid>
-            ))}
-          </Grid>
-        </Container>
-      </Box>
+      {/* 5B. R&D Activities & Thrust Areas Marquee (Lazy Viewport) */}
+      <LazyViewportSection minHeight={430} cards={3}>
+        <HomeRndMarquee rndAreas={rndAreas} />
+      </LazyViewportSection>
 
       {/* 6. Three Laboratories / Centres */}
       <Box sx={{ py: { xs: 5, md: 7 }, bgcolor: 'background.default' }}>
@@ -482,13 +450,10 @@ export default function HomePage({
                     borderColor: 'divider',
                   }}
                 >
-                  <CardMedia
-                    component="img"
-                    height="190"
-                    image={lab.imageUrl}
+                  <ProgressiveImage
+                    src={lab.imageUrl}
                     alt={lab.name}
-                    loading="lazy"
-                    sx={{ objectFit: 'cover' }}
+                    height={190}
                   />
                   <CardContent sx={{ flexGrow: 1, p: 3 }}>
                     <Typography variant="h6" component="h3" sx={{ fontWeight: 700, mb: 1 }}>
@@ -540,8 +505,15 @@ export default function HomePage({
         </Container>
       </Box>
 
-      {/* 6B. Interactive Photo Gallery Carousel */}
-      <HomeGalleryCarousel photos={galleryPhotos} />
+      {/* 6B. Interactive Photo Gallery Marquee (Lazy Viewport) */}
+      <LazyViewportSection minHeight={440} cards={3}>
+        <HomeGalleryCarousel photos={galleryPhotos} />
+      </LazyViewportSection>
+
+      {/* 6C. Tec-Verse-style Media Coverage & C-MET Video Marquee (Lazy Viewport) */}
+      <LazyViewportSection minHeight={480} cards={3}>
+        <HomeMediaVideos />
+      </LazyViewportSection>
 
       {/* 7. Special Flagship Facilities: RoHS & CoE E-Waste */}
       <Box sx={{ py: { xs: 5, md: 7 }, bgcolor: 'background.subtle' }}>
@@ -751,34 +723,90 @@ export default function HomePage({
           </Grid>
         </Container>
       </Box>
+
+      {/* 9B. Institutional Ecosystem & Branding Partners Marquee (Lazy Viewport) */}
+      <LazyViewportSection minHeight={340} cards={4}>
+        <HomePartnersStrip />
+      </LazyViewportSection>
     </AppLayout>
   );
 }
 
 export async function getStaticProps({ locale }) {
-  const [announcements, heroSlides, centres, rndAreas, directorMessage, tenders] = await Promise.all([
-    getAnnouncements(locale || 'en'),
-    getHeroSlides(locale || 'en'),
-    getCentres(locale || 'en'),
-    getResearchAreas(locale || 'en'),
-    getDirectorMessage(locale || 'en'),
-    getTenders('Active', locale || 'en'),
-  ]);
+  const [announcements, heroSlides, centres, rndAreas, directorMessage, tenders, products] =
+    await Promise.all([
+      getAnnouncements(locale || 'en'),
+      getHeroSlides(locale || 'en'),
+      getCentres(locale || 'en'),
+      getResearchAreas(locale || 'en'),
+      getDirectorMessage(locale || 'en'),
+      getTenders('Active', locale || 'en'),
+      getProducts(locale || 'en'),
+    ]);
 
   const { items: galleryItems } = queryGalleryItems({
     scope: 'public',
     locale: locale || 'en',
   });
 
+  const slimHeroSlides = (heroSlides || []).slice(0, 10).map((s) => ({
+    id: s.id || '',
+    badge: s.badge || '',
+    title: s.title || '',
+    subtitle: s.subtitle || '',
+    imageUrl: s.imageUrl || '',
+    alt: s.alt || '',
+    link: s.link || '',
+    ctaLabel: s.ctaLabel || '',
+  }));
+
+  const slimCentres = (centres || []).map((c) => ({
+    id: c.id || '',
+    name: c.name || '',
+    shortName: c.shortName || '',
+    centreHead: c.centreHead || '',
+    imageUrl: c.imageUrl || '',
+    overview: String(c.overview || '').slice(0, 165),
+    coreThrustAreas: Array.isArray(c.coreThrustAreas) ? c.coreThrustAreas.slice(0, 2) : [],
+  }));
+
+  const slimRndAreas = (rndAreas || []).slice(0, 9).map((r) => ({
+    id: r.id || '',
+    shortTitle: r.shortTitle || '',
+    title: r.title || '',
+    summary: r.summary || '',
+    associatedCentres: Array.isArray(r.associatedCentres) ? r.associatedCentres : [],
+    imageUrl: r.imageUrl || '',
+  }));
+
+  const slimTenders = (tenders || []).slice(0, 6).map((td) => ({
+    id: td.id || '',
+    tenderNo: td.tenderNo || '',
+    description: td.description || '',
+    centre: td.centre || '',
+    closingDate: td.closingDate || '',
+  }));
+
+  const slimProducts = (products || []).slice(0, 6).map((p) => ({
+    id: p.id || '',
+    slug: p.slug || '',
+    trl: p.trl || '',
+    category: p.category || '',
+    title: p.title || '',
+    summary: p.summary || '',
+    centre: p.centre || '',
+  }));
+
   return {
     props: {
-      announcements,
-      heroSlides,
-      centres,
-      rndAreas,
+      announcements: (announcements || []).slice(0, 8),
+      heroSlides: slimHeroSlides,
+      centres: slimCentres,
+      rndAreas: slimRndAreas,
       directorMessage,
-      tenders,
-      galleryPhotos: galleryItems.slice(0, 12),
+      tenders: slimTenders,
+      products: slimProducts,
+      galleryPhotos: (galleryItems || []).slice(0, 8),
       ...(await serverSideTranslations(locale || 'en', ['common'])),
     },
     revalidate: 15,

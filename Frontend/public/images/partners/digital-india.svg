@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-label="Digital India">
+  <rect width="220" height="72" rx="10" fill="#f8fafc"/>
+  <circle cx="38" cy="36" r="21" fill="#ffffff" stroke="#0d2b45" stroke-width="2"/>
+  <path d="M23 30h30M21 36h34M23 42h30" stroke="#1b5e20" stroke-width="1.6"/>
+  <ellipse cx="38" cy="36" rx="9" ry="20" fill="none" stroke="#e65100" stroke-width="1.6"/>
+  <text x="68" y="33" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#0d2b45">Digital India</text>
+  <text x="68" y="48" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">Power To Empower</text>
+  <text x="68" y="60" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#1b5e20">india.gov.in Ecosystem</text>
+</svg>

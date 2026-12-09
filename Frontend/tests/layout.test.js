@@ -11,6 +11,9 @@ import DataTable from '@/components/common/DataTable';
 import DocumentList from '@/components/common/DocumentList';
 import SectionTitle from '@/components/common/SectionTitle';
 import RouteProgressBar from '@/components/layout/RouteProgressBar';
+import ScrollToTopButton from '@/components/common/ScrollToTopButton';
+import LazyViewportSection from '@/components/common/LazyViewportSection';
+import ProgressiveImage from '@/components/common/ProgressiveImage';
 
 const renderWithTheme = (component) => {
   return render(<ThemeProvider theme={theme}>{component}</ThemeProvider>);
@@ -62,12 +65,18 @@ describe('C-MET Layout & Common Components', () => {
     expect(screen.getByRole('navigation', { name: 'Main Navigation' })).toBeInTheDocument();
   });
 
-  test('Footer renders 4 government columns', () => {
+  test('Footer renders 4 government columns, CDAC hosting attribution, and social media logos', () => {
     renderWithTheme(<Footer />);
     expect(screen.getByText(/Explore C-MET/i)).toBeInTheDocument();
     expect(screen.getAllByText(/Website Policies/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Useful Links/i)).toBeInTheDocument();
     expect(screen.getByText(/Contact Information/i)).toBeInTheDocument();
+    expect(screen.getByText(/Designed, developed and hosted by CDAC\./i)).toBeInTheDocument();
+    expect(screen.getByText(/Content Owned & Maintained by C-MET/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/C-MET WhatsApp Connect/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/C-MET Official YouTube Channel/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/LinkedIn/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/Instagram/i)).toBeInTheDocument();
   });
 
   test('NoticeTicker displays active announcement', () => {
@@ -135,5 +144,52 @@ describe('C-MET Layout & Common Components', () => {
   test('RouteProgressBar renders safely without router events', () => {
     const { container } = renderWithTheme(<RouteProgressBar />);
     expect(container.querySelector('[role="progressbar"]')).toBeNull();
+  });
+
+  test('ScrollToTopButton reveals after scrolling down and scrolls to top on click', () => {
+    window.scrollY = 350;
+    window.scrollTo = jest.fn();
+    renderWithTheme(<ScrollToTopButton />);
+
+    const topBtn = screen.getByLabelText(/Move to top/i);
+    expect(topBtn).toBeInTheDocument();
+    fireEvent.click(topBtn);
+    expect(window.scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+  });
+
+  test('LazyViewportSection defers mounting until hovered/intersected with blurred shimmer shell', () => {
+    const originalIO = window.IntersectionObserver;
+    window.IntersectionObserver = jest.fn(() => ({
+      observe: jest.fn(),
+      disconnect: jest.fn(),
+    }));
+
+    try {
+      const { container } = renderWithTheme(
+        <LazyViewportSection minHeight={300}>
+          <div>Deferred Heavy Content</div>
+        </LazyViewportSection>
+      );
+
+      expect(screen.queryByText('Deferred Heavy Content')).not.toBeInTheDocument();
+      const shell = container.querySelector('.cmet-lazy-blur-shell');
+      expect(shell).toBeInTheDocument();
+
+      fireEvent.mouseEnter(shell);
+      expect(screen.getByText('Deferred Heavy Content')).toBeInTheDocument();
+    } finally {
+      window.IntersectionObserver = originalIO;
+    }
+  });
+
+  test('ProgressiveImage renders blurred shimmer placeholder until image finishes loading', () => {
+    const { container } = renderWithTheme(
+      <ProgressiveImage src="https://cmet.gov.in/sites/default/files/2024-03/pune.jpg" alt="Pune Lab" />
+    );
+
+    expect(container.querySelector('.cmet-blur-placeholder')).toBeInTheDocument();
+    const img = screen.getByAltText('Pune Lab');
+    fireEvent.load(img);
+    expect(container.querySelector('.cmet-blur-placeholder')).toBeNull();
   });
 });

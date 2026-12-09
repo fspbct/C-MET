@@ -12,6 +12,9 @@ const Footer = dynamic(() => import('./Footer'), {
 });
 const SearchDialog = dynamic(() => import('@/components/ai/SearchDialog'), { ssr: false });
 const ChatWidget = dynamic(() => import('@/components/ai/ChatWidget'), { ssr: false });
+const ScrollToTopButton = dynamic(() => import('@/components/common/ScrollToTopButton'), {
+  ssr: false,
+});
 
 /**
  * Universal Master Layout for all C-MET Pages
@@ -39,7 +42,8 @@ export default function AppLayout({ children, breadcrumbs, maxWidth = 'xl' }) {
       {/* Global Accessible Search Dialog (Ctrl+K / '/') */}
       <SearchDialog />
 
-      {/* Floating AI Knowledge Assistant */}
+      {/* Floating AI Knowledge Assistant & Move-to-Top Button */}
+      <ScrollToTopButton />
       <ChatWidget />
 
       {/* Main Content Area */}

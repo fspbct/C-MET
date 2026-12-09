@@ -2,7 +2,6 @@ import React, { useState, useCallback, useEffect } from 'react';
 import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
-import CardMedia from '@mui/material/CardMedia';
 import CardContent from '@mui/material/CardContent';
 import Typography from '@mui/material/Typography';
 import Dialog from '@mui/material/Dialog';
@@ -16,6 +15,7 @@ import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import EventIcon from '@mui/icons-material/Event';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import PersonIcon from '@mui/icons-material/Person';
+import ProgressiveImage from '@/components/common/ProgressiveImage';
 
 /**
  * Accessible Photo Gallery with Interactive Card Grid & Prev/Next Modal Lightbox
@@ -71,13 +71,10 @@ export default function Gallery({ items = [] }) {
                 }}
               >
                 <Box sx={{ position: 'relative', overflow: 'hidden', bgcolor: 'background.subtle' }}>
-                  <CardMedia
-                    component="img"
-                    height="220"
-                    image={item.imageUrl}
+                  <ProgressiveImage
+                    src={item.imageUrl}
                     alt={title}
-                    loading="lazy"
-                    sx={{ objectFit: 'cover' }}
+                    height={220}
                   />
                   {item.isNew && (
                     <Chip

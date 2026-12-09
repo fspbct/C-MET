@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-label="Centre for Development of Advanced Computing (C-DAC)">
+  <rect width="220" height="72" rx="10" fill="#f8fafc"/>
+  <rect x="16" y="14" width="44" height="44" rx="10" fill="#0d2b45"/>
+  <path d="M26 26h24v6H32v14h18v6H26z" fill="#ffffff"/>
+  <circle cx="48" cy="36" r="4" fill="#ffa726"/>
+  <text x="72" y="33" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#0d2b45">C-DAC</text>
+  <text x="72" y="48" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">Advanced Computing</text>
+  <text x="72" y="60" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#1b5e20">Scientific Society · MeitY</text>
+</svg>

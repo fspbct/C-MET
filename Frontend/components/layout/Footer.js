@@ -14,6 +14,7 @@ import PhoneIcon from '@mui/icons-material/Phone';
 import EmailIcon from '@mui/icons-material/Email';
 import footerData from '@/data/footer-links.json';
 import { getFooterCollections } from '@/lib/navigation';
+import SocialLinksRow from '@/components/common/SocialLinksRow';
 
 /**
  * Standard 4-Column Government Portal Footer
@@ -205,6 +206,15 @@ export default function Footer() {
                   variant="outlined"
                   sx={{ color: 'warning.light', borderColor: 'warning.light', fontWeight: 600 }}
                 />
+              </Box>
+              <Box sx={{ pt: 1.5 }}>
+                <Typography
+                  variant="caption"
+                  sx={{ display: 'block', color: 'rgba(255,255,255,0.85)', fontWeight: 700, mb: 1 }}
+                >
+                  Connect with C-MET
+                </Typography>
+                <SocialLinksRow darkSurface size="small" />
               </Box>
             </Stack>
           </Grid>

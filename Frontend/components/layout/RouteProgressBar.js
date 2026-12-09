@@ -14,8 +14,12 @@ export default function RouteProgressBar() {
   const lastTrackedRef = useRef('');
 
   useEffect(() => {
+    let cancelled = false;
+    let initialTimerId = null;
+    let initialIdleId = null;
+
     const trackPage = (rawUrl) => {
-      if (typeof window === 'undefined' || typeof window.fetch !== 'function') return;
+      if (cancelled || typeof window === 'undefined' || typeof window.fetch !== 'function') return;
       const cleanPath = String(rawUrl || '/').split('?')[0].split('#')[0] || '/';
       if (!cleanPath.startsWith('/') || lastTrackedRef.current === cleanPath) return;
       lastTrackedRef.current = cleanPath;
@@ -30,11 +34,31 @@ export default function RouteProgressBar() {
     };
 
     if (router?.asPath) {
-      trackPage(router.asPath);
+      if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+        initialIdleId = window.requestIdleCallback(() => trackPage(router.asPath), {
+          timeout: 2500,
+        });
+      } else if (typeof window !== 'undefined') {
+        initialTimerId = window.setTimeout(() => trackPage(router.asPath), 1500);
+      }
     }
 
     const events = router?.events;
-    if (!events || typeof events.on !== 'function') return undefined;
+    if (!events || typeof events.on !== 'function') {
+      return () => {
+        cancelled = true;
+        if (initialTimerId !== null && typeof window !== 'undefined') {
+          window.clearTimeout(initialTimerId);
+        }
+        if (
+          initialIdleId !== null &&
+          typeof window !== 'undefined' &&
+          typeof window.cancelIdleCallback === 'function'
+        ) {
+          window.cancelIdleCallback(initialIdleId);
+        }
+      };
+    }
 
     const handleStart = () => setNavigating(true);
     const handleComplete = (url) => {
@@ -48,6 +72,17 @@ export default function RouteProgressBar() {
     events.on('routeChangeError', handleError);
 
     return () => {
+      cancelled = true;
+      if (initialTimerId !== null && typeof window !== 'undefined') {
+        window.clearTimeout(initialTimerId);
+      }
+      if (
+        initialIdleId !== null &&
+        typeof window !== 'undefined' &&
+        typeof window.cancelIdleCallback === 'function'
+      ) {
+        window.cancelIdleCallback(initialIdleId);
+      }
       events.off('routeChangeStart', handleStart);
       events.off('routeChangeComplete', handleComplete);
       events.off('routeChangeError', handleError);

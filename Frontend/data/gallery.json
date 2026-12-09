@@ -1,5 +1,27 @@
 [
   {
+    "id": "gal-1796723286138-2c1377",
+    "title": {
+      "en": "fsdfsdf",
+      "hi": "fdsfdsf"
+    },
+    "caption": {
+      "en": "fdfdfd",
+      "hi": "fdfdfd"
+    },
+    "event": "fdfdfdf",
+    "eventDate": "2026-12-08",
+    "centre": "Pune",
+    "visibility": "public",
+    "imageUrl": "/uploads/gallery/2-1796723271141.png",
+    "sizeKb": 2013,
+    "uploadedBy": "admin",
+    "uploadedByName": "Dr. A. Kulkarni (Admin)",
+    "uploadedByRole": "admin",
+    "createdAt": "2026-12-08T09:48:06.138Z",
+    "updatedAt": "2026-12-08T09:48:30.993Z"
+  },
+  {
     "id": "gal-seed-001",
     "title": {
       "en": "Swachhata Pakhwada 2026 Awareness Drive",

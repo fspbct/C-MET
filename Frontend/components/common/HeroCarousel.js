@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
@@ -24,16 +25,19 @@ export default function HeroCarousel({ slides = [] }) {
   const theme = useTheme();
   const [active, setActive] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
+  const [hasNavigated, setHasNavigated] = useState(false);
 
   const count = slides.length;
 
   const handleNext = useCallback(() => {
     if (count === 0) return;
+    setHasNavigated(true);
     setActive((prev) => (prev + 1) % count);
   }, [count]);
 
   const handlePrev = useCallback(() => {
     if (count === 0) return;
+    setHasNavigated(true);
     setActive((prev) => (prev - 1 + count) % count);
   }, [count]);
 
@@ -68,7 +72,9 @@ export default function HeroCarousel({ slides = [] }) {
       tabIndex={0}
       sx={{
         position: 'relative',
-        background: `linear-gradient(135deg, ${theme.palette.primary.dark} 0%, ${theme.palette.primary.main} 60%, ${theme.palette.secondary.dark} 100%)`,
+        background: `radial-gradient(circle at 18% 25%, rgba(255, 255, 255, 0.1) 0%, transparent 45%),
+          radial-gradient(circle at 82% 75%, rgba(230, 81, 0, 0.16) 0%, transparent 48%),
+          linear-gradient(135deg, ${theme.palette.secondary.dark} 0%, ${theme.palette.primary.main} 58%, ${theme.palette.secondary.main} 100%)`,
         color: theme.palette.common.white,
         py: { xs: 3, md: 4.5 },
         overflow: 'hidden',
@@ -86,7 +92,7 @@ export default function HeroCarousel({ slides = [] }) {
           <Grid item xs={12} md={5}>
             <Box
               key={`text-${current.id || active}`}
-              className="cmet-fade-in-up"
+              className={hasNavigated ? 'cmet-fade-in-up' : undefined}
               aria-live={isPlaying ? 'off' : 'polite'}
               sx={{ display: 'flex', flexDirection: 'column', gap: 1.5 }}
             >
@@ -211,7 +217,7 @@ export default function HeroCarousel({ slides = [] }) {
           <Grid item xs={12} md={7}>
             <Box
               key={`media-${current.id || active}`}
-              className="cmet-slide-reveal"
+              className={hasNavigated ? 'cmet-slide-reveal' : undefined}
               sx={{
                 position: 'relative',
                 width: '100%',
@@ -227,20 +233,20 @@ export default function HeroCarousel({ slides = [] }) {
                 justifyContent: 'center',
               }}
             >
-              <Box
-                component="img"
-                src={current.imageUrl}
-                alt={current.alt || current.title}
-                loading="eager"
-                sx={{
-                  width: '100%',
-                  height: '100%',
-                  objectFit: 'contain',
-                  borderRadius: 1.5,
-                  display: 'block',
-                  imageRendering: 'auto',
-                }}
-              />
+              <Box sx={{ position: 'relative', width: '100%', height: '100%' }}>
+                <Image
+                  src={current.imageUrl}
+                  alt={current.alt || current.title || 'C-MET highlight'}
+                  fill
+                  sizes="(max-width: 600px) 92vw, (max-width: 900px) 88vw, 660px"
+                  priority={active === 0}
+                  quality={75}
+                  style={{
+                    objectFit: 'contain',
+                    borderRadius: '12px',
+                  }}
+                />
+              </Box>
             </Box>
           </Grid>
         </Grid>
@@ -269,7 +275,10 @@ export default function HeroCarousel({ slides = [] }) {
                   role="tab"
                   aria-selected={isSelected}
                   aria-label={`Go to slide ${idx + 1}: ${slide.title}`}
-                  onClick={() => setActive(idx)}
+                  onClick={() => {
+                    setHasNavigated(true);
+                    setActive(idx);
+                  }}
                   sx={{
                     width: isSelected ? 30 : 12,
                     height: 12,

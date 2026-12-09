@@ -27,20 +27,35 @@ export default function AccessibilityBar() {
       return undefined;
     }
 
-    window
-      .fetch('/api/auth/me', { credentials: 'same-origin' })
-      .then((res) => (res.ok ? res.json() : { authenticated: false, user: null }))
-      .then((data) => {
-        if (!cancelled) {
-          setAuthUser(data?.authenticated ? data.user : null);
-        }
-      })
-      .catch(() => {
-        if (!cancelled) setAuthUser(null);
-      });
+    const loadSession = () => {
+      if (cancelled) return;
+      window
+        .fetch('/api/auth/me', { credentials: 'same-origin' })
+        .then((res) => (res.ok ? res.json() : { authenticated: false, user: null }))
+        .then((data) => {
+          if (!cancelled) {
+            setAuthUser(data?.authenticated ? data.user : null);
+          }
+        })
+        .catch(() => {
+          if (!cancelled) setAuthUser(null);
+        });
+    };
 
+    if (typeof window.requestIdleCallback === 'function') {
+      const idleId = window.requestIdleCallback(loadSession, { timeout: 1200 });
+      return () => {
+        cancelled = true;
+        if (typeof window.cancelIdleCallback === 'function') {
+          window.cancelIdleCallback(idleId);
+        }
+      };
+    }
+
+    const timerId = window.setTimeout(loadSession, 120);
     return () => {
       cancelled = true;
+      window.clearTimeout(timerId);
     };
   }, [router.asPath]);
 

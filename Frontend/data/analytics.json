@@ -1,27 +1,31 @@
 {
-  "totalPageViews": 79,
-  "totalApiHits": 48,
+  "totalPageViews": 125,
+  "totalApiHits": 55,
   "pageCounts": {
-    "/": 26,
+    "/": 53,
     "/about/general-information": 1,
-    "/admin/login": 15,
-    "/admin": 10,
+    "/admin/login": 18,
+    "/admin": 12,
     "/admin/register": 4,
-    "/tenders": 4,
+    "/tenders": 5,
     "/tenders/fsdfs-0156": 1,
     "/about/citizen-charter": 1,
-    "/hi": 2,
+    "/hi": 3,
     "/research/e-waste-rohs": 2,
     "/tenders/junior-research-fellow-jrf-for-quantum-dot-solar-cell-project-pending-ap-8175": 1,
-    "/contact": 3,
+    "/contact": 5,
     "/expression-of-interest": 1,
     "/archive/jobs": 2,
-    "/gallery": 4,
+    "/gallery": 9,
     "/products": 1,
-    "/services/rohs": 1
+    "/services/rohs": 1,
+    "/archive/deputations": 1,
+    "/services/technology": 1,
+    "/about/centres": 2,
+    "/about/public-grievances": 1
   },
   "apiCounts": {
-    "/api/auth/login": 7,
+    "/api/auth/login": 8,
     "/api/cms/products": 5,
     "/api/cms/publications": 4,
     "/api/cms/projects": 4,
@@ -29,8 +33,8 @@
     "/api/cms/downloads": 2,
     "/api/cms/hero": 1,
     "/api/cms/staff": 2,
-    "/api/gallery": 6,
+    "/api/gallery": 12,
     "/api/chat": 4
   },
-  "lastUpdated": "2026-12-08T05:19:39.181Z"
+  "lastUpdated": "2026-12-09T06:27:49.992Z"
 }
